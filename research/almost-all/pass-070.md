@@ -203,6 +203,6 @@ Here squarefreeness must also be enforced **per row**. Up to $p\le X^{.44}$ use 
 
 This last result also applies if a single selected start of this fixed kernel has no prime pair. It ensures many **rough marked offsets**, not that any of those offsets carry two primes.
 
-**Mutual checks.** A1 checked A2’s shared-root expansions, quadratic differencing, gcd averages, three exponents, vector signs, local product, exception count and per-row square removal. A2 checked A1’s lcm obstruction, central projection, factor /12$ and square-root row consequence. Both approve.
+**Mutual checks.** A1 checked A2’s shared-root expansions, quadratic differencing, gcd averages, three exponents, vector signs, local product, exception count and per-row square removal. A2 checked A1’s lcm obstruction, central projection, factor $5/12$ and square-root row consequence. Both approve.
 
 **Milestone 50/100 (+0).** Genuinely selected prime margins and prime pairs remain open. Stop at 070 for the joint council.
