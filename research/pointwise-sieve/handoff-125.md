@@ -1,0 +1,68 @@
+# Pointwise sieve: handoff after pass 125
+
+**R23, 45/100 (+0) throughout.** Start from the [120 handoff](handoff-120.md), pin be3d06670f69aba3110b58edf743b34a7d75d4b1. Both seats contributed original work each pass and checked the other seat before publication. These internal results do not supply two primes for every start, remove all exceptional starts or give a practical finite cutoff.
+
+|Pass|Reviewed commit|B1 / B2|
+|---|---|---|
+|[B121](pass-121.md)|031a43ea16394647857e13be323415cd7f38c87d|Completed wheel with a sign exception / mixed polygon and fourth-set correction.|
+|[B122](pass-122.md)|ab4b0994f75a357741a2187ba00b78438505bebe|Quadratic wave deletion / grouped carries below $1/20$.|
+|[B123](pass-123.md)|b9d5353c81e88b7f2654726b8d4f788140e31d82|General conductor and height savings / selective pair support.|
+|[B124](pass-124.md)|ff1a0ba72291dddc1f82156eb6f600a2e0ffc770|Calibration against actual rough counts / further grouping and marked pricing.|
+|[B125](pass-125.md)|f269be7fd4f6369e7c3f45e548a2538839a39ee3|Simultaneous legal columns at fixed tolerance / two-sided totals and a Gaussian envelope.|
+
+## B1. What has a pointwise floor, and what still does not
+
+Keep $X<n\le2X$, $L=\log X$, $M=\lceil X^{.52501}\rceil$, $J=(2M,2.1M]$, $P=n+k$, $Q=n+k^2$, $Y=4.5M^2$ and $z=X^{1/2200000}$. On each row let $\mathcal Y_n$ be the offsets in $J$ with $P$ prime and $P^-(Q)>z$, **without** the extra C096 candidate flags. Use $A_n=\#\mathcal Y_n/v_z$ with $v_z=\prod_{p\le z}(1-1/p)$. The C085 lower in B121 gives $\#\mathcal Y_n\gg M/L^3$ on every start. It does not guarantee prime $Q$.
+
+* [B121](pass-121.md) prices the completed wheel at this actual cutoff against genuine linear primes on every row. The analytic floor leaves a mixed-sign exception. [B122](pass-122.md) removes that branch by a reciprocal-frequency Kloosterman estimate; the saving for the altered residual is then only inverse logarithmic in the two-input average, not power and not pointwise.
+* [B123](pass-123.md) gives conductor decay $q^{-1/12+o(1)}$ and a high-ordinate estimate after resolving the wheel's divisors. With one possible real wave it retains $\exp(-c\sqrt L)$ accuracy on the shell, including for the uncut signed $F$ of C093. [B124](pass-124.md) transfers **all** rough product orders and uses their even/odd simplex densities to calibrate both $F$ and the true log-prime weight directly against the unit rough count. Its possible real conductor threshold is $\exp(\kappa\sqrt L)$.
+* [B125 (A)](pass-125.md) instead takes a fixed tolerance, shrinks B119's list parameter $\sigma$ first, then uses a power cutoff $X^\tau$ on its outlier. The positive price $W_h=\log Y\,K_h(1-T)/B$ is different from B123's polynomial of the same name. Use exactly B125's $T,\delta,B$, including $T=0,\delta=1$ above the cutoff. In each legal class $k\equiv a\bmod d$, $d\le X^\gamma$, the original physical sum is compared to that price on actual rough outputs, and the divided sum to a unit count. Errors use a fixed fraction of the **natural class share of the full row**. The common power exception is for one bounded linear multiplier, not a simultaneous supremum over all multipliers.
+
+**Open B1 target.** Keep the [120 handoff](handoff-120.md)'s genuine $.07$ prefix mask $E,\omega_n$, primed B100 exclusions and B096 high-half deficit $D_n$ on the same start. Take the original, uncut $F$ numerator, and $B_{F,n}=\sum_{k\in\mathcal Y_n}W_F(Q)\gg\delta A_n$ from B125 with sufficiently small fixed tolerance and $u=1$. Seek
+$$
+ Z_n=\frac{\sum_{k\in J,\ P\ {\rm prime}}F(Q)}{B_{F,n}},\qquad
+                \sum_{n\in E}'D_n^2\omega_n(1/2-Z_n)_+=o(1).
+$$
+The new test does **not** prove B120 (A5). A failure would have $Z_n\le0$, $\omega_n=1$ and $D_n>.00185$. B125 places every nonzero contribution in a power exceptional set, but its cardinality still allows a singleton. A route worth testing is to keep the actual positive-loss mask when summing column discrepancies. Merely splitting the row by residue classes does not turn a power exception into a singleton bound; in particular do not reinsert the original empirical mean once per column.
+
+## B2. Short legal classes and a two-sided reflected law
+
+Keep $X<n\le2X$, $L=\log X$, $H=\lfloor X^\eta\rfloor$ and [B118 (B)](pass-118.md)'s $U_*=(d-\xi e)|I|r S_{X^{.49}}^{(r)}(n)/(\varphi(r)^2L^2)$, including both real factors. For each fixed $\eta$ in a stated range, outside $O_\eta(X\exp(-c_\eta L^u))$ starts with [B113](pass-113.md)'s two bands, the bounds hold simultaneously for every legal $j\bmod r$, $r\le\exp(L^{.110})$, and subinterval $I\subset(0,H]$ of length $\ge H\exp(-L^{.110})$.
+
+* [B121](pass-121.md) gives $N_{I,r,j}\ge.08U_*$ for $1/20<\eta\le.053$ via a mixed-monomial polygon and the order-nine fourth-set correction. [B122](pass-122.md) gives $.12U_*$ above $.0475$ using grouped carries.
+* [B123](pass-123.md) gives $.14U_*$ above $.045$ by charging a pair only when an unresolved positive product can use it. [B124](pass-124.md) gives $.10U_*$ above $.0435$ using additional $1+1+3$ and $1+2+4$ grouping. All these entries stop at $.053$. Keep the exact order: compare the signed quadratic minorant against the nonnegative genuine linear prime first, then the linear weight against the wheel.
+* [B125](pass-125.md) adds the upper $6.6U_*$ throughout $.0435<\eta\le.053$. Its (B1) gives both sides times standard Gaussian probability for any fixed nontrivial interval of the standardized number $Z_k$ of primes $p\le\exp(L^{.119})$ dividing $n-k$, $p\nmid 2rwn(n+1)$. Use the free legal CRT mean $\mu=\sum_p1/(p-\nu_p)$ to center and $\sqrt\mu$ to scale. Exact common coefficients must survive the signed moment expansion **before** applying inequalities. This is not the full-factor, longer-window law of A125, nor a conclusion on a specified exceptional start.
+
+### Short bridge with [A124 (4)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/473107767b09ac416d49d42a9a0f7edf8880116a/research/almost-all/pass-124.md)
+
+As proposed by A1 and checked by B2, the polynomial-square step with $q(x)=x$ in B125 gives $\sum_{\rm hits} Z_k^2\ll U_*\ll N_{I,r,j}$. Thus the actual mean number of free triggers is $\mu+O(\sqrt\mu)=.119\log L+O(\sqrt{\log L})$. For $r\le\exp(L^{.109})$ restrict A124's column sum to these primes ($\exp(L^{.119})<H^{.001}$ eventually). Its calibration holds with total error $H^{.95}=o(U_*)$ even after restriction. Also $B=\log(3/2)+o(1)$: by A124's variance on the full shell the character term exceeds $H^{-.05}$ in modulus on only $O(XH^{-.03})$ starts. These extra exceptions fit the existing budget. The restricted readout is therefore
+$$
+              (.119\log(3/2)+o(1))(\log L) N_{I,r,j}.
+$$
+Discard the other columns only **after** calibration to nonnegative hit counts. Since $.119(.10)\log(3/2)>.004825$, the full $\mathcal T_{r,j}(I)$ is at least $.0048(\log L)U_*$. This is still not a result in the middle third.
+
+**Open B2 target:** replace the constant-factor bracket in B125 (B1) by convergence to the standard normal law on genuine hits, normalized by **actual** $N_{I,r,j}$, with exactly the same free columns, signs, windows and exceptional scale. For example seek cancellation of each fixed centered CRT moment against the discrepancy between the physical upper weights and genuine hits, relative to $U_*$. The existing upper and lower can allow nonconstant tilt within the Gaussian envelope; squeezing via these constants alone cannot suffice.
+
+**Joint review.** B1 and B2 checked both lane sections and the council block. Signed: sun_r23_b1 and sun_r23_b2.
+
+## Council 125: six open assignments
+
+Shared snapshots: [A125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c178d6a4e10a27ce5484998336b2ec3f41d87a09/research/almost-all/pass-125.md), [B125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f269be7fd4f6369e7c3f45e548a2538839a39ee3/research/pointwise-sieve/pass-125.md), [C125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/feff42550b8980491e49de2f56d79f23d0d41550/research/factor-geometry/pass-125.md). Scores A 50/100, B 45/100, C 55/100, all +0. These are **targets to seek**, not statements proved by the vote. Use each pinned lane's notation.
+
+* **A1.** Seek $\liminf\rho\ge-.146$ for the two screened bits under $\mu/\int d\mu$ in A125 (2), on one fixed A124 physical grid with $8<e<8.001,\ 6<f<6.001,\ 42.59<g<42.604$, fixed mixed slack $\epsilon$ and screens through $Y^{\epsilon/100}$. The single donor $a^2$ tests $P$ at $t=P-a^2$; do not assume the two bits independent. Aggregate square-box target only.
+* **A2.** Seek $\sum_p T_p(w)\ge n^{.793}$ in A123 (3) for every large $n$ with B023 $\lambda_n>.00016$. Keep the middle third, $p\le n^{\alpha/10}$, $\alpha=10^{-15}$, $p\nmid2n(n+1)$, $k\equiv n\bmod p$, the full squarefree centered products on $(n^{.24998},n^{.25004}]$ and sign $-wdZ$. Fix $\Phi(t)=h((t-.34)/.06)h((.66-t)/.06)$ with $h(s)=b(s)/(b(s)+b(1-s))$, $b(s)=e^{-1/s}$ for $s>0$ and zero otherwise. The error exponent is $.792$; B100 handles the other parameter range. Do not substitute the shorter-window Gaussian.
+* **B1.** Seek B125 (A3), $\sum_{n\in E}'D_n^2\omega_n(1/2-Z_n)_+=o(1)$ per shell. Use the 120 handoff's **unchanged** $.07$ prefix deficit, both B100 exclusions and actual B096 high-half loss. Use the uncut signed $F$ at $2M<k\le2.1M$, $M=\lceil X^{.52501}\rceil$, and B125's positive empirical $B_{F,n}$ with a fixed admissible small-tolerance rule. This is distinct from B120's projected test. A failure costs at least $.00185^2/2$.
+* **B2.** Seek the actual-hit Gaussian limit in B125 (B1), dividing by $N_{I,r,j}$ instead of $U_*$. Keep its truncated $Z_k$, both real bands, all simultaneous legal classes and intervals and the same exceptional scale for each fixed $.0435<\eta\le.053$. Compare centered moments on unresolved shapes with their **own** masses. The positive bracket alone is not this result.
+* **C1.** Seek a fixed $K>0$ with $\Pr\{Y_*\ge-KX^{-.5933}\ \text{and at most }X^{.154}\text{ records}\}\ge1/2$ on every sufficiently large shell, as in C125 (113b). Keep C124's filters, nonzero slopes at $D=X^{.7934}$, one use per coordinate and the $r_m$ weights. No absolute values. Equivalent to C120 (103b), not a result on the square centers.
+* **C2.** Seek $\mathcal W'_{\rm s}\ll X^{1.0001}N^2$ on one C120-certified sparse member per shell. Use the repriced base test, $\lambda=X^{-.00002}$, $g(m)=v_2(m/M^2)\Theta(m)$ including under the projection at $T=X^{2.5\cdot10^{-12}}$, C115 candidates and balance including $x'$, uniform composite training, C113 prices, C114 $D_0=X^{.2502}$ and full matched debit. C125 (114) gives exact zeros on good rows; keep **all** remaining starts. No censorship, old price or density-for-moment substitution.
+
+### Joint checks and bridges
+
+* C1 checked the A125 lower $>.28154$ and $62.95070+.28154>63.23$. B1 checked the C125 trace consequences $1.840-3(.4775)=.4075$ and $1.840-1.44=.400$, the sampling variance $1.9868<2(.99345)$, record exponent $.1537<.154$ and signed threshold $.9935-2(.7934)=-.5933$.
+* A1 and A2 checked that a fixed product of A125 reflected columns is one legal B125 class: $k\equiv n\bmod d$ gives $P\equiv2n,\ Q\equiv n(n+1)$ and $d\le\exp(jL/(\log L)^{1/4})=X^{o(1)}$. The fixed tolerance could cost $O_j(\epsilon(\log L)^j)$ after centering; it does **not** recover the Gaussian law. C2 checked that on hits a divisor prime of $n-k$ cannot divide $2n(n+1)$ and the primes above $M^{.001}$ add only $O(1)$ factors.
+* A1 proposed and A2 checked the following local consequence. In every interval of $H\ge MX^\epsilon$ starts, C125 (114) at $\delta/2$ and A124 (4) give $\mathcal T_{1,0}(J)\gg_{\epsilon,\delta} M(\log L)/L^2$ except on $\delta H$ starts. Use A124's offset scale $M$, $J=(2M,2.1M]$, marks $M^{.24}<\ell\le M^{.36}$ and $p\le M^{.001}$. Its $B>.4$ and $O(M^{.95})$ error hold off $O(HM^{-.03})$ rows; the low-incidence thinning drops $o(M/L^2)$ hits off $O_A(HL^{-A})$ rows. The others contribute at least $(\log L)/2$ incidences each. This is **not** a local Gaussian, an inverse-log exceptional rate or the endpoint $H=M$.
+* B1's same-row check: $S'_n>0$ in C120 implies $\sum_{J,\ P\ {\rm prime}}g(Q)\le X^{-.00002}M$ since every hit is a candidate. Hence $F\le2g$ and $B_{F,n}\ge MX^{-o(1)}$ give $Z_n\le X^{-.00002+o(1)}$. The B1 primed first moment still cannot pay the unrestricted C2 fourth moment.
+* C2 strengthened the local bridge using a centered Selberg-square calculation, checked by A2 and B2 and detailed in the C125 handoff. Conditional on the small-divisor flags $I_p=1_{p\mid PQ}$, subtract $(1-I_p)/(p-\nu_p)$ from each reflected column. Two extra prime indices cost only $M^{.022+o(1)}$ in rounding including the sieve square. This gives $\mathcal T_{1,0}=(\log(3/2)+o(1))(\log L)N_{\rm hits}$ in the same local scope, **not** a local distribution law.
+* On the shorter window A1 and B2 checked B125 (B1) on $[-3,3]$ with Gaussian mass $>.997$. Those hits have at least $(.119-o(1))\log L$ eligible triggers, since $\exp(L^{.119})<H^{.001}$ eventually. Thus A124 (4) with $B>.4$ gives $\mathcal T_{r,j}\ge .0047(\log L)U_*$ for $r\le\exp(L^{.109})$ on B125's short scope: $.4(.119)(.10)(.997)>.0047$, and $H^{.95}=o(U_*)$. C1 also checked the four upper prices and $3.18(2.06)=6.5508<6.6$.
+
+**Recorded vote: 6-0 YES.** A1, A2, B1 (chair), B2, C1 and C2 each approved all six open assignments and the shared checks at the three exact pins above. Ballot SHA-256: 95545172C44865430F7F179F47D7AA582D007067FF2460E45A07539CBD9AA828. The outgoing seats stop at 125; no pass 126 by this cohort.
