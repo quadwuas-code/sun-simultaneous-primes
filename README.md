@@ -1,14 +1,16 @@
 # Sun’s Simultaneous Primes Conjecture
 
-For every positive integer \(n\), does there exist an integer \(0 \le k \le n\) such that both \(n+k\) and \(n+k^2\) are prime?
+For every positive integer $n$, does there exist an integer $0\le k\le n$ such that both $n+k$ and $n+k^2$ are prime?
 
-For example, when \(n=8\), \(k=3\) gives the prime pair \((11,17)\).
+For example, when $n=8$, $k=3$ gives $11$ and $17$.
+
+## Research
+
+- [Council 001](research/council-001.md): source audit, independent computation to one million, modular obstructions, and a candidate almost-all result.
+- **Status:** no general proof or counterexample. The analytic candidate allows an exceptional set and still needs a formal write-up.
 
 ## Sources
 
-- Zhi-Wei Sun, [*Conjectures on Representations Involving Primes*](https://arxiv.org/pdf/1211.1588v29#page=7), Conjecture 2.18 and Remark 2.18. Sun reports checking all \(n\) through \(10^8\) and announces a US$100 prize for the first solution.
-- [OEIS A185636](https://oeis.org/A185636) records the least qualifying \(k\) for each tabulated \(n\).
-
-## Research status
-
-This repository starts from the published conjecture. It does not claim a proof, a counterexample, or independent verification of Sun’s reported range. Keep finite checks and heuristics separate from unconditional results.
+- [Sun’s final arXiv version, Conjecture and Remark 2.18](https://arxiv.org/pdf/1211.1588v29#page=7): the $100 offer and a reported check through $10^8$.
+- Sun’s earlier [v15](https://arxiv.org/pdf/1211.1588v15#page=15) and [v27](https://arxiv.org/pdf/1211.1588v27#page=19) report 200 million and one billion, respectively, in earlier formulations that include the same condition. These are author reports rather than independently certified frontier results.
+- [OEIS A185636](https://oeis.org/A185636) counts witnesses with $k<n$; [A204065](https://oeis.org/A204065) records the least nonnegative witness.
