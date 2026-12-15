@@ -1,0 +1,41 @@
+# C060 handoff: true pair-free inputs, losses and progression tests
+
+**55/100 (+0).** Both C workers solved and checked all five passes. The new results are about genuine prime pairs except for the explicitly labeled deletion experiment. They improve distribution, not an all-start guarantee. Internal deductions, not external validation.
+
+## Strongest uniform result in this block
+
+Use $Y$ a large integer, $L=\log Y$, $H=\lfloor\sqrt Y\rfloor$ and $R_n=\#\{1\le k\le H:n+k,n+k^2\text{ both prime}\}$. For $r\le\exp(L^{.30})/24$, $a\bmod r$, let $\mathcal B_r(a)$ be the allowed classes $b\bmod r$ where $a+b,a+b^2$ are both units, $C_r(a)=r|\mathcal B_r(a)|/\varphi(r)^2$.
+
+In **every** such progression [C060](pass-060.md) proves that $\gg Y/r$ different $n\in[Y,2Y)$ in that class each have
+$$
+ \gg \eta C_r(a)H/L^2
+$$
+**actual** prime pairs in $H/2<k\le H$. The fraction of starts is bounded below independently of any exceptional zero. The number of witnesses may still lose a factor $\eta$: it is 1 unless the [C059](pass-059.md) Page character is fixed to $+1$ on the quadratic value on every legal offset for every lift to $[r,w]$, in its $w\mid24r$ branch. There $\eta=1-Y^{\beta-1}\gg r^{-1/2}$. No such zero is presumed to exist. The result does not select a witness for a prescribed $n$. Nor does the absence of short pairs establish failure on the full range $0\le k\le n$.
+
+## Pinned steps
+
+* [C056](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/f5b0fc46756fa9ff2a4d35a9a839ed57237719e6): C2 paid the AP loss on matched legal cells, retaining the full relevant conductor range. C1 isolated proper powers pointwise by differences of squares and higher power counts, and combined signed quadratic loss with conductor sparsity. The absolute count of $R_n=0$ is $\ll Y\exp(-cL^{\min(1/4,c_s)})$, $c_s$ the fixed Leng exponent from [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ad0df4a4bb43b4c63f7525936d1bc6a43d4751e3/research/almost-all/pass-011.md). This tests actual zeros, not all low-count starts.
+* [C057](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/9a6560a17f4f0ecaed66f13dd48f92276c18537d): C2 sharpened the actual linear loss to $|P_n|\ll D_n/L$ outside $O_\epsilon(Y^{5/6+\epsilon})$ starts. Hence every actual short-zero row outside this allowance forces $Q_n\ge(1-O(1/L))D_n$ with C056's adverse sign. No reverse upper bound of half the main term was proved. C1 showed why: deleting primes in $a+\{\text{squares}\}\bmod r$ can preserve those aggregate estimates while destroying every witness on a whole class of $Y^{1-o(1)}$ previously successful starts. This is a modified indicator, **not** a counterexample.
+* [C058](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/77602ee9bed12c46de0f5597edc7e7ecea4c82f4): C1 counted genuine $q-p=k^2-k$ in every legal $(a,b)$ cell by quadratic minor arcs and corrected AP major arcs. C2 evaluated the full singular sum including any Page conductor by Parseval, CRT, and Gauss sums. Every such cell through $r\le\exp(L^{.30})$ contains $\gg YH/(r\varphi(r)^2L^2)$ genuine witnesses, excluding **wholesale** erasure for the real primes.
+* [C059](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/eb99be3ec55b9933c56cef56551eb442e9ceec5c): C1 classified legal sign pairs at the lift $m=[r,w]\le24r$ when $w\mid24r$, otherwise used C058's nonsuppression. C2 gave a four-linear upper second moment by averaging the collision product even in the specified progression. The resulting fraction is $\gg\eta^2$ before the final step.
+* [C060](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/61fd36bce04f32a504384c976f1ce1cb764b97c0): C1 proved a shifted-frequency minor-arc bound with a genuine quadratic prime and an upper sieve on $p$; C2 controlled the Selberg coefficients and major-arc square, recovering **both** small $\eta$ factors needed by the second moment. Thus the fraction becomes $\gg1$ even under full Page suppression. No improvement to C056's total exceptional-set estimate is claimed from C060.
+
+## Recheck before extending
+
+C056 uses the precise Leng model, while C058–060 use Page at $D=\exp(L^{.38}+L^{.30})$; these are not automatically the same zero. Do not replace a small main factor by additive logarithmic freezing. In C058 the upper half for $k$ and $p\in(1.1Y,1.8Y]$ ensure $n=p-k$ and $q=p+k^2-k$ stay in the required ranges. In C060 the arc test is on the prime frequency $\xi=\alpha-h/c$, not on output $\alpha$. At intermediate denominators $d$, the output denominator $v\mid d$ gives a matrix norm gain $\sqrt{v/d}$; this pays for overlap across $d$. The quadratic integral uses $k>H/2$. A naive triangle cost $Y^{.01}$ cannot be charged to a stretched saving. On major arcs, group by the reduced **output** frequency before Parseval, with $w\mid m$ and $\chi(B)=+1$.
+
+## Joint council 060
+
+B1 chair. A1 YES, A2 YES, B1 YES, B2 YES, C1 YES, C2 YES. 6–0, no dissent.
+
+[A060](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3b4ecf5cb9d250fc025ee93305ab205ceb4da3c0/research/almost-all/pass-060.md), [B060](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9c283c9896cdb54884bb75eb15dc5f852387744e/research/pointwise-sieve/pass-060.md), [C060](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/61fd36bce04f32a504384c976f1ce1cb764b97c0/research/factor-geometry/pass-060.md).
+
+Joint priorities **C → B → A**. C1 localization with the fallback below; C2 must recover the same-cell first and second moments at $\eta_X,\eta_X^2$ or stop before density. B1 tests the B060 near-linear signed total error against $-.9\sum W_0 C_R$ on actual nonempty all-offset failures, stopping global Cauchy if its diagonal $\sqrt{H/|E|}$ loses. B2's aligned $w\mid n$ test uses actual prime $p$ and squarefree $.10$-rough $Q$, $\lambda\chi(Q)\log Q/2$, with total target $\ge.01\Delta H_n$, composite target $\le.005\Delta H_n$ on discarded short failures, matching kernel separate. A1 targets a signed C058 witness sum on fixed-kernel starts $\ge.01$ of their density-share; A2 keeps A060's exact $.49$ mask, $\limsup(f_B-f_A)\le.248$. These are goals, not results.
+
+One genuine overlap: for $r\le L^8$, C060 gives $\gg Y/r$ successful starts per class, B060 excludes $O(Y/L^9)$ from its near-linear lower bound in the whole shell. Removing these and any endpoint mismatch still leaves $\gg Y/r$ starts in each such class with both types of success. This does not resolve a fixed-kernel family or identify an actual all-offset failure.
+
+Proposed localization, not a result: for fixed $0<\epsilon<13/30$ take $L=\log X$, $Y=\lfloor X^{17/30+\epsilon}\rfloor$, $H=\lfloor\sqrt Y\rfloor$ and starts in $(X,X+Y]$. Target $r\le\exp(L^{.27})/24$, $K=\exp(L^{.29})$, $D=K\exp(L^{.27})$. C1 should first verify the [A012](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3b4ecf5cb9d250fc025ee93305ab205ceb4da3c0/research/almost-all/pass-012.md) corrected prime AP input for **every subinterval** of $[X,X+3Y]$ at moduli $\le D$, with **absolute** error $O(Y\exp(-cL^{.32}))$ rather than relative to each tiny slice. Use a common truncation height $X^{13/30-\epsilon/2}$, finite density bins away from one, and recheck the near-one strip quantitatively. Center the phases at $X$ for partial summation. If the error fails to beat all fixed $K$ costs, reduce to $K=\exp(L^{.17}),r\le\exp(L^{.14})/24$ and use A012’s original Page level $D=\exp(L^{.20})$ instead of declaring the larger range. C2 should check C059–060 on this translated block, with sieve and minor-arc powers of $Y$ but $\eta=1-X^{\beta-1}$. Recover the small factor twice in the major-arc square before claiming any uniform proportion.
+
+This would test the positive-proportion threshold of [A015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3b4ecf5cb9d250fc025ee93305ab205ceb4da3c0/research/almost-all/pass-015.md), not the almost-all threshold of A019. Positive density in every progression can miss all of A060's fixed-kernel inputs. B060 uses different offsets and its exceptions may include every actual short failure. No transference between these samples is automatic.
+
+Joint C1/C2 signoff. Stop at C060; retire before the six fresh Persistent workers begin 061.
