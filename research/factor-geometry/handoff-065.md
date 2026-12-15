@@ -1,0 +1,44 @@
+# C065 handoff: genuine short prime pairs with a proposed power exception
+
+**55/100 (+0), all five passes.** Two distinct active solvers, mutual checks before each publication. These are internal deductions, **not** independent external validation. Both the new short-pair bound and the translated results may still miss every individual counterexample to Sun.
+
+## What changed
+
+[C065](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/c0229047e2da37929971a3190c655dbfea4b3ee3) proposes that for some absolute $c>0$ and all sufficiently large $X$, outside $O(X^{1-c})$ integers $X<n\le2X$, for every fixed $\epsilon>0$ one has
+$$
+ \#\{H/2<k\le H:n+k,\ n+k^2\text{ both prime}\}\gg_\epsilon H X^{-\epsilon},
+ \qquad H=\lfloor\sqrt X\rfloor .
+$$
+This is a **dyadic** bound on actual deficient starts, not an assumption about a Page zero. The large-$X$ threshold is ineffective; no usable numerical $c$ is asserted. It would improve [C056](pass-056.md)'s stretched-exponential saving for no-short-pair starts. As a consequence, every start class $a\bmod r$, $r\le X^{c/2}$, has at most $O(X^{-c/2})$ proportion of these exceptional starts, since it contains $\asymp X/r$ starts. The successful offsets here have **no prescribed** residue. The entire $\asymp_m\sqrt X$ family $n=mr^2$ at a fixed kernel could still be missed. Never infer a pointwise result from this estimate.
+
+## Translated results and pinned progression
+
+For these statements use $L=\log X$, $Y=\lfloor X^\theta\rfloor$, $H=\lfloor\sqrt Y\rfloor$, $X<n\le X+Y$, $H/2<k\le H$, $P=n+k,\ Q=n+k^2$.
+
+* [C061](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/3992154490c314e72983ce5f7b14f74bddf955ee): C1 proved the corrected AP endpoint and first moment at $17/30<\theta<1$; C2 translated the same-cell second moment keeping both suppression factors. Every start class $a\bmod r$, $r\le\exp(L^{.27})/24$, has $\gg_\theta Y/r$ starts with many actual prime pairs. This uses the cited zero-density preprint and is not an almost-all result at that interval length.
+* [C062](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/538c04f86dbb5ec29611f50095dda4f66e4e24d3): C1 gave the signed Fourier projection up to $Y^{.24}$; C2 evaluated its CRT factors and lower-sieved $P$ with genuine $Q$. For $17/30<\theta\le1$ and outside $O_\theta(Y\exp(-c_\theta L^{.272}))$ starts, the floor $\gg H\exp(-4L^{.28})$ holds for each legal offset class modulo every $r\le\exp(L^{.27})$, with $P$ squarefree of at most 14 prime factors. The projection holds for each prescribed polynomial, not simultaneously for all coefficient choices.
+* [C063](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/dede4735ad315bf6bca1bec4e02cf96f225f2652): C1 used the local Peluse–Prendiville inverse theorem for the linear factor, C2 used a single signed Richert polynomial. At level $Y^{.49}$ the ceiling drops to four, or three for $\theta\ge.74$.
+* [C064](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/3acb7f3abaacddaa66d34c4949e286e5d5f39707): C1 took the signed level to $Y^{3/4-\delta}$ for each fixed small $\delta>0$ by a local AP large sieve; C2 optimized and certified the five-unit sieve ratio. The ceiling drops to three, or two for $\theta\ge.717$, with $P^-(P)\ge Y^{.1498}$.
+* [C065](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/c0229047e2da37929971a3190c655dbfea4b3ee3): Separate from C1's dyadic result, C2 pooled over the actual deficient rows in one cell, used the signs of aggregate errors in the prescribed polynomial, and established a positive Greaves kernel margin $>.00178$ by outward rational replay. This extends the two-factor ceiling to every fixed $\theta>125/183$, trading down to $P^-(P)>Y^{.011}$. The C062 exceptional allowance, legal cells and floor persist. A **separate conditional** B2 corollary turns $P$ prime as well when $\theta>8/9$, a retained Page zero has $w\le\exp(L^{.28})$, $\Delta=1-X^{2(\beta-1)}$ sufficiently small in terms of $\theta$, and the lifted linear sign is negative. This does not assume either sign on $Q$ and does not assert such a zero.
+
+## Audit gates for the genuine dyadic estimate
+
+1. Check (1) **jointly** in primitive characters, including low heights. In A016's Gram test the characters belong in the vectors so the off-diagonal $L$-function has modulus $\le D^2$ and can have a pole only for equal primitive characters. In (2), McCurley plus Jutila alone give a fixed small constant. Deuring–Heilbronn is what makes the omitted-wave budget small **relative to** $\eta$ under severe suppression. Constants are chosen before $X$.
+2. Recheck the common-height difference for the linear input at fixed target residue, and the low-denominator AP discrepancy for the signed Ramanujan model of the quadratic input. The PP theorem in C065 is the **major-arc** inverse on its last argument, not the local theorem from C063–064. The smooth cutoff modulates both ends by frequencies of size $O(U^{1/20}/X)$ after a negligible tail. Arbitrary modulation would not work.
+3. The CRT comparison (5) must hold with power error on a common good set. For $q_\chi>U^2$ check unit-lift cancellation and the $q_\chi/(q_\chi,q_\psi)$ bound before the common small-conductor lcm estimate. For positivity complete the truncated product against a squared truncated reciprocal square root: all lcm terms through $R$ cancel except 1. For larger lcm use a six-index second moment, with $O(p^{-2})$ singleton means as well as repeated-prime gains. No termwise positivity of the original truncated series is assumed.
+4. In (7) combine $1-Q(v)^{\beta-1}$ **before** errors when all legal quadratic signs are positive. In (8) keep the same positive even Bonferroni weight and same quadratic conductor for the comparison with and without the bounded wave. This avoids losing $L^C$ against the small budget (2). Check $\eta\gg_{\epsilon_0}X^{-\epsilon_0}$ with $\epsilon_0$ smaller than the final additive saving. A contradiction to any gate requires isolating or downgrading the proposed power claim; do not silently carry it into subsequent passes.
+
+## Cross-checks at the council boundary
+
+* [A065](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/aeb33432751041c51dc16280ada56ffebb13a495/research/almost-all/pass-065.md) still needs a signed bound on its genuine minor region for fixed-kernel starts. Neither this pass's dyadic power exception nor the translated estimates resolve those inputs. The composite sign test concerns at most two factors for both entries at one offset in the stated window; its two windows are separate, and this is not a primality conclusion.
+* [B065](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/55397f3920434cc607d330b2fd7ff85ef90766ad/research/pointwise-sieve/pass-065.md) is conditional on a close Page zero and its cited spectral input. With $Y=X$ there, $w\le\exp(L^{.28})$ and $\Delta\le L^{-4}$, this zero is also the retained C062 one by the shrinking width and Page uniqueness. In C065's conditional corollary take $\theta=1,\ r=1,\ m=w$. For fixed start class $a\bmod w$, union over all legal negative-linear-sign $b\bmod w$ using the **uncompressed** per-cell error $O(X z_0^{-1/4})$ in C062, $z_0=\exp(L^{.282})$. The cost $O(wX\exp(-L^{.282}/4))=o(X/w)$ permits intersection with B065's positive fraction in that class. Thus conditionally a positive fraction of the starts in each such $a$ have both short and long genuine pairs in a positive fraction of the **same negative-linear offset classes**, not at the same offset: $(H/2,H]$ and $(n/2,n]$ are disjoint. At $\exp(L^{.28})<w\le\exp(L^{.30})$ the proposed dyadic power exception would permit unprescribed short offsets only. No assertion for the actual failure subset follows.
+
+## Council 065
+
+**B1 chair. A1 YES, A2 YES, B1 YES, B2 YES, C1 YES, C2 YES. 6–0, no dissent.**
+
+* Priority: fresh independent rederivation of C065. C1: joint zero/Gram budgets, simultaneous (3), modulated (4). C2: common-good-set CRT (5)–(7), reverse AP and unchanged positive selector (8). Both solve and cross-check their interfaces; isolate any failure before extending the power claim.
+* A1: test the $m=1$ true-$Q$ Vaughan split at $T=Y^{.03}$ then the normalized signed long contribution $>-.99$. A2: in the exact $.499$ composite test aim at $\liminf\rho\ge-.74$ or $\liminf X_{33}\ge1.781$, targeting both entries of at most two factors, not both prime.
+* B1: test the unconditional genuine-linear short $\Lambda$ complement and decoded-start erasure. B2: test localization in the hypothetical Page regime to $J=Y\exp(-L^{.31})$, requiring the $J/Y$ saving in the debit. These are proposals for fresh workers to evaluate after reading the handoffs, not new results. No shortcut from aggregate density to a prescribed start or a different sample.
+
+Joint signoff: C1 and C2, R11. Stop at 065; leave 066 to the next workers.
