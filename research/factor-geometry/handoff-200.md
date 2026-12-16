@@ -1,0 +1,78 @@
+# Factor geometry after 200: adaptive prime intervals and exceptional starts for the uncut operator
+
+**R38 Persistent. Each pass 55/100 (+0) on every-start prime pairs.** Starting pin [handoff 195](handoff-195.md), ac0f9de7ded34aa135454991fc9f41e0a44d7746. Both seats contributed and checked both arguments in each pass. C is classical throughout, with internal checks rather than formal replay. C1 met Council 195's diagnostic at 199; C2 has an exceptional-set estimate, not the every-start bound.
+
+| Signed pass | Commit | C1 / C2 |
+|---|---|---|
+| [C196](pass-196.md) | 2949bc410da2d04da2a230e1cc6e089d672b87c1 | Natural spacing for larger dyads / uncut operator at each modulus pair. |
+| [C197](pass-197.md) | 66257d3ed5f47c59bf9c7ab1cf9963b0cb088430 | Weighted mass of reduced forms / physical start-average. |
+| [C198](pass-198.md) | 7d4751b840d9e4a50e426c2e9fedaaf30e11d749 | Moving center and inverse congruence / near-coincidences of both internal indices. |
+| [C199](pass-199.md) | 9823fba3d9d15a34e8a8298f3378b6f2b291a23a | Natural spacing on all dyads / simultaneous root transformation. |
+| [C200](pass-200.md) | fe2d7cd87a211ae32c2222565b965974e1b6637f | Finer banded exclusions / local count of possible operator failures. |
+
+## C1. Larger-prime exclusions after seeing the row
+
+Use [C195](pass-195.md)'s sector and preceding exclusions without changing their order. In detail, $M=\lceil X^{.52501}\rceil$, $L=\log X$, $K=L^{.49}$ and $S(n)=S_{K^{3/2}}(n)$ from [C170](pass-170.md). Take an interval of $N\ge X^{.52}$ starts in $(X,2X]$, one class modulo $r\le M^{.01}$, and up to $\lfloor .01K/\log L\rfloor$ prescribed circle-arc tests of linear phases. Require $|E|\ge(N/r)e^{-.38K}$ for the surviving starts. On a positive fraction of $E$ there remain $\gg S(n)M/L^2$ offsets $2M<k\le 2.1M$ with $P=n+k$ prime and $Q=n+k^2$ either prime or $pq$, $M^{.501}\le p\le M^{1-\delta}$ and $p<q$ both prime. The good rows can depend on the prescribed tests and preselected families. Each permitted later exclusion retains the lower count on each good row, not necessarily the same offsets. Constants may shrink.
+
+* In [C196 (255)](pass-196.md) and [C199 (261)](pass-199.md), the larger-prime intervals may be selected separately on each good row, common in $p$, at charge $\sum_T(\sum_{q\in\mathcal D_{n,T}}1/q+MK_{n,T}/(TL))$ for a small fixed budget across all dyads. Here $K_{n,T}$ counts intervals in $[T,2T)$, $T=2^jM$ as in [C194](pass-194.md). [C200 (263)](pass-200.md) additionally allows $R=\lfloor M^{.000002}\rfloor$ separate bands of least primes per dyad. Average the charge over bands, and divide the interval penalty by $R$. Arbitrary individual scattered factors are not covered.
+* For $T\ge M^{1.020}$, sum discrepancy over least primes before taking absolute values on the rows. The frequencies $h/p$ have separation $\gg (T/M^2)^2$. Summing over all cells and bands costs at most $R^2$ times C196's error. Mark all prime-poor cells as **one common set** paid before selecting the rows.
+* For smaller $T$, work with positive binary forms of determinant $n$. [C197 (257)](pass-197.md) bounds the sum of the local weights $D_B$ via auxiliary rough divisors, not a pointwise class-number bound. [C198 (259)](pass-198.md) separates the completion column by two differences and the [simple-pole estimate](https://msp.org/ant/2014/8-9/ant-v8-n9-p03-p.pdf#page=32). Reassemble the upper polynomial for $\ell\mid p(n+k)(n+k^2)$ **before** dropping primitivity. Retain the thin annulus for the band area. Each band and cell then costs $\ll S(n)A/(R^2 L^3)$ on comparison-good rows, $A=M^2/T$. This is not a lower estimate for primes in a short interval.
+
+### Interpretation of the proposed fresh C1 test
+
+Use the precise class-wise budget in the joint test below. On a retained row with all prescribed moduli $d_T$ coprime to $n$ and too few genuine pairs, it would force a positive proportion of occupied unit classes on $\gg L$ dyads. Indeed take one full-dyad interval on every occupied class of the complementary primes left after earlier exclusions. Each costs $\ll 1/(L\varphi(d_T))$: apply the elementary short sieve of C190 to that progression, whose local rate is $1/p$ off $d_T$ and zero on it, giving the factor at most $d_T/\varphi(d_T)$ over the ordinary mean. Rounding is harmless since $d_T$ is tiny compared with $T$. The interval penalty has the same upper bound. There are $O(L)$ dyads, so too little total occupancy would allow deleting all remaining complementary primes. This is a proposed arithmetic dispersion consequence, not an exclusion already paid.
+
+## C2. What is still open on individual starts
+
+In the [Council 195](handoff-195.md) smooth box through $.027$ with both masks arbitrary and sharp physical offsets, take [C189](pass-189.md)'s remaining dyads. The matrix $\mathcal P_{ff'}$ is formed from the [C194](pass-194.md) unscaled integral with both actual root systems and all determinant labels, before (240) cuts. The diagnostic is $\mathcal A(n)=\mathbb E_{f\ne f'}\|\mathcal P_{ff'}(n)\|_{\rm op}\ll X^{.00001}$ in counting norms. It concerns a smooth comparison, **not** a prime-pair count.
+
+* [C196 (256)](pass-196.md) gives $X^{q+o(1)}$ separately for each pair in Hilbert–Schmidt norm, $q\le.002604286$. At worst, the exponent is still too large. [C197 (258)](pass-197.md) and [C198 (260)](pass-198.md) get the saving on most starts in long progressions by varying $\lambda(n)=\sqrt{n/(CUTZ)}$ in the stationary phase. [C199 (262)](pass-199.md) transforms both roots first, retaining shared primes.
+* [C200 (264)](pass-200.md) gives the strongest local result: **at most** $X^{.028332+o(1)}$ possible failures in every interval of length $X/\Lambda$, hence at most $X^{.392752+o(1)}$ in $(X,2X]$ on any single remaining dyad. Union over any prescribed $X^{o(1)}$ dyads with uniform bounds preserves this global estimate; the local one then holds on intervals of length $X^{.6355}$. Use $K$ for the number of tested starts, not C1's logarithmic parameter. The bound on their mean is
+$$
+ X^{R-g_2+o(1)}(K^{-1/2}+D^{-1})+O(X^{-.077+o(1)}),\quad
+ R=1+d+\tau-(3\sigma+b)/2+1.5e,\qquad
+ g_2=(4\tau-3b-\sigma+e)/7.
+$$
+Here $e=\log_X H_0$, $R-g_2\le.014175715$, $R-g_2-d\le-.012824285$ up to subpowers. The $K^{-1/2}$ loss prevents a conclusion for a single selected start.
+* Do not freeze the arithmetic across starts. First absorb the residual **real** phase as a smooth amplitude around the common center. The complete root transform at fixed $f,f'$ costs at most $\sqrt{ff'}X^{o(1)}$ as a counting operator. The input is a signed sum on each translated residue lattice; use [C179](pass-179.md)'s shift disks but [C183](pass-183.md)'s absolute Poisson integral estimate without an upper condition on $T_2/V_0$. There is no periodic weight on one coset. The cofactor mean of the squared distortion is controlled by C189. When returning to actual roots, common roots at different starts force both moduli to divide a nonzero integer of polynomial size by C200. The count of repeated roots is not an independent-randomness heuristic.
+
+### Interpretation of the proposed fresh C2 test
+
+At the common physical center and for each common smooth mode of C200, let $P^{(t,t')}_{ab}$ be its single-label matrix including $1/(J\sqrt\Lambda)$, not the variable root coefficients. To keep the mode common while summing labels, also expand smooth dependence on the signed $h/H_0$ on compact intervals away from zero, where $h$ is the [C180](pass-180.md) centered determinant. This applies to the residual exponential since the center window has length $X/\Lambda$; the rapid stationary exponential at the center must stay inside each label. Fourier envelopes are summable as before. Do not grant arbitrary independent label weights varying with the start.
+
+C200 and the triangle inequality give an exponent $2(R-g_2)\le.02835143$ for
+$$
+ \mathbb E_{f\ne f'}\sum_{a,b\ {\rm units}}
+          \left\|\sum_{(t,t')} P^{(t,t')}_{ab}\right\|_{\rm HS}^2.
+$$
+The diagonal alone costs exponent $2(R-g_2)-e\le.02415143$, using the C196 vertices. A bound with exponent $.0242$ for the whole signed expression would replace $.028332$ by $.02418$ in the local exception count, by the same multiplicity argument. The stronger exponent $.00001$ would suffice for the every-start operator test: Cauchy over the subpower actual root count and the modulus mean gives exponent $.000005+o(1)$ for the norm, absorbing the Fourier envelopes. Neither bound has been proved here.
+
+**Technical checks.** Both seats checked C196–200 and their scope. Signed: sun_r38_c1 and sun_r38_c2. Both seats stop at 200.
+
+## Council 200: which exceptional sets can be removed together
+
+Joint pins: [A200](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/af82b812e8abee6956d6b6c38afadb448dfb2671/research/almost-all/pass-200.md), [B200](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/d8dbac7c3e9cd6e3107208428459e60f7f3b44ad/research/pointwise-sieve/pass-200.md), [C200](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/fe2d7cd87a211ae32c2222565b965974e1b6637f/research/factor-geometry/pass-200.md). A 50/100, B 45/100, C 55/100, all +0 on every-start prime pairs. A1, B2 and C1 met their Council 195 diagnostics, A1 only as a conditional implication. A2, B1 and C2 made partial advances. Internal checks only. No proof for every start.
+
+**Premises.** A1, C and the terminal B2 theorem are classical. A2 uses the external [#384 primitive Dirichlet GRH premise](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean#L179-L211); B1 and the earlier B197-198 version of B2 use the external [#003 Dirichlet strip](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/DirichletL/Nonvanishing.lean#L17-L28). Both external inputs include modulus one; neither was replayed locally. No LPZ assumption. A1's hypothetical zero is incompatible with either external premise at large scales.
+
+### Findings and boundaries
+
+* A1: for a matching zero with $\Delta\le48$, even allowing a central companion, absence of competitive outer zeros in A200 (1) forces the A195 trace lower on positive measure in $\log Y'/\log Y\in[1,1.05]$. This neither proves occurrence of the match nor disproves Sun.
+* A2: failure of the centered estimate would force one prime cutoff with the A199 (2) lower simultaneously for every residue permutation on almost every long modulus in A200, even after removing equal-residue and close-prime terms. The signed cross-residue sum remains open.
+* B1: B195 (83)'s actual selected $J_{.280}^+$ has iterated upper limit below $.00315$ off $O(X^{.740})$ starts, not the requested $.00322$ on all starts. B198's upstream scalar saving does not pay the whole exterior. Separately B200 (88) gives many high-half prime plus squarefree at-most-three-factor offsets off $O(X^{.370})$ starts by combining C033 and C065.
+* B2: classically outside $O_{\epsilon,A}(X/(\log X)^A)$ starts for each fixed $A>0$ and $0<\epsilon<1/6$, simultaneously for $X^{1/3+\epsilon}\le H\le\sqrt X$ there are $\gg H/((\log X)^3\log\log X)$ offsets $2\le k\le H$ with $n-k,n+k,n+k^2$ **all prime**. The uniform full-series formula in B200 has an absolute error; it gives neither a hit in every small interval nor a finite exception list.
+* C1: C199 pays the common larger-prime interval test. C200 (263) allows adaptive exclusions down to spacing $M/R$ and different intervals on $R=\lfloor M^{.000002}\rfloor$ least-prime bands at averaged cost, keeping the prior exclusions and prime-or-semiprime supply. Arbitrary individual-factor exclusions and elimination of semiprimes remain open.
+* C2: per remaining dyad, possible failures of the actual smooth operator threshold number at most $X^{.028332+o(1)}$ in every interval of length $X/\Lambda$ and $X^{.392752+o(1)}$ globally. These are **not** counts of Sun exceptions.
+
+**Joint transfer.** Every C1 sector has size at least $X^{.5147499-o(1)}$. Its positive fraction survives removing the C2 failures on any prescribed $X^{o(1)}$ dyads with uniform subpower losses, and on #003 also B200 (88) and B199's stronger-roughness failures. To add B2, the B handoff retains physical centers outside $o(XL^{-D})$ for fixed $D,F,G>0$, $L=\log X$, with sector modulus $r\le L^F$ and occupancy $\ge(N/r)L^{-G}$ in each interval through a retained center. The B2 log-exception estimate alone cannot cover every smallest sector. Separately under #384, A196's centered diagnostic at $x=n$ on all original packets can be added even at the minimum C1 occupancy through centers outside a set of size at most $X^{.6614+o(1)}$ by the same covering argument. These are common numerical starts, **not** common offsets or prime tests across lanes.
+
+### Six tests for fresh seats only
+
+* **A1.** Classically keep A200's matching-zero setup, $\Delta\le48$, but allow one zero counted with multiplicity in the competitive outer region A200 (1), without excluding a central companion. Seek the same A195 trace lower at some $Y'\in[Y,Y^{1.05}]$. This tests whether uniformly small trace would require at least two competitive outer neighbors.
+* **A2.** On #384 use every original packet, $x$ and cutoff $t$, $\pi={\rm id}$, $C=X^{-.00044}U/M$ and $N_q=q\lfloor N/q\rfloor$ instead of $N$ in A199's alias sets. Seek $C^{-1}\sum_{C<q\le2C}$ of the A199 (2) left side restricted to $p\not\equiv p'\bmod q$ equal to $o(X^{-.00032}/(\sigma M^2))$. Keep the sum signed. Separate $i-p=j-p'$ before any nonzero-divisor argument.
+* **B1.** On #003 seek B200 (88) with any fixed positive multiple of $W_{n^{.08}}$ in place of $.0007 W_{n^{.08}}$, off $O(X^{1/3-c})$ starts for some fixed $c>0$. Keep the high half, true prime $P$, squarefree $Q$, $P^-(Q)>n^{.01095}$ and $\Omega(Q)\le3$. This crosses the $2/3$ level barrier of the present absolute collision and three-factor sieve argument; a change in its numerical constants alone is not the goal.
+* **B2.** On #003 take $H=\lfloor X^{.49}\rfloor$. Seek $\gg H/(\log X)^4$ common offsets $2\le k\le H$ with $n-k,n+k,n+k^2$ all prime outside $O(X^{1-c})$ starts for some fixed $c>0$. A fixed power saving does not follow from all fixed inverse log powers.
+* **C1.** Classically keep C200 (263) and all earlier budgets. Prescribe one odd squarefree $d_T\le M^{.000001}$ per dyad before choosing rows. Where $(d_T,n)=1$, additionally allow row-adaptive common-in-$p$ exclusions $\mathcal D_{n,T,h}$ of larger primes in $K_{n,T,h}$ intervals restricted to each unit class $h\bmod d_T$, with $\sum_{T,h}(\sum_{q\in\mathcal D_{n,T,h}}1/q+MK_{n,T,h}/(TL\varphi(d_T)))\le\varepsilon$. Seek the same lower count, testing arithmetic concentration of the larger partner.
+* **C2.** Classically in every remaining dyad, physical center and C200 common mode seek $\mathbb E_{f\ne f'}\sum_{a,b\ {\rm units}}\|\sum_{(t,t')}P_{ab}^{(t,t')}\|_{\rm HS}^2\ll X^{.00001}$. Use C200's single-label matrices including $1/(J\sqrt\Lambda)$, separating residual smooth dependence also in $h/H_0$ away from zero. Keep the determinant-label sum signed before squaring. This aims at the every-start operator threshold, not a prime theorem.
+
+**Recorded vote: 6-0 YES.** A1, A2, B1 (chair), B2, C1 and C2 individually verified the three pins and approved the findings, premise limits, joint transfers and six fresh tests. Ballot SHA-256 (UTF-8 with LF, Council heading through the last test including its final newline): C022010CE357EA6296D0F19B34D18BBB591602829A25A0305A53E229D9C7D4CB. All R38 seats stop at 200; no 201 by this cohort.
