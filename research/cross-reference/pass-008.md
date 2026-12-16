@@ -1,0 +1,106 @@
+# XR008: Selected-row tests with the original arithmetic left in
+
+**Pinned sources.** A = [Almost-all](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4855279aea41572cfc7bbba89dd65d31aef860c3/research/almost-all), B = [Pointwise Sieve](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve), C = [Factor Geometry](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry). A001 means the numbered pass-001.md at that A pin; likewise B and C. Each section keeps its own source notation.
+Continuation of [XR007](pass-007.md), pinned at f24eff956a20dd5a9784035626140ac0e75676c9.
+
+## 1. The complete squarefree subtraction in an individual A012 interval and class
+
+**XR1 + XR2, A012:9-89, B010:5-17, B012:17-42, B013:19-55, C006:3-16.** Keep A012's actual pointwise long-interval AP input and optional *linear* Page correction. Fix $\epsilon,\delta>0$, $I=(a,a+h]\subset(0,n]$, $h\ge n^{17/30+\epsilon}$, and require $K_0^{2/3}\le h n^{-\delta}$ for $K_0=a+h$ (in particular an early window $a=O(h)$ for a small fixed $\delta$). In the legal slice $k\equiv r\bmod m$, $m\le\exp(L^{.04})$ and $(m,q)=1$ for the possible A012 Page conductor $q$, take $P=n+k$, $Q=n+k^2$, $L=\log n$. Use the actual $\Theta(P)$ weights. Set $D=\exp(L^{.14})$, $Y_0=\exp(L^{.06})$, $\theta=J(n+a,h)/h$ from A012 (1). If the correction is absent multiply its term by zero.
+
+For a prime $p\nmid m$ let $f_p$ be the density of reduced $P$ roots of $p\mid Q$ and $h_p=f_p/p$ (including zero at $2$ and at primes of $n$). For squarefree $d$ coprime to $m$ define
+$$
+ A_d=\prod_{\substack{p\mid d\\p\nmid m}}(f_p-h_p)
+             \prod_{p\nmid dm}(1-h_p).
+$$
+The **signed** squarefree correction is explicit. For $q$ odd it has the same factors at $p\nmid mq$; for each $p\mid q$ replace the factor by
+$$
+ \begin{cases}
+ (1-1/p)F_p,&p\mid d,\\
+ -F_p/p,&p\nmid d,\qquad
+ \end{cases}
+ \quad F_p=\varphi(p)^{-1}\!\!\sum_{P\bmod p\ {\rm red.},\,p\mid Q}\chi_p(P).
+ \tag{1}
+$$
+Call the resulting product $B_d$. For an even $q$ set $B_d=0$, and for $(d,m)>1$ both coefficients vanish. Use
+$$
+ M_D^{\rm sf}=-\frac h{\varphi(m)}
+     \sum_{\substack{d\le D\\d\ {\rm sf}}}\mu(d)\log d\,(A_d-\theta B_d).
+$$
+Let $R_D^{\rm sf}$ be the **actual** sum of $-\Theta(P)\mu(d)\log d$ over $d\mid Q,d>D$ on the same slice with squarefree $Q$. Then for every fixed $B>0$ the original A012 residual obeys
+$$
+ R_S=M_D^{\rm sf}+R_D^{\rm sf}-M_S+O_B((h/m)L^{-B}).
+ \tag{2}
+$$
+Thus the complete nonsquarefree ledger can be removed on the **individual legal slice** with the precise Page correction. This is not a bound on a single divisor box or on the remaining squarefree tail.
+
+Here is the localization that a shell-average transfer would miss. For an actual prime $P$ every square-root divisor $b^2\mid Q$ has $(b,2n)=1$ and $(b,m)=1$ (since $b<P$ and the slice is legal). Through $b\le K_0^{2/3}$ elementary square lifts and CRT cost $O((h/m)\log(2Y_0)/Y_0+K_0^{2/3}L)$ for $b>Y_0$. Above that split write $Q=b^2 u$, $u\ll K_0^{2/3}$, and use C006's root $k/b\bmod n$. For each $(u,\text{root})$ the ratio of the two positive norm expressions $k+b\sqrt u$ is an integral norm-one element. In increasing order successive distinct elements have ratio at least $2+\sqrt3$ because its rational part is an integer $>1$. (The square $u$ case has no nontrivial such ratio.) Hence $O(L)$ solutions suffice over $1\le k\le K_0$; no high-half uniqueness has been presumed. Sum the C006 prime-power root bound over $u$ to get $K_0^{2/3}n^{o(1)}$ for this large-square tail. This is power-small relative to $h/m$ by the stated scale condition.
+
+Replace the squarefree indicator by $\sum_{b\le Y_0,b^2\mid Q}\mu(b)$ in the short block. The absolute short-divisor weight times $1+\sum_{b\le Y_0,b^2\mid Q}\mu^2(b)$ has squared sum $O((h/m)L^{C}+n^{o(1)})$ on prime-$P$ rows of the slice: expand two short $d$ tags and up to two square tags, count roots at their lcm with $m$ by CRT on integers with $(Q,2n)=1$, and sum the $O(1/p)$ local contributions of the first powers and $O(1/p^2)$ of square tags. Root rounding costs $n^{o(1)}$ since all short variables are subpowers. Cauchy with the square-tail count absorbs the error, including the exterior log weight. Now apply A012 (1) at modulus $m[d,b^2]\le m D Y_0^2<\exp(L^{.2})$. The combined root-class multiplicities and short weights save against its stretched error. With no Page term the local squarefree subtraction is $f_p-h_p$ at $p\mid d$, not $f_p(1-h_p)$, as in B013. For an odd Page conductor its term is present only if $q\mid[d,b^2]$. At $p\mid q,p\nmid d$ this forces $p\mid b$ with sign minus, and at $p\mid d$ the two terms differ by the $1/p$ lift. This proves (1); the even conductor is absent since all $Q$ tags are odd and $(m,q)=1$. Extend $b$ to infinity by absolute domination exactly as B013:45-51 (the signed root coefficient is bounded by the ordinary one), with $Y_0$ beating every log power. Proper quadratic prime powers on A012's interval contribute $O_B((h/m)L^{-B})$ by A012:69-82. The exact Mobius identity on real squarefree $Q$ proves (2).
+
+Since $M_S\gg (h/m)L^{-.1}$, (2) can be inserted in A012:85-90's squared negative-deficit criterion with **any fixed strict slack**. This is an arithmetic alternative on sufficiently long early-offset windows, including on chosen starts. It is **not** a transfer to C134's $X^{.52501}$ window. A013 already gave stronger global synthetic controls than are needed just to falsify a naive A012 model transfer; the new object here is the signed arithmetic on the actual integers, which that synthetic change does not preserve.
+
+## 2. A positive compatible pilot for the exact selected C134 margin
+
+**XR4 + XR3, C138:64-86, C139:80-108, C135:79-93, C134:55-91 and XR006 section 1.** Keep the same actual $E$ from A011 with endpoint convention in XR006 and the original $\rho=\lambda/L$. In one certified fourth role apply just C135's auxiliary one-position deletions and compatibility graph. With its $q$ retained candidates, $s_i=g(Q_i)/B$, $p=q^{-1}\sum_i s_i$, $r=\lambda/B$, $B=2L$, we have
+$$
+ Bq(p-r)=N E_n/64+O(L^2\sqrt N+X^{.24995+o(1)}).
+$$
+Both errors are $o(N\rho)$ while $N/L^3\ll q\ll N$ and graph degree is at most $X^{.00003+o(1)}$. Mark independently with probability $\alpha=L^4/(qr)$, keep isolated marks, and use C139's $\widehat p=q^{-1}\sum_i s_i I_i/\pi_i$ with their **original isolation probabilities** $\pi_i$. Use the reading zero outside the cap $Z\le2q\alpha$ for the raw count $Z$ of marks; inside, read the positive indicator
+$$
+ 1_{\widehat p\le r+cN\rho/(128Bq)}.
+ \tag{3}
+$$
+The sum of the expectations of these readings over the **actual** $n\in E$ is $o(1)$ for some fixed $c>0$ if and only if $\inf_{n\in E}E_n\gg\rho$. Thus this is equivalent to XR006's selected strict-margin test, not a two-sided approximation of C135's exact-price fourth power.
+
+Indeed $\alpha\Delta_{\rm graph}^2=o(1)$, so C139's connected-component tail proof applies with relative tolerance a fixed constant times $L^{-1}$. Its exponent is $\gg_c q\alpha r/L^2\gg_c L^2$. If $E_n\ge c\rho$ then $p$ is above the threshold of (3) by $\gg_c L^{-1}\max(p,r)$; if $E_n\le c\rho/4$ it is below it by that relative amount, uniformly even when $q\ll N$. This follows from the displayed balance and $q\ll N$, splitting at $p$ twice the threshold if needed. Cap failure is exponentially smaller by binomial concentration. Hence on the first case every reading has mean $\le\exp(-\Omega_c(L^2))$, and a single second-case row reads one with probability $1-\exp(-\Omega_c(L^2))$. Changing the fixed margin constant gives both implications. The extra queried long-window flags are at most $2L^4/r=X^{.00002+o(1)}$, compatible by isolation. This assumes the true short-deficient set and the candidate/graph data already available; those are not free observations. This gives a positive reformulation of **one unchanged strict margin** without polar cancellation, not a proved small expected reading on actual deficient starts, nor an algorithmic lower bound.
+
+## 3. Universal short lists retaining a sufficient signed high-half test
+
+**XR3 + XR4, C097:50-89, B095:55-65, B096:31-35 and XR007 section 3.** Keep the new $F,G_c,\kappa_c$ of XR007, the original B095 genuine prime first factor, raw exterior normalization, rough floor $Y^{.0464}$, and integer-endpoint log cells $H\ge Y/L^J$, $D\le L^J$ (fixed $J$, fixed nonnegative smooth offset weight). Let $Z_c=(M_c/P)L V_D$. There is one partition of all offsets $1\le k\le\lfloor2Y\rfloor$ into lists of sizes between $m=\lceil L^{2J+5}\rceil$ and $2m$, valid on **every** input and cell. On each input and list, after eligibility and at most 64 repairs, require separated offsets by $>Y^{.9}$, pairwise coprime $P_iQ_i$, and no mixed $P,Q$ relation on up to four distinct slots with each nonzero coefficient pair, coefficients and right side of size at most $Y^{.05}$. Normalize by the full offset count divided by the **original** list size before the original cell normalization. On every repaired list the unsigned $\mathcal L_c[R_0]$ reading exceeds $1.99 LV_D$. If a repaired list has no prime $Q$ its signed $G_c$ reading is therefore $<-.0803Z_c$. One reading $\ge-.0802Z_c$ on one such list suffices for a real pair **in the list**, even in the suppressed regime. The signed lower is not obtained.
+
+For a fixed start and cell the raw nonnegative $R_0$ samples are bounded by $C L^2$, with mean $\gg L^{-2J-1}$ by B096's real unsigned lower $1.994 LV_D$, $V_D\gg L^{-2}$ and the original normalization. Relative Chernoff at loss $.001$ costs $\exp(-c m L^{-2J-3})\le\exp(-cL^2)$, also for a random permutation block by conditioning the independent draws on distinctness (probability $1-o(1)$). Union over all integer endpoints, classes, starts and lists. Repair by C097's greedy method on the full eligible list, then take each cell. At each exposure a previously kept eligible product has boundedly many prime factors $\ge Y^{.0464}$; Hensel is not needed to count their at most three residue classes in a new offset. The bad-relation polynomials are nonconstant with degree at most two and the coefficient/offset count is $O(m^3Y^{.45})$. With the separate interval separation cost, the total conditional discard probability is $Y^{-.0464+o(1)}$. Union over $Y^{2+o(1)}$ start-lists and at most $(2m)^{64}$ sets of specified discard positions ensures at most 64 discards per start-list. The normalization makes their unsigned loss $O(L^{2J+2}/m)=O(L^{-3})$. Thus each retained unsigned amount exceeds $(1.994\cdot.999-o(1))LV_D$. XR007's nonpositive $F$ on composites proves the signed implication. We have preserved the **unsigned** mass only: an absolute accuracy on the whole signed crossing relative to tiny $Z_c$ would require a suppression-dependent larger choice of list size. This is an existential partition from genuine data, not independent prime experiments or a new lower bound on the signed part.
+
+## 4. A close-zero starvation cap on the exact named reverse sample
+
+**XR2 + XR3, C055:21-68, B055:5-16 and 69-77, B056:5-15, B062:67-105, B063:68-99, B064:7-34 and 38-69, B065:20-34.** Use C055's *same* possible Page character and zero, $w\le\exp(L^{4b})$, $t=Y^{\beta-1}$, $\Delta=1-t^2$, $L=\log Y$. On an A011-deficient row retained by C055's comparison one must have $A_w=1$ and $1-t\ll L^{2.1}\exp(-4L^{3b})$. This is a hypothetical close-zero branch only. The following cap in fact holds at **every** $A_w=1$ row with these proximity assumptions, including a named row outside C055's retained set, unless it has the one matching kernel. Use the exact B055 high-half reverse quantities: $H_n=(n/2)V_n(Y^{.10})$, $S_n=\sum U(p)\Theta(Q)$ with $U$ the squarefree $.10$-rough linear at-most-two-factor indicator, and $T_n=\sum_{p\ {\rm prime}}\Theta(Q)$. Then
+$$
+ S_n\ll\Delta H_n,\qquad \#\{U(p)=1,Q\text{ prime}\}\ll\Delta H_n/L .
+ \tag{4}
+$$
+This is not the B055 Markov count on $w\mid n$. Indeed $A_w=1$ means **every** unit quadratic value has positive sign, also on every legal pair of residues. Use B065:20-27's actual cap on each legal class. Its B062/B064 oriented upper does not need $\chi(p)=-1$: only the identity $\chi(Q)=1$ is used in the divisor switch. The preprint-based local distribution and nonmatching condition are retained. All physical reverse rows are legal because their prime factors exceed $w$. For conductor primes $p\ge5$ C055's local classification forces $p\mid n$, so $f_p(n)=0$; also $f_2=0$, and at $3$ the omission costs at most a factor two. Thus $V_n^{(w)}(Y^{.10})\le2V_n(Y^{.10})$. The cap per class is $O(\Delta Y V_n^{(w)}/(\varphi(w)L))$ in counts; there are at most $\varphi(w)$ classes, proving (4). The matched kernel itself has genuine high-half pairs by C019:7-13 on the same close-zero premise.
+
+For the exact B056 center $c$ the measured composite debit is $\mathcal D=cS_n-T_n$. Formula (4) gives $|\mathcal D|\ll\Delta H_n$; it does **not** give a relative saving $\mathcal D/S_n$ where $S_n>0$. Such rows enter $E_B$ for large $Y$ because the cap is $o(H_n/L)$. Under the stronger C055 converse $1-t\le L^{1.8}\exp(-4L^{3b})$, almost all in each $A_w=1$ class also lie in actual $E_A$ (the absolute C055 loss is $o(Y/w)$). On a fixed positive fraction of that class B065:30 supplies $\gg\varphi(w)$ successful negative-linear-sign offset classes, hence the true negative-sign mass $T_n^-\gg\Delta Yw/(\varphi(w)L)$. The translated B064:28-34 first moment, omitting primes of $w$ and using $V_n\le V_n^{(w)}$, allows retention of a positive fraction with $H_n\ll Yw/(\varphi(w)L)$. Thus $T_n/S_n$ is bounded below there by a fixed positive constant and the exact composite debit is $\le(c-\delta_1)S_n$ for some $\delta_1>0$. This is a real conditional calibration on those actual short-deficient inputs, not a bound on pair-free rows.
+
+For comparison the true positive-linear-sign mass satisfies
+$$
+ \sum_{n\equiv a\ (w)} T_n^+\ll\Delta^2Y^2/w
+$$
+on each such class. In the transposed B064:38-69 comparison per legal offset class, use $P$ in $[1.5Y,4Y]$ and one fixed nonnegative smooth majorant for $k/Y\in[.5,2]$ supported away from zero. The complete root means and GM powers are unchanged by fixed compact bounds. The actual quadratic prime majorant $\lambda_\chi(Q)$ has at most $O(\Delta Y/w)$ mass per $P$ once the single matching transposed discriminant ($4P-1$ squareclass) is excluded. The aligned sign $\chi(P)=-1$ in the archived lower avoided that discriminant automatically; here discard its $O(\sqrt Y)$ primes in the **upper**, costing only $O(Y^{1.5}L/w)$ by the trivial offset count, negligible by the effective $\Delta\ge Y^{-o(1)}$. The Page prime upper in each positive $P$ class is $O(\Delta Y/(\varphi(w)L))$. Multiply the two counts with log weight and sum over legal offset classes. Markov at $\sqrt{\Delta L}\,\Delta Yw/(\varphi(w)L)$ leaves only an $O(\sqrt{\Delta L})$ fraction of exceptions. Consequently on the above positive fraction the actual matched $T_n^+$ is $o(T_n^-)$, not merely a smaller expected count in a model. These conclusions inherit the high-half preprint input, do not assert an exceptional zero exists, and do not bound the remaining real deficient inputs or any single pair-free candidate. Short and high-half offsets remain different.
+
+## 5. A sharper physical high-rough debit with the same B180 taper
+
+**XR5 + XR6, B180:13-33, B181:14-38, B017:38-57, B080:15-39, B150:20-42; A180/C181 local-product comparison.** Keep the exact physical statistic $\mathfrak A_\epsilon(n)$ of B180 (61), same high half, genuine $P$, original two marks and signed weights and $\psi$, $a=.08$. Restrict its **physical** rows to $P^-(Q)\ge n^{.251}$ (with $\epsilon<.251$). On the B080 fixed-band regular sequences, or uniformly under the original #003 amplitude input to B150, the limiting upper of this restricted statistic is less than $.003727$ in units of $W_A$. In particular this bounds every active squarefree semiprime contribution, without inferring an improvement on B183's overlapping $.08$-rough sum.
+
+Indeed every active divisor $h$ has log exponent in $[.498,.531]$. On the stated sector it has at most two factors, and B181:27's two-factor coefficient is nonpositive. Keep it or discard for an upper only. For a prime $h=q\mid Q$ of exponent $u$ in that band, in its actual root classes use a joint integer Selberg square for $P$ and $Q/q$ with radius $R=n^{(.9999-u)/2}$. Both are free of all primes below $R$ on these rows even if $Q/q$ is composite; $R\le n^{.25095}$ and $q>R$. At $p$ in the sieve the survival is exactly $(1-1/p)(1-f_p(n))$, since division by $q$ is invertible, including the primes of $n(n+1)$. Along the regular slab laws the normalized logarithm of the reference product is the sum of two independent canonical dimension-one limits: take Laplace products from the two survival factors, with arbitrarily small lower exponent cost by the uniform bound $f_p\le2/(p-1)$. Its CDF at one is $e^{-2\gamma}/2$ by convolution of the two $e^{-\gamma}x$ laws up to one. Thus the marked mass upper in $W_A$ units is
+$$
+ (1+o(1))\frac{2 e^\gamma\cdot .08}{((.9999-u)/2)^2}f_q(n).
+$$
+Here the survival ratio is $.08/((.9999-u)/2)$ and both the actual interval length and the factor $\log n$ in $W_A$ are kept. The rounding from the square and at most two initial roots sums to $n^{.9999+o(1)}$ since $qR^2=n^{.9999}$, negligible at the actual denominator. The uniform positive coefficient $.736$ in B181, $\psi\le1$, and the fixed-band limit reduce the price to the 10,000-cell outward integral on $[.498,.531]$ of
+$$
+ .736(.531-u)\frac{8e^\gamma\cdot .08}{u(.9999-u)^2}.
+$$
+Use B151:82's $e^\gamma<1.78108$, the left endpoint for $(.531-u)/u$ and the right for $1/(.9999-u)^2$. Exact per-cell ceilings at scale $10^{14}$ sum to $372652390750$. This is a separate upper on the genuine restricted row sector, not a subtraction from B183's upper or a continuation to less rough factors. The same arguments in finite rational bands with strict slack and B038 leave only $O(1)$ possible exceptional squarefree kernels per shell. Nothing in this estimate excludes a single failed row, even on the regular kernels.
+
+## 6. Same-quadratic-prime partners have different squarefree kernels in a short dyad
+
+**XR6 + XR5, XR007 section 5, B240:46 onward, B handoff-240:68-82, B241:55-66, B249:56-69, B250:44-60.** For $s$ squarefree, if a genuine prime has representations
+$$
+ q=s v^2+k^2=s u^2+j^2,\qquad u,v\ge1,
+$$
+there is no distinct start with the same $s\ge2$. Indeed for $q>s$ choose the sign of $j$ with $ku\equiv vj\bmod q$ from the two congruences, and set $A=(kj+suv)/q$, $B=(vj-ku)/q$ as in XR007. Then $A^2+sB^2=1$, and $v=uA+jB$, $k=jA-suB$ exactly. For $s\ge2$ it forces $B=0$, $A=1$. At $q=s$ prime the only possibility is root one and zero offset. For $s=1$ the only additional possibility is the swap $u=|k|,|j|=v$, which exits the $(X,2X]$ start dyad if the original offset is at most $\lfloor\sqrt X\rfloor$ (its other start is $k^2\le X$, hence outside). In particular these kernels are pairwise distinct among the short-offset starts for one given quadratic prime.
+
+The **same-$Q$** partners of B241 satisfy this offset restriction (the handoff trims the ends, $H\le X^{.49}$, and both shift signs stay in the dyad). Thus deleting any arbitrarily selected $K$ whole squarefree kernels costs at most $K$ partners per hit **on either side**, deterministically, even for an adaptively selected kernel list. B241's natural lower still holds there if $K=o(D_*F_n/\log X)$, on its original #003 scope and exceptional sets. For each B250 cell its two genuine representations of that very same $Q$ also have different kernels; make no claim between different cells, or for B248's same-$P$ changes that change $Q$. B249's ability to reach a prescribed *residue class* cannot therefore be read as ability to reach a **named member** of the source's own kernel in that class, even when such a member is in the dyad. This is exact arithmetic, not flag mutation or a counterexample to Sun. In particular the $O(1)$ exceptional kernels of section 5 remove only $O(1)$ partners per fixed shared $Q$; that estimate on the remaining partners is on their separate high-half windows and cannot be moved back to the source.
+
+## Coverage and limits
+
+Full scheduled reads A/B/C012-013 (XR1), 054-055 with their 055 handoffs (XR2), 096-097 (XR3), 138-139 (XR4), 180-181 (XR5), 222 (XR6). None missing; 33 more archive files, now 231/750 (77/250 per original lane). Targeted later passes and handoffs cited above are separate. Each of the six seats originated and cross-checked a concrete contribution. We have an exact way to pay the nonsquarefree ledger in a specified A012 legal slice, a nonnegative reformulation of the real C134 selected-row margin, and a concrete algebraic obstruction to transposing same-prime links within a kernel. The selected expected reading, genuine composite-only signed upper/lower and actual named-start prime overlap all remain unproved. A50/B45/C55, unchanged. Internal checks only.
