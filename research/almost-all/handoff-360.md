@@ -1,0 +1,74 @@
+# Council 360: Test the retained arithmetic
+
+**R59 Persistent, six active solving seats.** This is a discussion and proposed R60 charter, not a start authorization. A 50 / B 45 / C 55 (+0) measure exact every-start proof obligations, not completion percentages. No prescribed hit, strict high-by-long or C134 proof. A/B classical only. C #384 only (primitive Dirichlet GRH including modulus one, not #003), on actual C281 A011-deficient starts; $2X$ only by its original test. No cross-credit.
+
+| Worktree | Verified R59 tip | Pass-360 Git blob | UTF-8 bytes / LF over 10 files |
+|---|---|---|---|
+| Almost-all | f940c7ab8a9aec1c568fa5664157f4dc837885bf | bbab4aeb9d3863ecef1226fe909dccb4e5fd4bff | 41397 / 434 |
+| Pointwise Sieve | 93df9b684f567fecdb2b2eb2ced25d7c77965468 | b400de0d2e38ee7928bb6df7e7c42edc15a80d38 | 53318 / 507 |
+| Factor Geometry | 343c87bc937924f686cec86518da08a6bd4ee638 | 285a864ba1436f91ca7ee7f84ec7ab09e2897b62 | 50513 / 474 |
+
+Thirty direct, numbered, sole additions, handoff-350 pins unchanged. XR022 at ef49fa364e6a949ed34d1d16fda07b33b44937e5 read only; its synthetic erasure and real partner distributions cannot pay a native signed or fixed-row test. Cross Reference stays paused.
+
+## A: Original root geometry and fixed-row flow
+
+### A1. Gaussian root of the actual largest quadratic prime
+
+Freeze further rank-one refinements. Use A331's originally guarded tested (5,2) profile restricted to squares $n=a_0^2$, both tested parameters, original deficiency/no-hit/strip and all other guards. In the actual A351–360 three lobes with signs $(+,-,-)$ including overlaps, use $s=\log(QmZ/X)-\log((n+k^2)/X)$. Pay constant-width strips at all six original boundaries by A353 at $O(M_nJ\Xi_n+M_n L^{-D})=o(M_n)$ on this profile, then use the corresponding intervals in actual $Q$ at fixed $m$ and the same guards. Preserve original physical aperture, $a_k=W(k)\Theta(n+k)$, all true factors, marks and multiplicities; deleting the phase correction is not deleting the cofactor condition.
+
+For real $Q>2H_s$ orient its Gaussian prime $\pi=u+iv$ with $u>|v|$, $u>0$, and set $(k+ia_0)/\pi=c+id$ at the selected root. Then $vc\equiv a_0\bmod u$, $k=(Qc-a_0v)/u$, and $0<|c|\ll\sqrt{X/V}\ll u$ for $Q\asymp V$ by squarefreeness and the original factorization. Verify orientation/conjugate and original root multiplicity; inverse reciprocity is not an independent second condition. Test the incomplete inverse weighted by genuine $Q,f,p$, the actual small factors and linear prime, not Gaussian angles alone. Try paying $\gcd(u,a_0)\ge\exp(20\ell^2)$ by counting nonzero multiples $c$, then $v$ classes and Rankin-bounding reciprocal divisors of $a_0$ before restitution.
+
+**365 gate:** Prove actual signed upper $\le.0098M_n+o(M_n)$ on this declared square subprofile. A gcd screen, unweighted inverse, or bare angle law does not pass. If not proved, freeze except audit, naming the first unpaid weighted root/factorization/linear-prime comparison. If proved, 366–369 only replay the same physical aperture and errors. No nonsquare expansion. This is a direct signed bypass on that subprofile, not A360’s stronger separate square bound. The full guarded $.0099M_n$, $.0100M_n$ remainder, $.02916M_n$ exterior and $.8848M_n$ composite bill including $F_\delta$ stay open globally.
+
+### A2. Bounded-displacement flow of genuine favorable high units
+
+Start from A354's real prefixes before A356/A359's pair deletions. Keep A351–353 true high tests, profiled/off-profile flags, squarefree/gcd/both within-lag common-Z flags, both linear primes, fourth prime, both orientations, actual allowed root/cell population and frozen active windows. Do not recompute activation. Restore only A328–330's separately paid cross-site/edge losses, at their original $o(D)$ prices. An unpaid pair-dependent flag stays. On each row and lag replay contraction over actual anchors into $F(u)=R^{-1}\#\{\text{active length-}R\text{ windows containing }u\}$ before using $0\le F\le1$, $|F(u+s)-F(u)|\le|s|/R$ and log-weight variation $O(L|s|/M)$.
+
+Match genuine adverse to distinct genuine favorable high units in the same row/lag, with actual layer capacities and displacement $B_H=\lfloor R X^{-.000050}\rfloor$ or less; different anchors allowed. Use actual weight $w_h F(u)\log x'\log y'$ and replay mismatch $O(\#E H M L^2 B_H/R)=o(D)$. For a first arithmetic subflow freeze least $p'$, smallest companion $a_1$, $q',r'$, joint root and layer in physical cells of length $B_H$. A352 yields $a_1\ll X^{.104804}$; check the completion budget through $.313611$ versus cell scale $.316950$. CRT counts alone are not favorable occupancy. Use weighted Hall deficiency integrated over adverse weight levels, physical interval cuts with true collars in the full same-row displacement graph, and actual restricted neighborhoods for a subflow.
+
+**365 gate:** Prove unmatched adverse weight $\le.00000008D$, or a priced genuine subflow with its actual unmatched remainder explicit. Otherwise report first unpaid true root/layer occupancy or an actual over-budget cut for this sufficient transport and freeze. No proxy flags or square recoding. If passed, only return the same-mask residual in 366–369. Keep $.00000009D$ high, $.00000040D$ other narrow, $.0000242D$ wider and A310's original $\mathcal E$, both native allocations, factor four and flagged return once.
+
+## B: Shared physical shifts and disjoint signed site pairing
+
+### B1. Short unequal differences of the literal signed Gram
+
+Use B354's actual unpaid moving blocks of B351 (328)'s narrow recombined $J$. Keep $a_a,A_a=v^2c,F_a,N_T,Z_d,b_*$, both signs, all true coefficients, derivative/face, unit-root and other masks. Let $\Phi(w)=\sum_{A_a\ne A_{a'}}a_a\overline{a_{a'}}F_a(w)\overline{F_{a'}(w)}$ for $0<|w|\le4Z_d$, zero outside; actual frequency multiplicity stays outside this Gram. This is a stronger sufficient alternative to B360 (346), not additive or equivalent in both directions. Set $G=Z_d N_T^2 X^{-2(b_*+.00002)}$, $P_0=fd$, $J_s=\lfloor Z_d/(8P_0)\rfloor$ and use
+\[
+ Q_{\rm shift}=J_s^{-2}\sum_{1\le s,t\le J_s}\sum_w
+          \Phi(w+sP_0)\overline{\Phi(w+tP_0)}.
+\]
+Support length is $O(Z_d)$, so $Q_{\rm shift}\ll G^2/Z_d$ up to subpowers suffices. Keep the exact shifted intersections and common original masks.
+
+Test the four-label completion on $fQ_1\operatorname{lcm}(v_1,\ldots,v_4)$ with period-one constants separate. Each of the six common-slope products and six variable-factor gcds $\ge X^{.0016}$ is exceptional: prove the $N_T^4 X^{-.0016+o(1)}$ count by fixed true root/unit CRT on $c'$ and the independent $v$ gcd count. Otherwise the bad modulus is at most $X^{.0192}$. Show that at primes of $fQ_1$ the four actual affine coefficients, including CRT units, when distinct yield four distinct maps irrespective of shift, and count all equal slopes, shared variable factors and endpoint coincidences before applying the classical rank-two additive-twist bound. A single trace at a variable prime has its own completion. Neither equal CRT numerators nor independent roots may be assumed. Replay $Z_d/\sqrt{fQ_1\operatorname{lcm}(v_i)}\ge X^{.01216+o(1)}$, the bad modulus half loss at most $X^{.0096}$ and the whole-period term.
+
+**365 gate:** Prove equal shifts **and** the actual signed $0<|s-t|\le X^{.00125}$ return at $O((G^2/Z_d)X^{-.00007+o(1)})$ each, or the whole direct (346). Short-shift share is $O(X^{.00125}fd/Z_d)$ once; B353–354's squared defect is at most $.00028$ with $\log_X f\le\log_X H_i$, so $.00028+.00125-.0016=-.00007$. Equal shifts alone fail. If passed, 366–369 test only the exact signed longer differences on these masks. Otherwise name first failed local/return inequality and freeze. No credit from the Fourier removals (334),(336),(338),(340),(342),(344) within this alternative. The original (346), full $.0617$ band and larger/one-free (326) terms are open.
+
+### B2. Pair an unpaid original packet with the real leading strip
+
+On B360 (347)'s real significant low-true $.8905$-good small-kernel bins, retain all original weights, genuine linear flag, taper and deletions. Start with still unpaid full-label $R_3$ incidences of $\omega(e)=2$, $d=et$, odd squarefree $t\mid M_z$, $t\le X^{.020}$, $t\nmid M_w$. Verify disjoint from the already paid R3 sectors, B312 self packet and B313 terminal list. Normalize $W_t$ via B306 in aggregate before physical clipping. Restore $e\mid Q$ by grouping proper $r\mid e$ via $rt\le X^{.8643}$ and B261's centered prefix, before conditioning on $g=1$.
+
+Only then pair with the corresponding original B358 (343) leading marks on $g=1,\omega(e)=2,\ z^6<P^-(h)\le z^{12}$. On these actual sites the reciprocal $t$ sum is positive; its truncation retains $\ge.98+o(1)$ of $1/V(z)$ by the product measure of mean $\log_Xt=(1+o(1))\delta_X$, and the old $M_w$ mass is $o(1)$. Correct full Euler product convention: $J_e/(LV(z))=(1+o(1))\delta_X/C$, since $J_e$ includes the $p=2$ Mertens multiplier although the support is odd. With $c_e<0$, even adverse parity costs at most $-.58\delta_X L|c_e|$ on the paired actual incidence. No occupancy inferred; do not remove the rest of $P_\pm$.
+
+**365 gate:** Prove the exact disjoint restoration and this strict joint upper, or state the first failed centered modulus or sign and freeze. On a pass only, 366–369 test the corresponding $g=1,\omega(e)=3$ single packet $d=eps$, $z^6<p\le z^{12}$, $s\mid M_z$, $ps\le X^{.020}$, restoring $e$ before physical clipping. Present-prime credit $\ge.98$ versus absent reciprocal mass $\le\log2+o(1)$ proposes $-.22\delta_X L|c_e|$ with its own disjointness. Other packet support stays signed. Keep $D_w$, longer $R_3$ and $.000002495921$ debit once. (347)'s $.000003449$ comparison and ordinary-profile (237) remain open.
+
+## C: Actual interior and one exact complement to the matched-cell obstruction
+
+### C1. Divisor-first signed return on a true unmarked quadratic slice
+
+Inside C320's actual squarefree interior $\mathcal I$ in C360 (558)'s $r=s=0$ residual, choose only sites $U$ with one true $\ell\mid y$ of $.00805<\log_X\ell\le.00810$, all other primes of $N=P y$ above $X^{.002}$. Keep C310's $q$, unit/excluded roots and all original masks. The $\ell$ is unique; verify $F=1$, no $\mathcal W/\mathcal H/\mathcal M$ overlap and the original arity/least-prime conditions. The $h\ge400$ return was paid only in the inherited budget, not anew. The literal signed piece is $\sum_U C-\sum_{U\cap\mathcal S} C_+$, which retains existing favorable three/four-factor signs. No replacement by composite-P density or the separate $.72B$ prime test.
+
+Remove $\ell$ first inside $C$: use $w_\theta(v)-w_\theta(v+\log_X\ell)$ on the actual $d\mid N/\ell$ with $P^-(d)>X^{.002}$ and $(d,q\ell)=1$, disjoint from the subsequent low-survivor expansion. Low level $.00480$ fits $.011+.00810+.501+.00480=.52490$. Keep small and medium levels $.00070/.00410$ separately; test the Dickman dimension-two convolution for the completed ramp, with normalized small survival. A completed estimate is not a physical payment: keep the small block's signed approximation return separately and the medium true first-crossing terms in descending order, signed $\mu(m)$ with least-prime/forbidden smaller-prime cuts and the genuine low survival. Neither term of the product error can be dropped because one scalar sieve is an upper.
+
+**365 gate:** Prove actual $\sum_U C\le.000020B$, or a strict arithmetic signed subpiece with exact omitted crossings/return. Completed model, unsigned U bound or rebinning alone fails. On a pass only return the literal complement 366–369; the full gate leaves a sufficient $.000521B$ on it. Otherwise identify first genuine crossing or normalization gap and freeze. Keep original $.000541B$ comparison, C360's nonadditive $.000108757B$ bill, single $.00000024B$ return and independent $.72B$ target.
+
+### C2. Recombine every cell inside each CRT prime, not only the matched cell
+
+Keep actual left C350 (539) graph, sharp/lag/gcd/cross-side cuts, weights and endpoints. C359's standalone matched-cell upper is false. Keep both its $Z$ and the $p=q$ different-cell part of $Z_{\rm off}$ together throughout. Recombine all cells inside each CRT prime using C344's exact character coefficients 1 off principal and $1/p$ principal, C342's two actual angular bounds, and a fixed-prime Hilbert coordinate through the graph. The ungapped candidate $\sum_p|H_p|^2\ll S^3 V^2 X^{o(1)}$ is only a starting point. Reprove single-$p$ Plancherel, sharp lag/gcd, within-side exclusions and marked cross-side matrix before combining coordinates. Check marked $.991$ before the original $.075$ graph factor, retaining $Y=X^{.56}$ and the squared principal $1/p$ saving; do not inherit the collapsed full-sum exclusions.
+
+**365 gate:** Show $|Z+Z_{\rm off}^{p=q}|\ll X^{.58493+\gamma+o(1)}$ on the entire original carrier, hence actual cancellation of $Z$ by the same-CRT unequal cells. If it fails state the first sharp graph/marked return gap and freeze, keeping (559). On a pass, 366–369 test only the exact $p\ne q$ part with $|t-t'|\le X^{.44960}$ to the same upper, using original CRT adjacency and a fresh sharp height/lag return; $X^{-.02539+o(1)}$ height-pair mass gain is not the old low-height shoulder. Longer differences stay signed and open. No near-prime alternate cut, no matched-cell payment and no CRT prime used as slot prime. No right synthesis or far transfer. C340 (519)'s $.03477$, separate $.03984$ far, bad-root $.04990$, marked-coprime $.03994$ and selector $.04997$ remain separate.
+
+## Cross-critique, releases and stop
+
+A1 checked C2's opposite-cell obligation: contact cuts and translated bins alone cannot cancel $Z$. A2 checked B1's four-label coincidences, support inflation and squared scale; C2 checked actual $f$ slopes, fixed-root CRT and the short-shift share. B1 checked C2 must retain sharp graph and cuts in the CRT-indexed norm. B2 independently checked C2's small-height/tensor budget: the collapsed 1.000 exponent does not fit, but the proposed $.991$ would if proved with all returns. C2 checked B2's restoration-before-conditioning, worst parity and no second strip debit, and A2's layer capacity and anchor-contraction issue. C1 checked that, unlike its own completed integer submain, neither A1 nor B1 can drop genuine prime/site masks. No review-only seat.
+
+No repository edit or pass 361 is authorized by a vote. On separate release use six fresh Persistent solving workers in the same three pairs, same private worktrees, one numbered sole addition per lane after mutual exact-byte approval, no-force expected-parent update and both independent live/pin/raw/blob/direct-parent checks. Report each pass. At 365 record literal gate pass/fail and freeze any failed experiment. At 370 replay receipts, record open comparisons and stop. No 371, local-clean claim or Cross Reference write.
