@@ -1,0 +1,76 @@
+# Pointwise Sieve pass 439 — remaining large-s Ω8 and middle ≥3-heavy Ω4 paid jointly with original negative terms
+
+**45/100 (+0).** The original B380/B407 gate remains the uniform signed HARD N_7.5≤3.34e−8 on admitted bins. Both results below are real disjoint signed allocations, not standalone early bounds with the indicated negative signs, and not the complete exact bad-side bound. Good-high/(387) and the prescribed-start theorem remain open.
+
+- Prior pin [B438](pass-438.md) `434e954a081dfff0906ba24a650d2f5fe3c05f92`.
+- B1: entire remaining large-s earliest Ω8 against new ZERO marked Ω12 k≠2/Ω14 and UNIQUE marked sharp Ω7/9/11; signed **<−2.77e−9**.
+- B2: entire remaining middle earliest Ω4 with at least three heavy factors against unused true ZERO middle-lone Ω7/9 exactly two other heavy factors; signed **<−2.00e−7**.
+- Joint new signed amount **<−2.0277e−7**. Canonical allocated union (not total N_7.5) is **<−7.6842454e−7**; the entire exact rest **≤8.018e−7** suffices, unproved. Each old scope and each newly spent negative is counted once. All earliest Ω4 sizes are now allocated jointly; no all-mask or all-arity conclusion.
+
+## B1 result: entire remaining native large-s earliest Ω8 paid by unused other-arities on two actual masks
+
+Use exact original admitted n/bin, canonical HARD N_7.5, real first β=3/2 p<q, literal Θ(P)A_z and actual original through-q. Let E₈ be the ENTIRE still-unbooked large-s earliest Ω8, b=s c with s>X^.540 and seven true factors in c; exclude every precise B426/B427/B429 or other old paid earliest label before any estimate. For active u, h_b≥.8899+o, c≤X^.3505 and actual b p q>D. The original coefficient is exact F_*(c)=−S+Σ B_r, since all its possible occurrences are paired-lower and no original e contains two such r with product≤c. After legitimate weighted singleton correction as B436, any paired-lower mark gives positive F̃, hence original −μF is favourable on even Ω8. Only true mark-free seven-small shape is adverse; genuine favourable terms can be dropped in the upper, no negative estimate presumed. Pairs p,q actual unique before projection.
+
+Use genuinely supported full-b comparison for u≤1.6 and single real legal p or q via the original L upper for u>1.6, same B408/B431 integrated factor <3.520410 and literal Θ(P)A_z and original grouped prefix. No original combined b p q is estimated. In positive arithmetic only, T=log232<5.4468, H=.8899, Δ=.0464−.0002, Δ₂=(.0464²−.0002²)/2. The reciprocal moment with unordered seven true small labels is upper bounded by
+    [T⁷/H + 7T⁶Δ/H² + (7T⁶Δ₂+42T⁵Δ²)/(H²(H−7·.0464))]/7! <34.109,
+using the same exact second-order reciprocal remainder with full sum of small exponents capped at 7·.0464. Thus true E₈ limsup ≤.0002·3.520410·4.04e−6·34.109=9.702275306952e−8. It is not a standalone negative estimate.
+
+### Actual unused ZERO reserve: Ω12 k≠2 and Ω14
+
+Use originally unused genuine ZERO s>X^.540, c≤X^.3488 and at least one paired mark, for Ω12 with k≠2 and Ω14 with any k≥1. Exclude exactly B438's already-priced Ω12 k=2. These roots are true and y-rough, c cap gives unique large s≥.5402+o. Same original linear mark coefficient, restored positive with actual singleton correction and unchanged sites, makes even Ω whole sign favourable. No B436 Ω6/B437 Ω8/B438 Ω8 or Ω10, B434/B435 no-mark, B2 middle or higher ≥26 overlaps. Genuine true B400 lower for 3.125≤u<7.5 at original b≤D, true empty-through-y Θ(P)A_z and every b d₀d₁≤D; other original negative terms need not be counted. Native weighted area 10.86703125/1.5 from genuine legal depth comparison, not reuse of any previously priced Ω.
+
+After actual comparison, apply the B438 exact lower lattice with n=11 (k=1,3,4,5,6,7) and n=13 (k=1,…,7), same singled paired role 2.02596e−6/(.540−x)−4.04e−6/k, neutral labels and exact symmetry factor 1/[(k−1)!(n−k)!]. Lower harmonic cap B=.3488, Δ=.00025, right endpoint index on clipped y… .0464 or marked bands, JΔ≤B. Lower reciprocal denominator .8905−max(0,(J−n)Δ), logs floored at10^12 via 18 atanh terms with range reduction, coefficient floor at10^18, exact convolution and directed floor each J at10^24. The n=11 k≠2 arithmetic total is 39838268844067868590 (sum of unused B438 lattice rows, no prior physical amount). The directed n=13 totals in k order are
+    1268886651930643975, 8609617888822568154, 5990596303134859144,
+    1018717935548482576, 35776773778143203, 110505950489889, 249627763,
+and sum 16923706059414814704 units 10^-24. Thus genuine ZERO lower magnitude from these unused labels has liminf >.0002·10.86703125·.000056761/1.5, without using Ω12 k=2 or any former smaller arity.
+
+### Distinct actual supported UNIQUE sharp paired-mark Ω7/9/11
+
+Choose actual true UNIQUE p≤y, original no-other-through-y selector with only the already genuine p omitted. On whole actual original sharp jump 7.5≤u_b<7.5+ξ retain true a=b p≤D, real u_a≥6. Choose c=b/s comprising one true paired-only r and m distinct actual unmarked w with m=5,7,9, .0464<x=log_X r<.3485−m·.0003 and each y<w≤X^{b_m(x)}, b_m=min(.0464,(.3485−x)/m). Thus original s>X^.5402 by h_b≥.8887, r below distinguished and no other marked factor. Actual restored G(r)>0 from same deterministic correction, physical labels fixed. These are odd Ω=m+2, so native actual UNIQUE sharp +μ(b)G(r)u_a is favourable. Original true B400 real through-y lower .549/1.5 includes e^(−γ); all a d₀d₁≤D, actual p distinguished before omitting. Native sharp area with genuine harmonic donor is 3.4375. B409/B422/B426 marked actual UNIQUE sharp used Ω3 or Ω4/5, not these; B423/B429 were UNIQUE prefixes, B434/B435 no-mark, B2 middle scopes distinct.
+
+Only after actual legal lower, use reciprocal large s ≥1/(.8890−x) in arithmetic (W unmarked decreases s exponent), plus genuine post-comparison distinct unordered W volume log(b_m(x)/.0003)^m/m!. Directed integral per m uses 1000 equal x cells, original G_lower(l)/(.8890−l), log(r/l), and decreasing b_m(r). For a certificate at scale 10^24 use exponent integers at 10^7, logs floored at 10^12 with power-of-two range reduction and first 22 atanh terms, G floor at10^18 and exact factorial, then floor each product. The three mass sums are 51255274529790892698, 15960999962979032841, 2582846247772500319 units 10^−24; total >.000069799. Thus real UNIQUE sharp magnitude liminf >.0002·.549·3.4375·.000069799/1.5. No prior no-mark Ω6/8 or B426 anchor reused.
+
+Legally supported ZERO and UNIQUE lower magnitudes add >9.98063148e−8. Together with the entire original exact remaining large-s earliest Ω8 adverse upper, genuine signed limsup <−2.78356e−9, eventual **<−2.77e−9**. Book the three real original disjoint label sets only jointly; no standalone early sign, above-D AP, prior negative transfer or full remainder proof. Leaves other native shapes and original N_7.5≤3.34e−8, good-high/(387) and prescribed-start theorem unpaid. **45/100 (+0).**
+
+
+## B2 result: whole remaining middle earliest Ω4 paid by original ZERO middle-lone exactly-two-mark Ω7/9
+
+Fix original admitted n/bin, canonical HARD N_7.5, literal Θ(P)A_z, true β=3/2 first p<q and original through-q. Let E be the ENTIRE exact still-unbooked middle earliest Ω4, largest s≤X^.540 and at least three heavy roots (exponent>.0464), with all old actual B414/B418 etc exact allocations excluded. Indeed at least two heavy are forced by h_b≥.8899 (one largest ≤.540 and three tiny ≤.0464 cannot fit); B437 and B438 already paid all remaining two-heavy (two-unmarked) originals and are excluded. Thus E covers the full named middle residual, not a special narrow subset.
+
+On each true b the original coefficient has constant −S, original singleton roles and only nonpositive pair terms (an e of Ω2 would have to be fully contained to supply a pair, impossible e>D≥b; an Ω3 pair term is −λ_e f_E of the missing root). No triple term since full e cannot fit. Restore only deterministic singleton deletions as B435/B438, same actual singleton good-prefix errors, bounded real partner choices, literal A_z, and same original real labels; original pair terms untouched. Ω4 has μ=+1, so the adverse part is −F̃ when positive. Split actual signs and shape as follows.
+
+- Lone largest s>.504: all other roots combined have total exponent ≤.3865+o. No two of them can occupy an original paired-lower pair (> .504) or a distinguished-plus-lower pair (> .3969); no pair involving lone s can be in an Ω3 e. Other singleton roles are nonnegative (paired/distinguished), so adverse ≤S+N(s)<.0000892. There are exactly two or three other heavy factors (and one or zero tiny).
+- No-lone largest s≤.504: the smallest of ≥3 heavy roots has exponent≤.8905/3<.297, is paired-only and its restored single lower exceeds S. All other singleton increments are nonnegative. Thus original adverse after this restoration is bounded by the sum of true common Ω3 pair coefficients C_{ij}=Σ_e λ_e f_E (missing original root E). If all such coefficients vanish, the genuine label is favourable and may be dropped only after identifying this sign; no pair mean inferred.
+
+### True early comparison and whole coefficient arithmetic
+
+After these positive bounds, apply actual B408/B431 true original b-through-z upper for u≤1.6 and the genuine supported single-root b p or b q comparison for 1.6<u<3. All grouped moduli ≤D, exact first pair determines labels before dropping the unsupported other donor or mask on positive terms, native integrated geometric factor <3.520410. Never claim actual bpq≤D. Only afterward use the following harmonic labelled arithmetic.
+
+For the lone shape integrate the actual s band harmonic ≤.068993. If exactly two further heavy and one tiny x, heavy pair sum H=h_b−σ−x≥.3035; its unordered reciprocal density log[(H−.0464)/.0464]/H is decreasing there and at most its .3035 value. The tiny harmonic ≤5.4468. If three further heavy, their total H≥.3499, each at most .3865. The identity 1/(x_1 x_2 x_3)=H^(−1)Σ_j 1/(∏_{i≠j}x_i) bounds its unordered density by log²(.3865/.0464)/(2·.3499). Thus the whole positive lone density is at most
+    .0000892·.068993·[5.4468 log((.3035−.0464)/.0464)/.3035
+                         + log²(.3865/.0464)/(2·.3499)]
+      < .000228622.
+This arithmetic includes both actual remaining lone cases, not the already priced two-unmarked b.
+
+For no-lone, in the positive sum interchange the actual marked pair coefficient and original e labels after the genuine comparison, as in B438. For every missing label E with exponent e_x, the two complementary b roots have sum H=h_b−log_X(pair)∈[e_x−.0008,e_x]+o. The unrestricted unordered reciprocal density when both ≥a₀=.0002 is W(H)=log((H−a₀)/a₀)/H. This upper enlarges their already genuine heavy/tiny types and upper cutoffs, safely after positivity. W decreases for H≥.0456. Use W(e_x−.0008). Split original λ_e into the nonnegative original Ω3 role weights (a common factor per e multiplying the B291 sum of eligible distinguished-role weights); every role has exactly one distinguished and two paired-lower choices for the missing prime. This retains actual pair multiplicities: a triple with more than one eligible role is weighted role by role, not counted again as an extra chosen distinguished prime.
+
+- Missing distinguished E has e_x∈[.3505,.3867]. Its total role mass is ≤M₃=(M+S)/2≤.00001044+o, ORIGINAL Ω3 only. Thus density ≤.00001044 W(.3497)<.000222890.
+- Missing paired-lower E has e_x∈(.0464,.4936]. Its weighted role coefficient is bounded by Kℓ(e_x) with K=.000063668 and ℓ(x)=log[(.540−x)/max(.504−x,.0464)]; directly the original B309 partner integral ∫_{max(.504,x+.0464)}^.540 dv/(v−x) and same positive bounded prefactors. This is the paired ROLE only, even if the same label could be distinguished in other triples. Thus density ≤K∫_.0464^.4936 ℓ(e_x)W(e_x−.0008)de_x/e_x. Use 2000 equal cells per piece split at the ℓ peak .4576, max endpoint ℓ and left W, exact log(r/l). Directed sums .000782768247362 and .000025380359063, total <.000808149.
+
+All actual pair weights become these missing-slot arithmetic weights only after legal positive comparisons, not actual E occupancy or above-D AP. Thus total whole E coefficient density <.001259661 and actual adverse limsup <.0002·3.520410·.001259661<8.8691e−7. This includes lone and no-lone remaining ≥3-heavy originals, not the earlier two-unmarked Ω4 price.
+
+### Entire new actual ZERO middle-lone exactly-two-mark Ω7/9
+
+On the same admitted original bin take genuine ZERO b=s r₁ r₂ W, .504<log_X s≤.540, exactly two other heavy marks r_i>.0464, plus m=4 or 6 actual distinct unmarked y<t_i≤X^b_m, b₄=.040, b₆=.194/6. Keep native 0<u<7.5 and true no-hit through y under Θ(P)A_z. Then H=log_X(r₁r₂)∈[.189,.3865]+o for m=4 and [.155,.3865]+o for m=6. Thus each r_i exponent≤.3401+o and r's uniquely above all tiny t. Each is paired-lower only, neither can share a lower pair in e since H<.504, and lone s cannot be paired with them. Hence original restored F̃=−S−N(s)+B_{r₁}+B_{r₂}=−G, with G>S+N_min−2Kℓ(.3401)−o>.000055 uniformly (the lower evaluation .0000557977676). Pay original deterministic coefficient correction only. Both arities Ω7 and Ω9 odd yield true negative native sign; distinct from B437 ZERO Ω7/9 with **exactly one** other heavy, B434 TWO or large-s, B438 ZERO Ω5, and all other prior signs.
+
+After that real negative sign take only supported true B400 through-y lower at 3.125≤u<7.5, all genuine b d₀d₁≤D, literal Θ(P)A_z and actual no donor omitted. Directed native u-depth integral 10.86703125/1.5 including e^(−γ) as B437. Only in its valid lower arithmetic, the unordered heavy-pair density at H is log[(H−.0464)/.0464]/H>5.14 uniformly in [.155,.3865]. Its derivative numerator H/(H−a)−log((H−a)/a) decreases, so minimum is at an endpoint (5.4862706 and 5.1537910); equal actual prime coincidences have negligible harmonic mass. The tiny factorials use lower logs 4.89285 and 4.68007 for m=4,6; their summed true arithmetic volume >38.4743. s harmonic >.06899. Thus actual unused ZERO magnitude true liminf >.0002·10.86703125/1.5·.000055·.06899·5.14·38.4743 >1.08725e−6.
+
+The complete original joint therefore has limiting upper <8.8691e−7−1.08725e−6=−2.0034e−7, **actual eventual <−2.00e−7**. Consume the complete still-unbooked ≥3-heavy middle earliest Ω4 only with these original ZERO labels, not as standalone early sign. Together B435 (large), B437/B438 (middle two-heavy) and this B439 allocate all original earliest Ω4 once; any earlier exact exclusions are retained. Genuine other arities/masks, full N_7.5, good-high/(387), and every-start proof remain open. **45/100 (+0).**
+
+## Independent signatures
+
+Signed B1, exact B2 audit: original three-heavy/more arithmetic sign, pair-role floor and all full-b/single-donor support verified. Independently reproduced the physical safe upper and the actual original ZERO exactly-two-heavy lower; directed gap >2.0035e−7. B437 exactly-one-heavy donor is not reused.
+
+Signed B2, exact B1 audit: no-mark M7 reproduced at 34.1051976721; all old E8 exclusions and both actual negative masks verified. Exact arithmetic independently reproduced all three unique sums and lower ZERO subtotals, with joint original directed gap 2.78356e−9. No double allocation.
+
+**45/100 (+0).** The exact original whole HARD N_7.5 signed gate is unpaid.
