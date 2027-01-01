@@ -1,10 +1,10 @@
 # Cross Reference: Council after XR005
 
-**Pinned sources.** A = [Almost-all](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4855279aea41572cfc7bbba89dd65d31aef860c3/research/almost-all), B = [Pointwise Sieve](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve), C = [Factor Geometry](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry). A001 means the numbered pass-001.md at that A pin; likewise B and C. Each section keeps its own source notation.
+**Pinned sources.** A = [Almost-all](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/b6a5a8b2553feafa7ed30a6f8af8c8e5914748d5/research/almost-all), B = [Pointwise Sieve](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve), C = [Factor Geometry](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry). A001 means the numbered pass-001.md at that A pin; likewise B and C. Each section keeps its own source notation.
 
 ## Actual coverage
 
-Full scheduled reads, not just file names. Each index block was read in **all three** pinned lanes. Counts exclude extra citations, the founding [README](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/356eed274a4838a4b40e883f0977b8dd37f7a4ab/README.md), [Council 001](../council-001.md), and separately consulted handoffs.
+Full scheduled reads, not just file names. Each index block was read in **all three** pinned lanes. Counts exclude extra citations, the founding [README](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b1e6b4aca8c12a843359eab8bfefb1d73644975d/README.md), [Council 001](../council-001.md), and separately consulted handoffs.
 
 | Shared round | XR1 | XR2 | XR3 | XR4 | XR5 | XR6 | Added | Total |
 |---|---|---|---|---|---|---|---:|---:|

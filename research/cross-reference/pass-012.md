@@ -2,7 +2,7 @@
 
 **Status.** This pass pays nontrivial signed low-divisor slices in **both** windows of the real selected test. On every strict selected row, the complementary, composite-only divisor sums must have the opposite sign by an explicit amount. It also gives a single-divisor representation of the independent C134 fee, with uniform pointwise geometric excisions. Neither the surviving mixed signed upper nor an every-start prime-pair theorem is established. A 50, B 45, C 55 (+0).
 
-**Sources.** [A pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4855279aea41572cfc7bbba89dd65d31aef860c3/research/almost-all), [B pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve), [C pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry), [Council 010](handoff-010.md), [XR011](pass-011.md). Numbered source citations mean files at the respective immutable pins.
+**Sources.** [A pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/b6a5a8b2553feafa7ed30a6f8af8c8e5914748d5/research/almost-all), [B pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve), [C pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry), [Council 010](handoff-010.md), [XR011](pass-011.md). Numbered source citations mean files at the respective immutable pins.
 
 ## 1. Two paid physical signed pieces, with opposite exterior signs on the same selected row
 

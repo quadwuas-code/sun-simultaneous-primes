@@ -1,6 +1,6 @@
 # XR007: Same inputs, fewer charged terms
 
-**Pinned sources.** A = [Almost-all](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4855279aea41572cfc7bbba89dd65d31aef860c3/research/almost-all), B = [Pointwise Sieve](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve), C = [Factor Geometry](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry). A001 means the numbered pass-001.md at that A pin; likewise B and C. Each section keeps its own source notation.
+**Pinned sources.** A = [Almost-all](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/b6a5a8b2553feafa7ed30a6f8af8c8e5914748d5/research/almost-all), B = [Pointwise Sieve](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve), C = [Factor Geometry](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry). A001 means the numbered pass-001.md at that A pin; likewise B and C. Each section keeps its own source notation.
 Continuation of [XR006](pass-006.md) at 7b92a6f5e644cf2a64c6d29bf12488992d6e9cd8. Separate all-rows deductions, actual-row exceptions and conditional identifications below.
 
 ## 1. Pay two pieces of the C134 recurrence at its own offset and error scales

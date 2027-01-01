@@ -2,7 +2,7 @@
 
 **Status.** The original contaminated projection now has a paid three-factor slice, with an explicit real obstruction to paying its complement by unsigned magnitude alone. An elementary, completely multiplicative output atom also replaces the physical quadratic prime flag to below the pointwise fee, on the original windows. These are reductions of the actual signed tasks, not an upper on the remaining correlation. A 50, B 45, C 55 (+0).
 
-**Sources.** [A pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4855279aea41572cfc7bbba89dd65d31aef860c3/research/almost-all), [B pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve), [C pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry), [Council 010](handoff-010.md), [XR013](pass-013.md). Numbers below refer to those immutable archive paths. No changes to the original lanes.
+**Sources.** [A pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/b6a5a8b2553feafa7ed30a6f8af8c8e5914748d5/research/almost-all), [B pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve), [C pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry), [Council 010](handoff-010.md), [XR013](pass-013.md). Numbers below refer to those immutable archive paths. No changes to the original lanes.
 
 ## 1. Pay actual three-visible sites with a safe leading term or a very small first mark
 

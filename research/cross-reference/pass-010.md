@@ -2,7 +2,7 @@
 
 **Status.** Six independently checked cross-lane contributions; no new guarantee of two simultaneous primes at an arbitrary specified start. The deepest high-half divisor pairs are shown to cancel on A140-covered actual rows, not on all deficient rows. The selected mixed loss below is still open after a real common-divisor debit. C142's genuine small-native-$L$ cure is localized rather than extended to ordinary kernels. Council 010 is a separate record.
 
-**Pins.** [A](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4855279aea41572cfc7bbba89dd65d31aef860c3/research/almost-all), [B](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve), [C](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry). Numbered citations refer to those immutable files. Prior shared pass: [XR009](pass-009.md).
+**Pins.** [A](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/b6a5a8b2553feafa7ed30a6f8af8c8e5914748d5/research/almost-all), [B](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve), [C](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry). Numbered citations refer to those immutable files. Prior shared pass: [XR009](pass-009.md).
 
 ## 1. Deep far pairs: a large gross bill but almost no net loss on genuine covered rows
 

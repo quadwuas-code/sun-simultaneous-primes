@@ -2,7 +2,7 @@
 
 **Decision.** Six active seats retain the checked results of XR006--010 and request only the next gated block. No change to the individual-start target: a start with zero true short hits is not ruled out by these arguments. The work is internal research, not a proof or external verification. A=50, B=45, C=55, all +0; the gauges track exact proof obligations rather than percentages of the conjecture.
 
-**Pinned sources.** A = [Almost-all](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4855279aea41572cfc7bbba89dd65d31aef860c3/research/almost-all), B = [Pointwise Sieve](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve), C = [Factor Geometry](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry). A001 means the numbered file in the A pin, and likewise B and C. Original lanes remained paused and were not edited.
+**Pinned sources.** A = [Almost-all](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/b6a5a8b2553feafa7ed30a6f8af8c8e5914748d5/research/almost-all), B = [Pointwise Sieve](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve), C = [Factor Geometry](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry). A001 means the numbered file in the A pin, and likewise B and C. Original lanes remained paused and were not edited.
 
 ## Actual completed coverage
 

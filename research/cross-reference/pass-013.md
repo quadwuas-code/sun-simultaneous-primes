@@ -2,7 +2,7 @@
 
 **Status.** On the original long rows, part of the adverse projection is now paid by the exact local coefficients, not by an assumed prime count. Both already selected composite exteriors also admit a fixed finite multiplicative-phase formulation. The genuinely joint signed upper on the actual remaining deficient set is still open. Scores remain A 50, B 45, C 55.
 
-**Sources.** [A pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4855279aea41572cfc7bbba89dd65d31aef860c3/research/almost-all), [B pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve), [C pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry), [Council 010](handoff-010.md), [XR012](pass-012.md). Numbered citations use those exact archive pins.
+**Sources.** [A pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/b6a5a8b2553feafa7ed30a6f8af8c8e5914748d5/research/almost-all), [B pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve), [C pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry), [Council 010](handoff-010.md), [XR012](pass-012.md). Numbered citations use those exact archive pins.
 
 ## 1. Pay the one-visible class, and most of the two-visible class, in the actual pure-prime projection
 

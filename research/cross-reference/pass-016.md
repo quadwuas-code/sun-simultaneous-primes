@@ -2,7 +2,7 @@
 
 **Status.** The retuned fixed-kernel projection now keeps its positive net small-factor contribution also with a retained real wave, after using the **same** Page term on both physical primes before the residue calculation. This is an AP-good fixed-kernel result and leaves the true exterior on the actual selected starts. Separately, with the stated external primitive Dirichlet GRH input, the enlarged native major arcs price the original candidate-relative fee at each start, including the actual asymmetric semiprime term. Neither complementary signed target is bounded. A=50, B=45, C=55 (+0).
 
-**Sources.** [A pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4855279aea41572cfc7bbba89dd65d31aef860c3/research/almost-all), [B pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve), [C pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry), [Council 015](handoff-015.md), [XR015](pass-015.md). Numbered original files below refer to these pins.
+**Sources.** [A pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/b6a5a8b2553feafa7ed30a6f8af8c8e5914748d5/research/almost-all), [B pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve), [C pin](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry), [Council 015](handoff-015.md), [XR015](pass-015.md). Numbered original files below refer to these pins.
 
 ## 1. A retained Page wave does not reverse the total projected sign on the same AP-good fixed-kernel rows
 
