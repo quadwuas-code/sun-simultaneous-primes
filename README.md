@@ -4,6 +4,13 @@ For every positive integer $n$, does there exist an integer $0\le k\le n$ such t
 
 For example, when $n=8$, $k=3$ gives $11$ and $17$.
 
+## Manuscripts and Lean proofs
+
+* [Primes represented by shifted squares in shorter averages](papers/short-shifts/main.pdf) · [LaTeX](papers/short-shifts/main.tex)
+* [Infinite branching in quadratic prime chains](papers/prime-chains/main.pdf) · [LaTeX](papers/prime-chains/main.tex)
+
+**Both main theorems remain unverified in Lean.** The [proof inventory](formal/README.md) identifies the checked parts and the outstanding analytic estimates. The [build report](formal/verification.txt) records the dependency audit and kernel replay for the supplied Lean library. [Reproduction instructions](papers/README.md) cover the manuscripts and numerical calculations.
+
 ## Research
 
 - [Polynomial primes and linked Sun pairs](research/polynomial-primes/) · Research drafts, proof reviews and reproducible arithmetic. The proposed bounds allow exceptions. Sun’s conjecture remains open.

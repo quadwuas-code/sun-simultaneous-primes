@@ -1,0 +1,1284 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.12in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{18,61,90}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+  pdftitle={Infinite branching in quadratic prime chains}]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\scshape Infinite branching in quadratic prime chains}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\setlength{\emergencystretch}{1.5em}
+\allowdisplaybreaks[1]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\G}{\mathcal G}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\Sf}{\mathfrak S}
+\newcommand{\E}{\mathbb E}
+\newcommand{\jac}[2]{\left(\frac{#1}{#2}\right)}
+\newcommand{\vphi}{\varphi}
+\newcommand{\ex}{\mathrm e}
+\DeclareMathOperator{\Li}{Li}
+\DeclareMathOperator{\lcm}{lcm}
+\title{\bfseries Infinite branching in quadratic prime chains}
+\author{}
+\date{\small Research manuscript for review \enspace$\cdot$\enspace 1 January 2027}
+\begin{document}
+\maketitle
+\vspace{-1.0em}
+
+\begin{abstract}
+Using the Type II estimate of Grimmelt, Merikoski, Pandey and Pascadi, we show that starting with almost every prime $p$ in a large dyadic interval, one can
+choose a prime of the form $p+k^2$ or $p+k(k+1)$, with $k\asymp p$,
+and repeat indefinitely. We obtain simultaneous branching for any fixed
+finite family of admissible rules $k^2+bk+ap+c$. At every retained prime
+each rule offers $\gg p/(\log p\log\log p)$ retained successors. We separate the effect of a possible exceptional character from a
+remainder supported on a stretched-exponentially small fraction of the
+shifts. A sieve for primitive binary quadratic forms controls products of
+two large primes uniformly in the determinant. Rescaling the intervals
+links successive representations in a conjecture of Sun, with both
+trivial representations excluded at each step.
+\end{abstract}
+
+\section{Branching at the scale of the current prime}
+
+Let $\PP$ denote the primes. A rule is a polynomial
+\begin{equation}\label{rules}
+ Q_i(p,k)= k^2+b_i k+a_i p+c_i,\qquad
+ b_i\in\{0,1\},\quad a_i\in\ZZ_{>0},\quad c_i\in\ZZ.
+\end{equation}
+If $b_i=1$ we require $a_i+c_i$ odd, since $k(k+1)$ is always even.
+Fix a finite nonempty family of such rules. Fix also $\lambda>0$, and put
+\[
+ X_0=X,\qquad X_{j+1}=\lambda^2 X_j^2,\qquad I_j=[X_j,2X_j],
+ \qquad \mathcal K(P)=\big(\tfrac{21}{20}\lambda P,\tfrac54\lambda P\big).
+\]
+For all sufficiently large $X$, any $p\in I_j$ and $k\in\mathcal K(X_j)$
+give $Q_i(p,k)\in I_{j+1}$, since $1<(21/20)^2<(5/4)^2<2$.
+All counts of $k$ are over integers. Constants may depend on the family
+and on $\lambda$.
+
+\begin{theorem}\label{main}
+For all sufficiently large $X$ there exist sets
+$\G_j\subseteq I_j\cap\PP$, $j\ge0$, with the following properties.
+For every fixed $A>0$,
+\begin{equation}\label{missing}
+ \#\big((I_j\cap\PP)\setminus\G_j\big)\ll_A X_j/(\log X_j)^A .
+\end{equation}
+For every $p\in\G_j$ and every rule $i$,
+\begin{equation}\label{degree}
+ \#\{k\in\mathcal K(X_j): Q_i(p,k)\in\G_{j+1}\}
+ \gg \frac{X_j}{\log X_j\log\log X_j}.
+\end{equation}
+The estimates are uniform in $j$. For the single rule $p+k^2$,
+the bound in \eqref{missing} can be replaced by
+$O(X_j\exp(-c(\log X_j)^{1/10}))$ for some $c>0$.
+\end{theorem}
+
+Distinct $k$ give distinct successors for a fixed rule. The sets are
+chosen once, before the chain starts. At every step the next rule may
+depend on the entire preceding path. In particular one can alternate
+square gaps and gaps of the form $k(k+1)$, with the next prime comparable
+to the square of the current one. Nothing requires consecutive primes in
+the usual ordering. For $\lambda=1$ the offsets lie between $1.05X_j$
+and $1.25X_j$. The weaker lower bound $\gg X_j/\log^2 X_j$ follows
+without the high moment estimate in Lemma~\ref{product}.
+
+For a positive integer $n$ call $(n,u)$ a representation if
+$0\le u\le n$ and both $n+u$ and $n+u^2$ are prime.
+Sun \cite[Conjecture 2.18]{Sun} asks for a representation for every $n$.
+
+\begin{corollary}\label{sun}
+Take $\lambda=1/4$ and the rule $p+k(k+1)$. The sets in
+Theorem~\ref{main} may be chosen so that \eqref{degree} holds with the
+additional conditions that $n=p-k-1$ and $n+1$ are composite.
+Consequently each $p_0\in\G_0$ starts an infinite sequence of
+representations $(n_j,u_j)$ satisfying
+\[
+ 2\le u_j<n_j,\qquad n_j+u_j=p_j,\qquad
+ n_j+u_j^2=p_{j+1}=n_{j+1}+u_{j+1}.
+\]
+\end{corollary}
+Indeed $u_j=k+1$ has $2u_j<p_j$ in this range. The composite
+conditions rule out both $u=0$ and $u=1$ on the same row. Here the rows
+are determined by the choices along the chain. The corollary leaves open
+the existence question for a prescribed row or a prescribed initial prime.
+
+\begin{example}
+Starting at $67$ gives the following finite chain. In each row, $n$ and
+$n+1$ are composite. The final column supplies the third entry of the
+following row whenever that row is displayed.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$n$ & $u$ & $n+u$ & $n+u^2$\\
+\midrule
+$49$ & $18$ & $67$ & $373$\\
+$298$ & $75$ & $373$ & $5\,923$\\
+$4\,845$ & $1\,078$ & $5\,923$ & $1\,166\,929$\\
+$891\,648$ & $275\,281$ & $1\,166\,929$ & $75\,780\,520\,609$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The Lean theorem \texttt{Sun.Examples.four\_rows} checks the four
+representations, including primality and the exclusions. The corollary
+does not guarantee that this particular path continues.
+\end{example}
+
+\subsection*{Background and method}
+Lyall and Rice \cite{LR} count prime pairs with polynomial differences.
+Tao and Ziegler \cite[Corollary 1.5]{TZ} imply the existence of prime
+patterns for any fixed finite word in the two steps $m^2$ and $m(m+1)$.
+Use zero and the successive partial sums of the steps. Their quadratic
+coefficients are distinct and $m=0$, with initial value $1$, passes
+every local test. In Section~\ref{smaller} we also deduce infinite
+branching for square steps with $k\asymp p^\theta$, $1/2<\theta<1$,
+from an earlier theorem of Baier and Zhao. The point here is to retain
+branching with $k\asymp p$ over infinitely many specified scales.
+
+For an output ceiling $N$, Grimmelt, Merikoski, Pandey and Pascadi
+\cite[Theorems 1.1 and 1.2]{GMPP} give an almost-all asymptotic for
+the von Mangoldt count on $x^2+h$ when the shift ceiling is
+$N^{1/2-o(1)}$, and a lower bound down to $N^{2/5}$. Their stated
+exceptional fractions save any fixed power of $\log N$. One also needs
+care in passing to $p+k(k+1)$, since the completed square gives four
+times the candidate prime.
+
+Our deduction uses Proposition 2.4 of that preprint as an external
+theorem. We state the precise estimate in Section~\ref{transfer}.
+We do not use its specialized Type I estimates, Propositions 2.2 and
+2.3. A one-step estimate outside $O_A(X/\log^A X)$ shifts
+for each fixed $A$ would suffice for a fixed number of steps.
+Example~\ref{forest} explains the problem with unbounded depth.
+We handle the possible real character by congruences \emph{before}
+propagating errors across levels. The remaining exceptional set is much
+smaller. The dependence on Siegel's theorem makes the general bounds
+ineffective.
+
+Throughout, $\ell$ denotes a prime in products and local tests,
+$\omega(d)$ counts distinct prime factors, $\tau(d)$ counts divisors,
+and $\jac{u}{d}$ is the Jacobi symbol for odd $d$, with value $1$ at
+$d=1$. We write $\ex(x)=\exp(2\pi i x)$ and
+$\ex_d(x)=\ex(x/d)$. We use the classical Mertens estimates
+$\sum_{\ell\le z}(\log\ell)/\ell=\log z+O(1)$ and
+$\prod_{\ell\le z}(1-1/\ell)\asymp1/\log z$. Both follow by partial
+summation from the prime number theorem with its classical error term
+\cite[Theorem 8.7]{Kedlaya}. We also use $\tau(n)\ll_\epsilon n^\epsilon$
+for each $\epsilon>0$, since $j+1\le\ell^{j\epsilon}$ for every $j\ge1$
+at all sufficiently large primes, and the remaining primes each cost
+a bounded factor.
+
+
+\section{Two exceptional sets and pruning to infinite depth}\label{descent}
+
+At a single scale let $L=\log X$, $T=L^{1/10}$, $D=\exp(40T)$.
+Take $b=0$ or $1$, and let $t$ run over the integers in
+$[\alpha X,\beta X]$ for fixed $0<\alpha<\beta$, restricted to odd $t$
+when $b=1$. Write
+\begin{equation}\label{defh}
+ \kappa=4^b,\quad h=\kappa t-b,\quad Q_t(k)=k^2+bk+t,\qquad
+ \kappa Q_t(k)=(2^b k+b)^2+h .
+\end{equation}
+Define the finite product
+\begin{equation}\label{singular}
+ \Sf(h)=2^b\prod_{2<\ell<X^{1/8}}
+          \left(1-\frac{\jac{-h}{\ell}}{\ell-1}\right).
+\end{equation}
+Mertens' estimates give $L^{-1}\ll\Sf(h)\ll L$ uniformly, since
+$1-1/(\ell-1)=(1-1/\ell)(1-1/(\ell-1)^2)$.
+
+\begin{proposition}[One step]\label{step}
+At each scale one can choose an exceptional list, empty or consisting
+of a single odd squarefree integer $d_*$ common to both choices of $b$,
+such that any listed integer satisfies
+\begin{equation}\label{size}
+ L^A\ll_A d_*\le D\qquad\text{for every fixed }A>0.
+\end{equation}
+Exclude shifts satisfying
+\begin{equation}\label{obstruction}
+ (h,d_*)>\sqrt{d_*}
+\end{equation}
+if this integer is listed. Apart from $O(X\exp(-cT))$ further
+shifts, for some $c>0$, one has
+\begin{equation}\label{stepbound}
+ \#\{k\in\mathcal K(X):Q_t(k)\in\PP\}\gg
+   \frac{X\Sf(h)}{L},\qquad \Sf(h)\gg\frac1{\log L}.
+\end{equation}
+For $\lambda=1/4$, $b=1$ and $t=p\in[X,2X]\cap\PP$, the first
+estimate still holds on requiring $p-k-1$ and $p-k$ to be composite.
+\end{proposition}
+
+Sections~\ref{transfer}--\ref{finish} prove the proposition.
+We first give the entire deduction from it.
+
+\begin{proof}[Proof of Theorem~\ref{main} and Corollary~\ref{sun} from Proposition~\ref{step}]
+Choose $\alpha,\beta$ to include every $t=a_i p+c_i$ for
+$p\in[X,2X]$ at every sufficiently large scale. At level $j$ abbreviate
+$P=X_j$, $L_j=\log P$. Call a prime obstructed if \eqref{obstruction}
+holds for at least one of its rules. For each divisor $d\mid d_*$
+with $d>\sqrt{d_*}$ the congruence
+\[
+  \kappa_i(a_i p+c_i)-b_i\equiv0\pmod d,\qquad \kappa_i=4^{b_i},
+\]
+occupies at most $\kappa_i a_i$ residue classes of $p$. Thus the
+fraction of obstructed integers, normalized by $P$, is
+$\ll d_*^{-1/2+o(1)}+d_*^{o(1)}/P$. This is $O_A(L_j^{-A})$ for
+every $A$ by \eqref{size}.
+
+The same cost holds \emph{for each parent} when counting offsets that
+lead to obstructed children. Use $d_*$ from level $j+1$ and substitute
+$Q_i(p,k)$ for the next parent in the congruence for rule $i'$.
+The resulting polynomial in $k$ has leading coefficient
+$A'=\kappa_{i'}a_{i'}\ne0$. Modulo the squarefree $d$ there are at most
+$(A',d)2^{\omega(d)}$ roots, by allowing all residues at primes dividing
+$A'$. Summing $O((P/d+1)(A',d)2^{\omega(d)})$ over $d$ gives the same
+fractional bound because $\log X_{j+1}=2L_j+O(1)$.
+For the pure square rule $h=p>d_*$, so there are no obstructions.
+
+Remove obstructed primes permanently. Among the others mark the
+exceptional primes from \eqref{stepbound}, taking the union over the
+rules. The map $p\mapsto a_i p+c_i$ is injective, so at most
+$O(P\exp(-cL_j^{1/10}))$ primes are marked. Each unmarked remaining
+prime has at least $2B_j$ nonobstructed successors per rule, where
+\[
+ B_j=\left\lfloor\frac{c_1 P}{L_j\log L_j}\right\rfloor
+\]
+and $c_1>0$ is sufficiently small. For the corollary count only
+successors satisfying the extra conditions. A child has $O(1)$
+incoming edges for each rule. In fact $k^2+b_i k$ ranges over an
+interval of length $a_i P$ for a fixed child and has successive
+spacings $\gg P$. Each such $k$ determines its parent.
+
+Stop at level $J$ and keep every nonobstructed, unmarked prime there.
+Proceed backwards, keeping a nonobstructed, unmarked prime precisely when
+at least $B_j$ children per rule have been kept. Let $d_j$ count the
+discarded \emph{nonobstructed} primes divided by $X_j$. Each newly
+discarded unmarked parent lost at least $B_j$ nonobstructed children
+for one rule. Counting incidences and using $X_{j+1}=\lambda^2P^2$
+gives
+\begin{equation}\label{rec}
+ d_j\le C\exp(-cL_j^{1/10})+C L_j^2 d_{j+1}
+\end{equation}
+with the second term absent at $J$. For sufficiently large $X$,
+$L_{j+1}\ge1.9L_j$. Hence $d_j\le\exp(-cL_j^{1/10}/2)$ by backward
+induction, since
+\[
+ C L_j^2\exp\big(-\tfrac c2(1.9^{1/10}-1)L_j^{1/10}\big)=o(1).
+\]
+This is uniform in $J$. At each fixed level the retained sets decrease
+as $J$ increases, by monotonicity of the retention rule. They stabilize
+because the level is finite. Their intersections retain the same
+cardinality bounds and the same branching, by stabilization at the
+two adjacent levels. Including the obstructed primes in the exceptional
+count proves the assertions.
+\end{proof}
+
+\begin{example}[Failure of iteration from logarithmic losses alone]\label{forest}
+Set $\lambda=1$ and take $\lfloor X_j/L_j\rfloor$ abstract vertices
+at level $j$. Give each that many children, disjoint between parents.
+This fits because the occupied fraction of the next level is $O(1/L_j)$.
+In the original forest mark every vertex with at least
+$m_j=\lfloor\frac12\log_2 L_j\rfloor$ generations of ancestry.
+Delete all outgoing edges of marked vertices. If $m_j>j$ there are
+none. Otherwise the marked fraction is at most
+\[
+ \prod_{i=j-m_j}^{j-1}\frac C{L_i}
+ \le (C/\sqrt{L_j})^{m_j}\ll_A L_j^{-A}
+\]
+for every fixed $A$. Yet a path starting on any level $j_0$ must stop,
+since eventually $j-j_0\ge m_j$. Thus bounded incoming multiplicity and
+the usual logarithmic exceptional estimates alone cannot imply infinite
+continuation.
+\end{example}
+
+\section{A comparison with the square model}\label{transfer}
+
+Use the notation of Section~\ref{descent}. Fix a nonzero smooth function
+$0\le f\le1$ compactly supported in $(0.60,0.74)$, and put
+\[
+ Y=2\kappa\lambda^2 X^2,\qquad I_f=\int_0^\infty f(x^2)\,dx,\qquad
+ F(v)=\frac{f(v/Y)}{2\sqrt v}\quad(v>0)
+\]
+with $F(v)=0$ for $v\le0$. Thus $\int F=\sqrt Y I_f$. On the support
+of $f((2^b k+b)^2/Y)$ with $k\ge1$, the ratio $k/(\lambda X)$ is
+between $\sqrt{1.20}+O(X^{-1})$ and $\sqrt{1.48}+O(X^{-1})$.
+In particular $k\in\mathcal K(X)$ for large $X$.
+
+Let $\delta$ be positive and at most $1/500$. It will be fixed
+sufficiently small at the end. Write
+\[
+ V=Y^{\delta/4},\quad Z=Y^{1/4-\delta},\quad U=Y^{1/2-\delta},
+ \quad \eta=\delta/10,\quad R=Y^{\eta/100}.
+\]
+For integers $q\ge1$ let $P^-(q)$ be the least prime factor, with
+$P^-(1)=\infty$, and let
+\begin{equation}\label{weight}
+ w(q)=\ind_{2\nmid q}\ind_{P^-(q)\ge Z}
+       \left(1-\sum_{\substack{Z\le\ell\le U\\ \ell\mid q}}1\right).
+\end{equation}
+Here and below all implicit constants in the comparison may depend on
+fixed $\delta$. On the relevant range $q\asymp Y$ there are at most
+four prime factors with multiplicity when $w(q)\ne0$. The weight is $1$
+on primes. A composite has nonpositive weight unless it is the product
+of two primes both exceeding $U$, since $U^3>q$. We will subtract these
+products on the original sequence in Section~\ref{endpoint}.
+
+For integers $v$ define
+\[
+ \begin{gathered}
+ K_r(v)=\frac1r\sum_{u\bmod r}^{*}\sum_{x\bmod r}
+          \ex_r(u(x^2-v)),\\[3pt]
+ \sigma_0(v)=F(v)\sum_{r\le R}K_r(v),\qquad
+ \sigma_1(v)=f(v/Y)\ind_{\{v\text{ a positive square}\}} .
+ \end{gathered}
+\]
+A star restricts the sum to units. By additive orthogonality,
+$\sum_{r\mid m}K_r(v)=\#\{x\bmod m:x^2\equiv v\bmod m\}$. Thus $K_r$
+is multiplicative in $r$ by inversion, $K_1=1$, $K_2=0$ and
+$K_\ell(v)=\jac v\ell$ for odd $\ell$. For $(u,r)=1$ the inner Gauss
+sum has modulus at most $\sqrt{2r}$, by squaring and summing first over
+one variable with the difference fixed. Only differences $z$ with
+$r\mid2z$ survive. Consequently $|K_r(v)|\le\sqrt{2r}$ and the sum
+of squares of its Fourier coefficients is at most $2$.
+
+\subsection*{The bilinear input}
+We use \cite[Definition 1 and Proposition 2.4]{GMPP}, with $Y$ as the
+global parameter. For coefficients $|\gamma_h|\le1$ on $1\le h\le H$ put
+\[
+ W_n=\sum_{h\le H}\gamma_h(\sigma_1(n-h)-\sigma_0(n-h)).
+\]
+For $H=Y^{1/2-\nu}\le Y^{1/2+o(1)}$, $\nu\le1/6-2\eta$, and $M,N>1$
+with $MN=Y$ and $Y^{\nu+\eta}<N<Y^{1/4-\nu/2-\eta}$, the cited
+estimate gives
+\begin{equation}\label{bilinear}
+ \left|\sum_{m\sim M}\sum_n \alpha_m\beta_n W_{mn}\right|
+ \le Y^{o(1)} H\sqrt Y R^{-1/4}
+\end{equation}
+for divisor-bounded coefficients with $\beta_n$ supported on squarefree
+integers. Here $m\sim M$ denotes a dyadic interval. We only use fixed
+smooth $f$, and the coefficients below are bounded by fixed powers of
+divisor functions. The large coefficient $\alpha_m$ can be supported on
+multiples of $4$. This last feature is needed for $b=1$.
+
+\begin{lemma}\label{compare}
+Write
+\[
+ A_h=\sum_{k\ge1}f((2^b k+b)^2/Y) w(Q_t(k)),\qquad
+ B_h=\sum_{q\ge1} w(q)\sigma_0(\kappa q-h).
+\]
+For some $\epsilon=\epsilon(\delta)>0$,
+$\sum_t |A_h-B_h|\ll X^{2-\epsilon}$ over the shifts of
+Section~\ref{descent}.
+\end{lemma}
+
+\begin{proof}
+The identity \eqref{defh} gives
+$A_h=\sum_q w(q)\sigma_1(\kappa q-h)$, because in the divided case
+the square must be odd and its positive root is $2k+1$ on the support.
+Choose $H=CX$ covering all $h$, with $C$ fixed. It suffices to bound
+$\sum_q w(q)W_{\kappa q}$ uniformly for $\gamma_h$ supported on these
+shifts, since one may take the conjugate phase of each discrepancy.
+
+Expand roughness on odd $q$ as a sum of $\mu(d)$ over odd squarefree
+$d\mid q$ having all prime factors below $Z$. Each summand may also have
+one marked prime $\ell\in[Z,U]$ dividing $q$. Such a prime is coprime
+to $d$.
+
+\emph{Divisors $d\le V$.} The prescribed odd modulus $m=d$ or $d\ell$
+is squarefree and at most $M_0=VU=Y^{1/2-3\delta/4}$, with
+multiplicity at most $1+\omega(m)$. For each $h$, the actual count at
+odd multiples of $m$ is
+\begin{equation}\label{actual}
+ \frac{\sqrt Y I_f}{2m}\sum_{s\mid m}K_s(-h)+O_f(2^{\omega(m)}).
+\end{equation}
+In fact each root class of $-h\bmod m$ has one allowed parity for the
+positive root. In the divided case it is odd and $h\equiv3\bmod8$,
+so the quotient by $4$ is odd. Summation of the smooth weight in
+each progression gives \eqref{actual} with bounded error per class.
+
+In the model write $q=m(2a+1)$. Averaging $K_r(\kappa q-h)$ over
+$a\bmod r$ kills all terms unless $r\mid 2\kappa m$, since its
+additive frequencies are primitive. For $r=2^i s$ with $s\mid m$ the
+surviving value is $c_i K_s(-h)$, where the lists from $i=0$ are
+\[
+ (c_0,c_1)=(1,0)\quad(b=0),\qquad
+ (c_0,c_1,c_2,c_3)=(1,0,1,2)\quad(b=1).
+\]
+For the second list use the root counts at $1\bmod8$ for the moduli
+$1,2,4,8$. The model main term is therefore
+\[
+ \frac{\sqrt Y I_f}{2\kappa m}\sum_i c_i
+       \sum_{\substack{s\mid m\\2^i s\le R}}K_s(-h).
+\]
+The nonzero Poisson frequencies are negligible to any fixed power of
+$Y$, even after all summations. Indeed the step in the smooth variable
+on splitting into residue classes is at most $2\kappa mR$, a fixed
+power smaller than $Y$, and the Fourier transform of $F$ is
+$O_{f,J}(\sqrt Y(1+Y|\xi|)^{-J})$ at frequency $\xi$.
+
+Since $\sum_i c_i=\kappa$, the difference of main terms involves only
+$s>R/8$. For $s\asymp S$ Cauchy--Schwarz on the Fourier coefficients
+and the additive large sieve \cite[Theorem 1]{Harcos} give
+\[
+ \sum_{s\asymp S}\left|\sum_h\gamma_h K_s(-h)\right|^2
+ \ll (H+S^2)H .
+\]
+Indeed the distinct reduced frequencies are $\gg S^{-2}$ apart.
+Summing reciprocal weights over multiples of $s$ costs $Y^{o(1)}/s$.
+Thus the cost on this block is
+$\ll \sqrt Y Y^{o(1)}(H/\sqrt S+\sqrt{HS})$.
+This saves a power compared with $H\sqrt Y$ throughout
+$R/8<S\ll M_0$, as does the rounding cost $HM_0 Y^{o(1)}$.
+
+\emph{Divisors $d>V$.} Order the prime factors of $d$ increasingly and
+take the shortest initial product $u>V$. Write $d=ud'$. With $P^+(u)$
+denoting its largest prime factor, this amounts to
+\[
+ V<u\le VZ,\qquad u/P^+(u)\le V,\qquad P^+(u)<P^-(d').
+\]
+The last inequality enforces disjointness and uniqueness of the split.
+Put $m=\kappa q/u$. Conditions on $m$ include $\kappa\mid m$,
+$m/\kappa$ odd and $d'\mid m/\kappa$. In a marked term also impose
+$\ell\mid m/\kappa$. The marked prime cannot divide $ud'$.
+All restrictions apart from the displayed strict comparison now belong
+to one of $u$ and $m$. To separate that comparison, set
+$P^-(1)=\lfloor Y\rfloor+1$ temporarily and expand the indicator of a
+positive difference $P^-(d')-P^+(u)$ on the cyclic group of order
+$\lceil5Y\rceil$, using residues between $1$ and half the order.
+The differences lie strictly within half the order. The normalized
+Fourier coefficients have absolute sum $O(\log Y)$ by the geometric
+sum formula. Each resulting summand has a squarefree coefficient on
+$u$, and a coefficient on $m$ bounded by a fixed power of $\tau(m)$
+after summing the allowed labels $d',\ell$.
+
+Split $m$ dyadically. By support $N=Y/M\asymp u$, and
+$\nu=O(1/\log Y)$. The interval of exponents
+$[\delta/4,1/4-3\delta/4]$ for $u$ lies inside the range of
+\eqref{bilinear}, with margins $3\delta/20+o(1)$ and
+$13\delta/20+o(1)$. The saving $R^{-1/4}=Y^{-\delta/4000}$ absorbs
+the Fourier and dyadic costs. This proves the lemma.
+\end{proof}
+
+\section{The model and its exceptional character}\label{model}
+
+\subsection{Discarding large denominators}
+We replace $F(\kappa q-h)$ in $B_h$ by $F_0(q)=F(\kappa q)$.
+This costs $O(R^{3/2})$ for each shift since
+$\|F'\|_\infty\ll Y^{-3/2}$, $h\ll\sqrt Y$ and $w$ is bounded on
+the union of the supports. Put $a_q=w(q)F_0(q)$. We have
+$\sum_q|a_q|^2\ll1$. The terms $D<r\le R$ after this replacement
+contribute in absolute first moment over shifts
+\begin{equation}\label{tail}
+ \sum_t\left|\sum_{D<r\le R}\sum_q a_q K_r(\kappa q-h)\right|
+ \ll X^2 D^{-1/2}.
+\end{equation}
+In fact take arbitrary phases $\gamma_h$ as above and use
+Cauchy--Schwarz on the primitive frequencies in a block $r\asymp S$.
+The Gauss bound and two applications of the additive large sieve give
+\[
+ \ll S^{-1/2}((H+S^2)H)^{1/2}
+       \left((Y+S^2)\sum_q |a_q|^2\right)^{1/2}.
+\]
+Multiplication by $\kappa$ leaves at most $\kappa$ repetitions of
+any frequency, and the resulting reduced denominators are $O(S)$.
+Summing the geometric bound gives \eqref{tail} since $R^2=o(H)$.
+There is no factor $Y^{o(1)}$ in this estimate.
+
+Together with Lemma~\ref{compare} this yields
+\begin{equation}\label{low}
+ A_h=\sum_{r\le D}\sum_q w(q)F_0(q)K_r(\kappa q-h)+O(X/L^4)
+\end{equation}
+except on $O(X^{1-\epsilon}L^4+XL^4e^{-20T})$ shifts, by Markov's
+inequality. This is $O(Xe^{-T})$ for sufficiently large $X$.
+
+\subsection{One exceptional conductor at the whole scale}
+\begin{lemma}\label{progression}
+There is at most one primitive real nonprincipal character $\chi_*$
+of conductor $r_*\le D$ whose induced characters need to be excepted
+from the following bound. For all remaining Dirichlet characters
+$\chi\bmod r$ with $r\le D$, uniformly for $Y^{1/5}\le v\le 2Y$,
+\begin{equation}\label{primes}
+ \sum_{\ell\le v}\chi(\ell)
+   =\ind_{\chi\ {\rm principal}}\Li(v)+O(v e^{-c_0\sqrt L})
+\end{equation}
+for an absolute $c_0>0$, where $\Li(v)=\int_2^v dx/\log x$.
+The odd part $d_*$ of the exceptional conductor, if present, is
+squarefree, satisfies \eqref{size}, and $r_*/d_*\le8$.
+\end{lemma}
+
+\begin{proof}
+Apply the Landau--Page theorem \cite[Lemma 7.1]{FGKMT} with
+$Q=\exp(\sqrt L)$, larger than $D$ for all sufficiently large $X$.
+At heights $\le Q$ it gives a zero-free strip
+$\Re s>1-c_2/\sqrt L$ for a sufficiently small absolute $c_2>0$,
+except possibly for a real zero of a single primitive quadratic
+character. Only designate this character if its conductor is at most
+$D$ and it has such a zero. The choice uses $X$ alone. A primitive
+quadratic character has squarefree odd conductor part and $2$-part at
+most $8$, by the classification of quadratic characters. For its real
+zero $\beta_*$, Siegel's theorem \cite[Theorem 11.3]{Kedlaya} gives
+\[
+ r_*^{-\varepsilon}\ll_\varepsilon 1-\beta_*<c_2/\sqrt L.
+\]
+Taking $\varepsilon$ arbitrarily small gives \eqref{size}.
+
+For the other primitive nonprincipal characters the functional equation
+also excludes nontrivial zeros with $\Re s<c_2/\sqrt L$ up to the same
+height. The uniform truncated explicit formula
+\cite[Chapters 10--11, especially \S11.1]{Kedlaya} at height $Q$ gives,
+for integral $Y^{1/10}\le x\le2Y$,
+\[
+ \sum_{n\le x}\Lambda(n)\chi(n)
+  =-\sum_{|\Im\rho|<Q}\frac{x^\rho}{\rho}
+    +O\left(\sum_{|\Im\rho|<1}|\rho|^{-1}
+            +xQ^{-1}\log^2(rx)\right),
+\]
+where $\Lambda$ is the von Mangoldt function and $\rho$ ranges over
+nontrivial zeros. The zero count in a unit height interval at
+height $u$ is $O(\log(r(2+|u|)))$. With the reflected strip this gives
+$\sum_{|\Im\rho|<Q}|\rho|^{-1}\ll L^{O(1)}$. Since
+$\log x\gg L$, the bound is $O(xe^{-c_3\sqrt L})$ for some $c_3>0$.
+Remove higher prime powers, discard terms below $\sqrt v$ trivially and
+use partial summation on $[\sqrt v,v]$. The principal character case
+follows from the classical prime number theorem
+\cite[Theorem 8.7]{Kedlaya}. Inducing a character changes the unweighted prime sum at
+only $O(\log(2r))$ primes. This proves \eqref{primes}.
+\end{proof}
+
+\subsection{Fourier coefficients on the unit group}
+For $r\le D$ and $\chi\bmod r$ write
+\[
+ C_r(\chi,h)=\frac1{\vphi(r)}
+   \sum_{z\bmod r}^{*} K_r(\kappa z-h)\overline{\chi(z)},\qquad
+ C_r(h)=C_r(\chi_0,h),
+\]
+with $\chi_0$ principal modulo $r$. These coefficients factor over prime
+powers by the Chinese remainder theorem. For an odd prime,
+\begin{equation}\label{means}
+ C_\ell(h)=-\frac{\jac{-h}\ell}{\ell-1},\qquad
+ C_{\ell^j}(h)=0\quad(j\ge2).
+\end{equation}
+The first identity removes the term $z=0$ from a complete character sum.
+For the second, changing the last digit of $z$ kills each primitive
+additive frequency. At $2$ the means for $2^i$, starting with $i=0$,
+are the same $c_i$ as in the small divisor calculation, continued by
+zeros. For $b=0$ the averaged root count at every positive power of $2$
+is one, since exactly half the residues $x$ have $x^2+h$ odd. For
+$b=1$ the target $4z-h$ is $1\bmod8$. Every such target has four
+square roots modulo $2^i$ for $i\ge3$. Indeed, at each lift the roots
+modulo $2^i$ pair by translation by $2^{i-1}$, which changes their
+squares by $2^i\bmod 2^{i+1}$, and each successful root lifts twice.
+Taking successive differences of root counts proves the assertion.
+
+If $\chi$ is induced by $\chi_*$, each odd $\ell\mid d_*$ gives
+the twisted factor
+\begin{equation}\label{twists}
+ \frac1{\ell-1}\sum_{z\bmod\ell}
+  \jac{z(\kappa z-h)}{\ell}
+  =
+  \begin{cases}
+   1,&\ell\mid h,\\
+   -1/(\ell-1),&\ell\nmid h .
+  \end{cases}
+\end{equation}
+Here $\kappa$ is a square unit. In the second case completing the square
+gives the sum of $\jac{x^2-c}{\ell}$ for $c\ne0$, equal to $-1$ since
+$(x-y)(x+y)=c$ has $\ell-1$ solutions. Higher exponents again vanish
+by varying the last digit. At $2$, for $b=1$ the kernel is constant
+on odd $z$ and hence every nonprincipal local twist has zero mean.
+For $b=0$ varying the last digit kills the twist at exponents above $3$.
+The remaining factors at $2$ are bounded absolutely.
+
+There is at most one induced copy $\chi_{*,r}$ at each modulus.
+With $d'=d_* /(d_*,h)$, the preceding calculation gives
+\begin{equation}\label{exc}
+ \sum_{\substack{r\le D\\ r_*\mid r}}
+    |C_r(\chi_{*,r},h)|
+ \ll \frac1{\vphi(d')}
+       \prod_{2<\ell\le D}\left(1+\frac1{\ell-1}\right)
+ \ll \frac{\log D}{\vphi(d')}.
+\end{equation}
+Outside \eqref{obstruction}, $d'\ge\sqrt{d_*}$. By \eqref{size}
+and $\vphi(n)\gg_\varepsilon n^{1-\varepsilon}$ this is
+$O_A(L^{-A})$ for every fixed $A$. The factor $1/\vphi(d')$ can
+disappear entirely when $d_*\mid h$, which motivates the congruence
+removal in Section~\ref{descent}.
+
+\subsection{Finite products and the size of the local factor}
+
+\begin{lemma}\label{product}
+Outside $O(Xe^{-cT})$ shifts,
+\[
+ \sum_{r\le D} C_r(h)=\kappa\,2^{-b}\Sf(h)+O(L^{-4}),
+ \qquad
+ (\log L)^{-1}\ll\Sf(h)\ll\log L .
+\]
+\end{lemma}
+
+\begin{proof}
+All averages $\E$ in this proof are over the allowed $t$ at the given
+scale. The step of $h$ along this progression is either $1$ or $8$,
+invertible modulo every odd integer. For distinct odd squarefree $d,e$
+the product $\jac{-h}d\jac{-h}e$ has complete mean zero modulo
+$\lcm(d,e)$, by the prime dividing just one of $d,e$. The incomplete
+period contributes $O(\lcm(d,e)/X)$ to its mean.
+
+Put $B=\exp T$ and
+\[
+ P(B)=\prod_{2<\ell\le B}\left(1-\frac{\jac{-h}\ell}{\ell-1}\right),
+ \qquad
+ M(y)=\sum_{\substack{d\le y\\ d\ {\rm odd}}}
+       \frac{\mu(d)}{\vphi(d)}\jac{-h}d .
+\]
+By \eqref{means} the desired sum of coefficients is
+$\sum_i c_i M(D/2^i)$. Expand $P(B)$ through degree $m=\lceil T\rceil$.
+The absolute tail is at most $\sum_{j>m}(C\log T)^j/j!=O(e^{-T})$
+by Mertens' estimates. All retained indices are at most
+$B^m=\exp(O(T^2))$. Every odd squarefree index through $B$ occurs with
+the same coefficient in this expansion and in each $M(D/2^i)$ with
+$c_i\ne0$, since $3^m>B$ and $D/8>B$. The diagonal terms of the
+mean square difference thus cost
+$\ll\sum_{d>B}\vphi(d)^{-2}\ll B^{-1+o(1)}$. All other terms together
+cost $X^{-1+o(1)}$, since there are only $\exp(O(T^2))$ pairs and
+each period is at most $\exp(O(T^2))$. Hence
+\begin{equation}\label{productmean}
+ \E |M(D/2^i)-P(B)|^2\ll B^{-1+o(1)}+X^{-1+o(1)} .
+\end{equation}
+
+For $B<\ell<X^{1/8}$ the logarithm of the remaining product equals
+$-\sum_\ell \jac{-h}\ell/(\ell-1)+O(1/B)$. The mean square of this sum
+is $\ll 1/B+X^{-3/4}$, since each distinct pair costs $O(1/X)$ after
+including the reciprocal weights. Apply Chebyshev's inequality here
+and in \eqref{productmean} at threshold $L^{-6}$. Using $P(B)\ll L$
+and $\sum c_i=\kappa$ gives the first assertion with
+$O(Xe^{-T/2})$ exceptions for large $X$.
+
+For the second assertion put
+$Z_h=\sum_{L<\ell\le B}\jac{-h}{\ell}/(\ell-1)$.
+In its $2m$-th moment a product of primes which is not a square has
+complete mean zero, again by a prime of odd multiplicity. The total
+cost of incomplete periods is
+$\ll B^{2m}(C\log T)^{2m}/X=X^{-1+o(1)}$.
+A square product permits a pairing of its positions into equal primes.
+Summing over all pairings overcounts nonnegative terms, whence
+\[
+ \E |Z_h|^{2m}
+ \le (2m-1)!!\left(\sum_{\ell>L}\frac1{(\ell-1)^2}\right)^m
+       +O(X^{-1+o(1)})
+ \le (Cm/L)^m+O(X^{-1+o(1)}).
+\]
+Thus $|Z_h|\le1$ except on $O(Xe^{-T})$ shifts. The log product over
+this range differs from $-Z_h$ by $O(1/L)$. The product beyond $B$
+was already controlled. Mertens' bounds for the primes through $L$
+now give both bounds on $\Sf(h)$.
+\end{proof}
+
+\subsection{The signed mass}
+Write $z=1/4-\delta$ and $u=1/2-\delta$. For $1\le j\le4$ let
+\[
+ \Delta_j(z)=\{(s_1,\ldots,s_j):s_i\ge z,\ \textstyle\sum_i s_i=1\},
+ \qquad W_j(s)=1-\sum_{i=1}^j\ind_{s_i\le u}.
+\]
+Measure this simplex in the first $j-1$ coordinates with
+$s_j=1-\sum_{i<j}s_i$. The singleton for $j=1$ has mass one. Define
+\begin{equation}\label{mass}
+ \mathcal M_\delta=\sum_{j=1}^4\frac1{j!}
+  \int_{\Delta_j(z)} \frac{W_j(s)}{s_1\cdots s_j}\,
+               ds_1\cdots ds_{j-1}.
+\end{equation}
+
+\begin{lemma}\label{masslemma}
+Uniformly outside \eqref{obstruction} and $O(Xe^{-cT})$ more shifts,
+\begin{equation}\label{Aestimate}
+ A_h=(\mathcal M_\delta+o(1))
+       \frac{\sqrt Y I_f}{2^b\log Y}\Sf(h)+O(X/L^4).
+\end{equation}
+For $0<\delta\le1/500$ one has $\mathcal M_\delta>0.64$.
+\end{lemma}
+
+\begin{proof}
+Expand the right side of \eqref{low} in ordered products
+$q=p_1\cdots p_j$ of primes $p_i\ge Z$, with weight
+$(1-\sum_i\ind_{p_i\le U})/j!$. This is exact for squarefree $q$.
+On products with repetitions both the original and expanded coefficients
+are bounded, and there are $O(\sum_{p\ge Z}Y/p^2)=O(Y/Z)$ such $q$.
+Their total contribution to the discrepancy is $O(XR^{3/2}/Z)$ per
+shift by the absolute kernel bound. This is $o(X/L^4)$.
+
+Fix the first $j-1$ primes with product $v_0$ (empty product $1$).
+Every prime label exceeds $D$. As a function of the last prime $p$,
+the kernel expands as
+\[
+ K_r(\kappa v_0p-h)
+   =\sum_{\chi\bmod r} C_r(\chi,h)\chi(v_0)\chi(p).
+\]
+For $p\ge Z$ split the test at $U$. The supremum plus total variation
+of $F_0(v_0p)$ is $O(Y^{-1/2})$, and $p\asymp Y/v_0$ on its support.
+For each nonexceptional character Lemma~\ref{progression} and partial
+summation cost $O(Xe^{-c_0\sqrt L}/v_0)$ before its coefficient,
+and give the density $dx/\log x$ only for the principal character.
+The relevant endpoints lie between $Y^{1/5}$ and $2Y$.
+Summing the errors costs $O(XD^{5/2}e^{-c_0\sqrt L})$, because
+$|C_r(\chi,h)|\le\sqrt{2r}$ and
+$\sum_{Z\le p\le2Y}1/p\ll1$. For the exceptional character the
+unsigned prime count bounds the last sum by $O(X/(L v_0))$ before
+its coefficient. Equation~\eqref{exc} thus bounds its total by
+$O(X/L^4)$ outside \eqref{obstruction}.
+
+The principal expression is the \emph{same} for every $r$, apart from
+$C_r(h)$. We evaluate this common expression before multiplying by
+$\sum_{r\le D}C_r(h)$. With $v=v_0x$ the last integral has measure
+$F_0(v)\,dv/(v_0\log(v/v_0))$, subject to the prime-size indicators
+and the weight. Put $s_i=\log p_i/\log Y$ for $i<j$ and write
+$v=Yw$. On the fixed compact support in $w$,
+\[
+ \log(v/v_0)/\log Y=1-\sum_{i<j}s_i+O(1/\log Y),
+ \qquad
+ \int_0^\infty F_0(v)\,dv=\sqrt Y I_f/\kappa.
+\]
+On the admitted range the last logarithmic size is at least $z$.
+The other labels carry the reciprocal prime measures
+$\sum_{Z\le p\le 2Y}p^{-1}\delta_{\log p/\log Y}$, converging weakly
+to $ds/s$ on $[z,1]$ by partial summation of the prime number theorem.
+Here $\delta_y$ denotes a point mass. The resulting product measures
+converge on boxes and hence on bounded regions with null boundary by
+upper and lower box approximation. For $j\ge2$ the cuts at $z$ and
+$u$ and their $O(1/\log Y)$ perturbations have limiting boundary
+measure zero. For $j=1$ the weight is identically one on the support.
+The common expression is therefore
+\[
+ \frac{\sqrt Y I_f}{\kappa\log Y}\big(\mathcal M_\delta+o(1)\big).
+\]
+Multiplying by Lemma~\ref{product} proves \eqref{Aestimate}. This
+order of summation avoids multiplying a relative $o(1)$ by a sum of
+absolute local coefficients.
+
+The prime contributes $1$ and $W_2\ge0$ since $2u<1$. For $j=3,4$
+we have $W_j\ge1-j$. Put $a=1/4-1/500=31/125$. The simplex
+$\Delta_j(a)$ in our coordinates has volume
+$(1-ja)^{j-1}/(j-1)!$ by translation and scaling. On $\Delta_3(a)$
+the product is at least $a^2(1-2a)$ by concavity of the log product
+and evaluation at the vertices. On $\Delta_4(a)$ use the lower bound
+$a^4$. We obtain the exact lower estimate
+\[
+ \mathcal M_\delta\ge
+ 1-\frac{2(1-3a)^2}{12a^2(1-2a)}
+   -\frac{3(1-4a)^3}{144a^4}
+ =\frac{1808655629}{2792727504}>\frac{16}{25}.
+ \qedhere
+\]
+\end{proof}
+
+\section{Products of two large primes at fixed determinant}\label{endpoint}
+
+We prove the estimate needed to turn the signed mass into a lower bound
+for primes. Its uniformity in $h$ lets us apply it even to a thin set of
+parent primes.
+
+\begin{proposition}\label{determinant}
+Let $h$ be as in \eqref{defh}, and let $X^{0.99}\ll M\ll X$. The
+number of triples $(r,d,p')$ with
+\[
+ |r|\ll X,\quad M\le d<2M,\quad d,p'\in\PP,\quad
+ p'\ge X^{0.99},\qquad r^2+h=d\kappa p'
+\]
+is $\ll X\Sf(h)/L^2$. Constants depend only on the fixed comparison
+constants in these ranges and in $h\asymp X$.
+\end{proposition}
+
+\subsection{Two elementary reductions for the sieve}
+We record a form of the Selberg upper sieve, including its short proof
+for finite families of local tests, following \cite[\S2]{HB}.
+
+\begin{lemma}\label{sieve}
+Let $\mathcal L$ be a finite set of primes. For every squarefree $j<J^2$
+supported on $\mathcal L$, suppose the number of points of a finite
+family failing the tests at all $\ell\mid j$ is $Ng(j)+R_j$,
+where $N\ge0$, $g$ is multiplicative, $g(1)=1$ and $0\le g(\ell)<1$. If
+$\sum_{\ell\in\mathcal L}g(\ell)\log\ell\le\frac12\log J$, $J>1$,
+then the number passing every test is at most
+\[
+ 2N\prod_{\ell\in\mathcal L}(1-g(\ell))+
+ \sum_{j<J^2}3^{\omega(j)}|R_j|
+\]
+where the last sum has the same support.
+\end{lemma}
+
+\begin{proof}
+Omit primes with $g(\ell)=0$, which only enlarges the sifted set.
+All indices in this proof are squarefree on the remaining primes.
+Let $a(\ell)=g(\ell)/(1-g(\ell))$, extended multiplicatively, and
+$G=\sum_{e<J}a(e)$. For each point let $n$ be the product of its
+failing primes. Majorize the indicator of passing by
+$(\sum_{d\mid n,\ d<J}\lambda_d)^2$ with $\lambda_1=1$.
+The main quadratic form divided by $N$ equals
+\[
+ \sum_{d,f<J}\lambda_d\lambda_f g(\lcm(d,f))
+ =\sum_{e<J}\frac1{a(e)}
+       \left(\sum_{\substack{d<J\\e\mid d}}\lambda_d g(d)\right)^2 ,
+\]
+since $\sum_{e\mid k}1/a(e)=1/g(k)$. Prescribe the inner sum as
+$\mu(e)a(e)/G$. Inversion gives
+\[
+ \lambda_d=\frac{\mu(d)}G
+    \prod_{\ell\mid d}(1-g(\ell))^{-1}
+    \sum_{\substack{v<J/d\\(v,d)=1}}a(v).
+\]
+Thus $\lambda_1=1$, and $|\lambda_d|\le1$ by including in $G$ each
+$v$ times each divisor of $d$. The main term is $N/G$, and each
+remainder at $j$ occurs at most $3^{\omega(j)}$ times. Finally,
+$G\prod_\ell(1-g(\ell))$ is the probability that a product of primes
+chosen independently with probabilities $g(\ell)$ is $<J$.
+Markov's inequality for its logarithm gives probability at least
+$1/2$, as claimed.
+\end{proof}
+
+\begin{lemma}[Inverse pairs in a rectangle]\label{inverse}
+Let $S\ge2$, $(j,S)=1$ and let two intervals have lengths
+$U_1,U_2\ge S$. The number of integer pairs $x,y$ in this rectangle
+with $xy\equiv1\bmod S$ in any prescribed pair of classes modulo $j$
+is
+\[
+ \frac{U_1U_2\vphi(S)}{j^2 S^2}
+    +O\left(\frac{U_1U_2}{S}S^{-1/2+o(1)}\right).
+\]
+\end{lemma}
+
+\begin{proof}
+Expand both progression counts into additive characters modulo $S$.
+The complete sums, divided by $S^2$ in the inversion, are Kloosterman
+sums. We use Weil's bound in the form \cite[(3.2)]{AK}
+\[
+ \left|\sum_{z\bmod S}^{*}\ex_S(mz+n\bar z)\right|
+ \le\tau(S) S^{1/2}(m,n,S)^{1/2},
+\]
+where $\bar z$ is the inverse of $z$. The zero pair gives the main
+term with rounding error $O((1+U_1+U_2)/S)$. For $e\mid S$, summing
+the absolute value of a progression transform over nonzero frequencies
+$m$ divisible by $e$ costs $\ll(S/e)\log(2S)$ by the geometric series
+bound, since $m\mapsto jm$ permutes these frequencies. At zero use
+$O(U_i)$. Majorize $(m,n,S)^{1/2}$ by
+$\sum_{e\mid(m,n,S)}\sqrt e$. After division by $S^2$ the two
+nonzero frequencies cost $O(S^{1/2+o(1)})$, and the terms with
+one zero cost $O((U_1+U_2)S^{-1/2+o(1)})$. Both fit the claimed bound.
+\end{proof}
+
+\subsection{A weighted count of primitive forms}
+For $h\asymp X$ let $\mathcal A(h)$ consist of integral matrices
+\[
+ A=\begin{pmatrix}a&b'\\b'&c'\end{pmatrix},\qquad
+ ac'-b'^2=h,\quad 0<a\le c',\quad |2b'|\le a,\quad (a,2b',c')=1 .
+\]
+In particular $a\le2\sqrt{h/3}$. For odd $\ell$ set
+\[
+ e(\ell)=1+\jac{-h}\ell,\quad
+ e_A(\ell)=\#\{v\bmod\ell: av^2+2b'v+c'\equiv0\bmod\ell\}.
+\]
+
+\begin{lemma}\label{forms}
+Uniformly in $h$, there are $O(B\log(2B))$ members of $\mathcal A(h)$
+with $a\le B$ for $B\ge1$. For $v=X^{1/10000}$,
+\begin{equation}\label{formproduct}
+ \sum_{A\in\mathcal A(h)}
+    \prod_{2<\ell<v}(1-e_A(\ell)/\ell)\ll\sqrt X/L.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For every form one has $e_A(\ell)=e(\ell)-\ind_{\ell\mid a}$.
+For $\ell\nmid a$ complete the square. For $\ell\mid a$,
+$b'^2\equiv-h\bmod\ell$, so if $\ell\nmid h$ the equation is linear
+and $e(\ell)=2$. If $\ell\mid h$ the polynomial is a nonzero constant
+by primitivity and $e(\ell)=1$.
+
+Let $R^*(a)$ count residues $b'\bmod a$ with $a\mid b'^2+h$ and
+$(a,2b',(b'^2+h)/a)=1$. At $\ell^j\Vert a$ the additional test when
+$\ell\mid2b'$ is $\ell^{j+1}\nmid b'^2+h$, independent of the lift
+of $b'$ modulo $\ell^j$. The Chinese remainder theorem gives
+multiplicativity. There are at most $2R^*(a)$ forms at $a$, including
+the possibility of both endpoints for $b'$. Define
+\[
+ f_h(a)=R^*(a)
+   \prod_{\substack{\ell\mid a,\ \ell>2\\e(\ell)>0}}
+        \frac{\ell-e(\ell)+1}{\ell-e(\ell)} .
+\]
+For a form this correction restores the missing root at each odd
+prime dividing $a$. Extending it to primes $\ge v$ can only increase
+the upper bound. Thus the sum in \eqref{formproduct} is at most
+\begin{equation}\label{restore}
+ 2\prod_{2<\ell<v}(1-e(\ell)/\ell)\sum_{a\le 2\sqrt h} f_h(a).
+\end{equation}
+
+The complete local sums satisfy
+\begin{equation}\label{euler}
+ 1+\sum_{j\ge1}\frac{f_h(\ell^j)}{\ell^j}
+ =\begin{cases}
+  (1-e(\ell)/\ell)^{-1},&\ell>2,\\
+  3/2,&\ell=2.
+ \end{cases}
+\end{equation}
+For $\ell\nmid2h$ each simple root lifts uniquely, so
+$R^*(\ell^j)=e(\ell)$ for all $j\ge1$. For $\ell\mid 2h$ write $s_j$
+for the unrestricted number of square roots of $-h\bmod\ell^j$.
+Here every root has $\ell\mid2b'$, and a nonprimitive root has
+all $\ell$ lifts. Hence $R^*(\ell^j)=s_j-s_{j+1}/\ell$.
+We have $s_j\le4\ell^{\lfloor j/2\rfloor}$. If $\ell^j\mid h$ count
+the roots of zero. Otherwise a root requires
+$\operatorname{ord}_\ell h=2w<j$ and dividing by $\ell^{2w}$ gives
+at most four unit roots, each with $\ell^w$ lifts. Telescoping now gives
+$\sum_{j\ge1}R^*(\ell^j)/\ell^j=s_1/\ell=1/\ell$.
+Including the correction proves \eqref{euler}, also for determinants
+divisible by arbitrarily high prime powers.
+
+We give the mean value bound needed for cancellation in \eqref{restore}.
+Uniformly for $y\ge2$,
+$\sum_{\ell^j\le y} f_h(\ell^j)\log(\ell^j)\ll y$.
+For the first two powers use $f_h(\ell)\ll1$, $f_h(\ell^2)\ll\ell$
+and Chebyshev's prime bound. For $j\ge3$ the root estimate gives a total
+$O(y^{5/6}\log^2(2y))$ since each term is $O(\sqrt y\log y)$ and
+$\ell\le y^{1/3}$. Expand $\log a$ as a sum over exact prime powers
+and drop coprimality of the complementary factor to obtain
+\[
+ \sum_{a\le B}f_h(a)\log a
+ \le\sum_{m\le B}f_h(m)\sum_{\ell^j\le B/m} f_h(\ell^j)\log(\ell^j)
+ \ll B\sum_{m\le B} f_h(m)/m.
+\]
+Bound $a\le\sqrt B$ separately by $\sqrt B\sum_{a\le B} f_h(a)/a$.
+For $B\ge3$ this proves
+\[
+ \sum_{a\le B}f_h(a)\ll\frac{B}{\log B}
+            \prod_{2<\ell\le B}(1-e(\ell)/\ell)^{-1}
+\]
+by \eqref{euler}. The product is $O(\log^2 B)$ by Mertens' estimates.
+This gives the first claim, with bounded $B$ handled directly.
+In \eqref{restore} take $B=2\sqrt h$. The factors below $v$ cancel and
+the remaining product is bounded since $\log B/\log v$ is bounded.
+This gives \eqref{formproduct}.
+\end{proof}
+
+\subsection{Reduction and local sieving}
+
+\begin{proof}[Proof of Proposition~\ref{determinant}]
+The $O(1)$ possible primes $d\mid h$ force $d\mid r$ and cost
+$O(X/M+1)$ altogether. Otherwise $(d,2r)=1$. The positive definite
+integral form with matrix
+$\left(\begin{smallmatrix}d&r\\r&\kappa p'\end{smallmatrix}\right)$
+is primitive and has determinant $h$. It can be written
+\begin{equation}\label{basis}
+ \begin{pmatrix}d&r\\r&\kappa p'\end{pmatrix}
+ =G^{\mathsf T}AG,\qquad A\in\mathcal A(h),\quad
+ G=\begin{pmatrix}x&w\\s&y\end{pmatrix}\in{\rm SL}_2(\ZZ).
+\end{equation}
+Indeed choose a shortest nonzero vector for the form, necessarily
+primitive, extend to an oriented integral basis and reduce the cross
+term by adding a multiple of the first vector to the second. The
+inverse basis change gives $G$. This preserves the content of the
+form, since both changes have integer entries. Counting all possible
+reduced forms and changes of basis gives an upper bound.
+
+For a fixed $A$ put
+\[
+ P=\sqrt{M/a},\qquad Q=\sqrt{Ma/h},\qquad t_0=\max(1,X/M).
+\]
+Then $Q\ll P$ and $t_0PQ\asymp\sqrt X$. From
+$ad=(ax+b's)^2+hs^2$ we have $|s|\ll Q$, $|ax+b's|\ll\sqrt{aM}$.
+If $s=0$ then $x=\pm1$ and $d=a\ll\sqrt X$, impossible.
+The identity
+\begin{equation}\label{identity}
+ sr=dy-(ax+b's)
+\end{equation}
+follows from $xy-sw=1$. It gives $|y|\ll t_0|s|+1/P\ll t_0|s|$.
+Use an enclosing rectangle in $x,y$ of lengths $U_1\asymp P$,
+$U_2\asymp t_0|s|$, enlarged to at least $|s|$ in each direction.
+Here $x$ lies in an interval about $-b's/a$ by the bound on $ax+b's$.
+The congruence $xy\equiv1\bmod |s|$ determines $w=(xy-1)/s$.
+Counting one residue class of $y$ per admissible $x$ gives
+$O(t_0P)$ pairs per $s$ and $O(\sqrt X)$ per form.
+
+Lemma~\ref{forms} bounds the contribution of $a<X^{0.4}$ by
+$O(X^{0.9}L)$. For the other forms $Q\gg X^{0.195}$. Hence
+$1\le|s|<X^{0.1}$ costs $O(X^{0.1}t_0P)\ll X^{0.405}$
+per form, or $O(X^{0.905}L)$ in total.
+
+For the remaining rectangles put $S=|s|\ge X^{0.1}$, $v=X^{1/10000}$.
+Sieve the two diagonal entries of $G^{\mathsf T}AG$ by primes
+$2<\ell<v$ with $\ell\nmid s$. Each desired pair passes, because the
+diagonals in \eqref{basis} are a large prime and $\kappa$ times a large
+prime. Over all pairs of residue classes modulo such an $\ell$, the
+fraction passing is exactly
+\begin{equation}\label{localtest}
+ 1-g(\ell)=(1-e_A(\ell)/\ell)(1-e(\ell)/\ell).
+\end{equation}
+In fact the first entry $ax^2+2b'xs+c's^2$ excludes $e_A(\ell)$
+values of $x$. For each remaining $x$, \eqref{identity} makes the
+off-diagonal entry $r$ uniform as $y$ varies. The second entry vanishes
+precisely when $r^2+h$ does, by the determinant identity. Thus
+$g(\ell)\le4/\ell$ and $g(\ell)<1$, even at $\ell=3$.
+
+By the Chinese remainder theorem and Lemma~\ref{inverse}, the failed
+counts in Lemma~\ref{sieve} have
+\[
+ N=\frac{U_1U_2\vphi(S)}{S^2}\ll t_0P,\qquad
+ R_j\ll j^2 t_0P\, S^{-1/2+o(1)} .
+\]
+Take $J=X^{1/400}$. We have
+$\sum g(\ell)\log\ell\le4\log v+O(1)<\tfrac12\log J$.
+The sieve remainder is
+$\ll t_0P X^{3/200+o(1)}S^{-1/2+o(1)}
+ \ll t_0P X^{-0.035+o(1)}$ per $s$.
+Restoring omitted factors at the odd primes dividing $s$ in
+\eqref{localtest} costs at most
+$\prod_{\ell\mid S}(1+C/\ell)$ for an absolute $C$, since both root
+counts are at most $2$. This multiplier has bounded mean over
+$S\le y$ by expansion and convergence of $\prod_\ell(1+C/\ell^2)$.
+
+Sum over both signs of $s$, using $t_0PQ\asymp\sqrt X$. The bound per
+form is
+\[
+ \ll \sqrt X\left(X^{-0.035+o(1)}
+  +\prod_{2<\ell<v}(1-e_A(\ell)/\ell)
+   \prod_{2<\ell<v}(1-e(\ell)/\ell)\right).
+\]
+For any fixed $\xi>0$,
+\begin{equation}\label{singleproduct}
+ \prod_{2<\ell<X^\xi}(1-e(\ell)/\ell)\ll_\xi \Sf(h)/L.
+\end{equation}
+Indeed extract $1-1/\ell$ and compare the remaining product with
+\eqref{singular}. Changing between two fixed positive powers of $X$
+costs a bounded factor by Mertens' estimates. Now apply
+\eqref{formproduct} for the other product. The total main contribution
+is $\ll X\Sf(h)/L^2$. The errors, including the discarded ranges, are
+$O(X^{0.965+o(1)})$ by the form count and are negligible even when
+$\Sf(h)\asymp1/L$. This proves the proposition.
+\end{proof}
+
+\section{Completion of the one-step bound}\label{finish}
+
+\begin{proof}[Proof of Proposition~\ref{step}]
+The semiprimes counted with positive weight in \eqref{weight} have
+smaller prime factor $d\in(U,CX]$. For each dyadic range of $d$ use
+Proposition~\ref{determinant} with $r=2^b k+b$. The other prime factor
+is at least $d$ and $U\gg X^{1-2\delta}\gg X^{0.996}$ uniformly in
+$0<\delta\le1/500$, so both size conditions hold for large $X$.
+There are $O(1+\delta L)$ ranges, since $Y\asymp X^2$. Their total
+cost is
+\begin{equation}\label{balanced}
+ \ll (\delta+L^{-1})\frac{X\Sf(h)}L
+\end{equation}
+with a constant independent of $\delta$. This includes squares of
+primes. No other composite contributes positively. Since $0\le f\le1$,
+the unweighted prime count is at least $A_h$ minus this cost.
+
+By Lemma~\ref{masslemma}, $\sqrt Y/2^b=\sqrt2\lambda X$ and
+$\log Y=2L+O(1)$, the main term of $A_h$ is bounded below by a
+positive constant times $X\Sf(h)/L$ independently of $\delta$ once
+$X$ is sufficiently large for fixed $\delta$. Choose $\delta$ first
+so that the term proportional to $\delta$ in \eqref{balanced} is less
+than half this lower bound, then let $X$ be large. The $O(X/L^4)$
+error is negligible by the uniform lower bound on $\Sf(h)$. This
+proves \eqref{stepbound} using Lemma~\ref{product} for the second
+inequality. The only distinguished integer is the one obtained in
+Lemma~\ref{progression}.
+
+For the final assertion let $Q(k)=k(k+1)+p$ and $\lambda=1/4$.
+We bound the count for which both $Q(k)$ and $p-k-i$ are prime,
+separately for $i=0,1$. In this range $p-k-i\asymp X$. At an odd
+prime $\ell$ the quadratic has $e(\ell)$ roots with $h=4p-1$,
+by completing the square. For $\ell\nmid p(p+2)$, the linear test
+adds one further excluded class because
+$Q(p)=p(p+2)$ and $Q(p-1)=p^2$.
+
+Apply Lemma~\ref{sieve} on $\mathcal K(X)$ with $5\le\ell<X^{1/1000}$
+and $J=X^{1/100}$. The failure density is at most $3/\ell$, the mean
+logarithm is at most $3L/1000+O(1)$, and the progression remainder
+$O(3^{\omega(j)})$ gives a total error $O(X^{1/50+o(1)})$. Relative
+to the quadratic product, each additional root supplies a factor
+$1-1/(\ell-e(\ell))\le1-1/\ell$. The product of these factors is
+\[
+ \ll L^{-1}\prod_{\ell\mid p(p+2)}(1-1/\ell)^{-1}
+ \ll L^{-1}\log L .
+\]
+For the second inequality split at $L^2$, applying Mertens below
+and using $O(L)$ prime divisors above. By \eqref{singleproduct},
+omitting the bounded factor at $3$, the two unwanted counts together
+are
+$\ll X\Sf(h)(\log L)/L^2+X^{1/50+o(1)}=o(X\Sf(h)/L)$.
+Subtracting them proves the additional assertion.
+\end{proof}
+
+\section{Comparison with shorter square steps}\label{smaller}
+
+We finish by isolating the significance of $k\asymp p$ in the proof.
+A second moment for incidences lets one reach smaller powers of $p$
+with a weaker estimate for exceptional shifts. In this section we use
+only the earlier theorem of Baier and Zhao \cite{BZ}.
+
+\begin{proposition}\label{shorter}
+Fix $1/2<\theta<1$ and finitely many rules $Q_i=k^2+a_i p+c_i$
+as in \eqref{rules}. Put $P_0=P$ and $P_{j+1}=P_j^{2\theta}$.
+For all sufficiently large $P$ there are sets of primes in
+$[P_j,2P_j]$ with exceptional counts $\ll_A P_j/\log^A P_j$ for
+every $A>0$, each retained prime having
+$\gg P_j^\theta/\log^2 P_j$ retained successors per rule with
+$k\asymp P_j^\theta$.
+\end{proposition}
+
+\begin{proof}
+Write $P$ for a current scale, $K=P^\theta$ and $L=\log P$ here.
+The corollary \cite[(2.3) and the following remarks]{BZ} at output
+scale $z=K^2$ and shift ceiling $C P$ gives, for any fixed $A,B>0$,
+\[
+ \sum_{z<k^2+t\le2z}\Lambda(k^2+t)
+ =\mathfrak S_{\infty}(t)\sum_{z<k^2+t\le2z}1+O_B(K/L^B)
+\]
+except for $O_{A,B}(P/L^A)$ positive $t\le CP$. The roots $k$ here
+are positive and $\mathfrak S_{\infty}(t)$ is their odd singular
+product $\prod_{\ell>2}(1-\jac{-t}{\ell}/(\ell-1))$, bounded below
+by $\gg1/L$ for $t\asymp P$ as recorded there. Choose $C$ to cover
+the given shifts. The required inequalities
+$z^{1/2+\varepsilon}\le CP\le z/2$ hold for sufficiently small fixed
+$\varepsilon>0$ because $1/2<\theta<1$. Each $t=a_i p+c_i\asymp P$
+has $\asymp K$ possible $k$, all comparable to $K$. Square outputs
+give at most $\tau(t)$ choices by $(m-k)(m+k)=t$, and unrestricted
+higher powers contribute $O(K^{2/3}\log K)$ integers. Thus taking
+$B=3$ gives at least $2cK/L^2$ prime children per rule outside
+$O_A(P/L^A)$ parents. The constant $c>0$ may be fixed independently
+of $A$.
+
+Apply the finite truncation and backward construction of
+Section~\ref{descent} with threshold $\lfloor cK/L^2\rfloor$.
+Suppose $\epsilon K^2$ children were discarded, and $M$ parents
+lose at least $cK/L^2$ children for a fixed rule. Let $r(q)$ count
+all incidences at $q$ from those parents in the prescribed interval.
+Two distinct parents contributing to the same child satisfy
+\[
+ (k-l)(k+l)=a_i(p'-p).
+\]
+For each such pair there are $O_{a_i}(\tau(|p'-p|))$ choices.
+The bound $\sum_{n\le P}\tau(n)^2\ll PL^3$ follows from
+$\tau(n)^2\le\tau_4(n)$, where $\tau_4$ counts ordered products of
+four positive integers, by summing reciprocals of three factors.
+For each fixed parent, Cauchy--Schwarz bounds the sum over the others
+by $O(M^{1/2}P^{1/2}L^{3/2})$. The diagonal costs $O(MK)$.
+A further Cauchy--Schwarz on the discarded children gives
+\[
+ (MK/L^2)^2\ll\epsilon K^2\sum_q r(q)^2
+ \ll\epsilon K^2(MK+M^{3/2}P^{1/2}L^{3/2}).
+\]
+For $M>0$ bounding by twice the larger term yields
+\begin{equation}\label{collision}
+ \frac MP\ll \epsilon L^4\frac KP+\epsilon^2 L^{11}.
+\end{equation}
+Take any $A>11$ and use the initial exceptional estimate with exponent
+$A+1$. If $\epsilon\le(\log K^2)^{-A}\le L^{-A}$ then
+\eqref{collision} is $o(L^{-A})$, since $K/P=P^{\theta-1}$.
+After summing over the finite family the backward induction therefore
+retains a discarded fraction at most $L^{-A}$ for all sufficiently large
+scales depending on $A$. At smaller scales the implied constant may be
+enlarged. The initial test uses the actual number of prime children,
+so the construction itself is independent of $A$. Intersecting over
+finite terminal depths as before proves the result.
+\end{proof}
+
+For $K\asymp P$ the first term in \eqref{collision} no longer gives
+this induction. The stronger distribution of exceptions in
+Proposition~\ref{step} is what allows the linear offset and quadratic
+growth in Theorem~\ref{main}.
+
+\section*{Verification and provenance}
+
+The accompanying Lean~4 library proves a discrete version of the
+pruning argument, including the bound on incoming multiplicity,
+stabilization at finite levels, adaptive choice and the implication
+for linked rows. The interval inclusions are formalized for $\lambda=1$ and
+$\lambda=1/4$ at integer scales. For the linked rows the formal reduction
+starts with an explicit bound on two signed differences and the shortfall
+of a main term after subtracting the costs of exceptional semiprimes and
+unwanted linear primes.
+The supplement includes a kernel proof by trial division for four
+explicit linked rows. The analytic one-step estimate, its exceptional-set
+bounds, and their application at all sufficiently large scales remain
+outside this formalization.
+Theorem~\ref{main} therefore has no complete machine-checked proof here.
+The \href{https://github.com/quadwuas-code/sun-simultaneous-primes/tree/main/formal}{supplement}
+lists the proved statements and the remaining obligations.
+
+OpenAI Codex assisted with the mathematical arguments, the literature
+search, the exposition and the verification code. The manuscript is
+intended for independent mathematical review.
+
+\begin{thebibliography}{99}
+\raggedright
+\setlength{\itemsep}{.5em}
+
+\bibitem{AK}
+N. Andersen and E. M. Kiral,
+\emph{Level reciprocity in the twisted second moment of Rankin--Selberg
+$L$-functions}, 2018, equation (3.2).
+\href{https://arxiv.org/pdf/1801.06089v1}{arXiv:1801.06089v1}.
+
+\bibitem{BZ}
+S. Baier and L. Zhao,
+\emph{On primes in quadratic progressions}, 2008, corollary (2.3).
+\href{https://arxiv.org/pdf/math/0701577v6}{arXiv:math/0701577v6}.
+
+\bibitem{FGKMT}
+K. Ford, B. Green, S. Konyagin, J. Maynard and T. Tao,
+\emph{Long gaps between primes}, 2016, Lemma 7.1.
+\href{https://arxiv.org/pdf/1412.5029v3}{arXiv:1412.5029v3}.
+
+\bibitem{GMPP}
+L. Grimmelt, J. Merikoski, M. Pandey and A. Pascadi,
+\emph{Primes and the M\"obius function over quadratic polynomials},
+preprint, 2026, Definition 1, Proposition 2.4 and Sections 7--8.
+\href{https://arxiv.org/pdf/2610.41356v1}{arXiv:2610.41356v1}.
+
+\bibitem{Harcos}
+G. Harcos, \emph{The additive and multiplicative large sieve inequality},
+Theorem 1.
+\href{https://www.renyi.hu/~gharcos/large_sieve.pdf}{R\'enyi Institute notes}.
+
+\bibitem{HB}
+D. R. Heath-Brown, \emph{Lectures on sieves}, notes by B. Moroz,
+2002, Section 2.
+\href{https://arxiv.org/pdf/math/0209360v1}{arXiv:math/0209360v1}.
+
+\bibitem{Kedlaya}
+K. S. Kedlaya, \emph{Notes on analytic number theory},
+\href{https://kskedlaya.org/ant/chapter-8.html}{Chapter 8},
+\href{https://kskedlaya.org/ant/chapter-10.html}{Chapter 10} and
+\href{https://kskedlaya.org/ant/chapter-11.html}{Chapter 11},
+especially Theorem 8.7, Lemma 11.1 and Theorem 11.3.
+
+\bibitem{LR}
+N. Lyall and A. Rice, \emph{Polynomial differences in the primes},
+2011. \href{https://arxiv.org/pdf/1103.5030v2}{arXiv:1103.5030v2}.
+
+\bibitem{Sun}
+Z.-W. Sun, \emph{Conjectures on representations involving primes},
+in M. Nathanson (ed.), \emph{Combinatorial and Additive Number Theory II},
+Springer Proceedings in Mathematics \& Statistics 220 (2017), 279--310,
+Conjecture 2.18.
+\href{https://arxiv.org/pdf/1211.1588v29}{arXiv:1211.1588v29}.
+
+\bibitem{TZ}
+T. Tao and T. Ziegler, \emph{Polynomial patterns in the primes},
+2016, Corollary 1.5.
+\href{https://arxiv.org/pdf/1603.07817v1}{arXiv:1603.07817v1}.
+
+\end{thebibliography}
+\end{document}

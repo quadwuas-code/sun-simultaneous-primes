@@ -1,0 +1,8 @@
+name = "SunPrimes"
+version = "0.1.0"
+defaultTargets = ["Sun"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Sun"
+globs = ["Sun.+"]

@@ -1,0 +1,26 @@
+import Lean
+-- IMPORTS
+
+/- Inspect every declaration of every project module, including private auxiliaries. -/
+open Lean
+
+run_cmd do
+  let env ← getEnv
+  let allowed := #[`propext, `Quot.sound, `Classical.choice]
+  for m in env.header.moduleNames do
+    unless (`Sun).isPrefixOf m do continue
+    let some i := env.getModuleIdx? m | throwError m!"module not found {m}"
+    let rows := env.header.moduleData[i.toNat]!.constants
+    let mut seen := 0
+    let mut used : NameSet := {}
+    for ci in rows do
+      if ci.isUnsafe then throwError m!"unsafe project declaration {ci.name}"
+      if let .axiomInfo _ := ci then throwError m!"new axiom {ci.name}"
+      let axs ← collectAxioms ci.name
+      for ax in axs do
+        unless allowed.contains ax do throwError m!"forbidden axiom {ax} on {ci.name}"
+        used := used.insert ax
+      if ci.isTheorem && (`Sun).isPrefixOf ci.name && !ci.name.isInternal then
+        IO.println s!"THEOREM {ci.name} {axs}"
+        seen := seen + 1
+    IO.println s!"MODULE {m} {rows.size} declarations, {seen} named theorems, uses {used.toArray.qsort Name.lt}"

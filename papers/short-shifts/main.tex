@@ -1,0 +1,1534 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.12in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{microtype,xcolor}
+\definecolor{ink}{RGB}{18,61,90}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\scshape Primes represented by shifted squares in shorter averages}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\hypersetup{pdftitle={Primes represented by shifted squares in shorter averages}}
+\urlstyle{same}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\raggedbottom
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\mass}{\mathcal M}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\SL}{\mathrm{SL}_2}
+\newcommand{\ch}[2]{\left(\frac{#1}{#2}\right)}
+\title{\bfseries Primes represented by shifted squares\\in shorter averages}
+\author{}
+\date{\small Research manuscript for review \enspace$\cdot$\enspace 1 January 2027}
+\begin{document}
+\maketitle
+\vspace{-1.0em}
+\begin{abstract}
+We give a sieve deduction of a lower bound for primes of the form
+$x^2+h$ for almost all $h\le H$ when $N^{0.385}\le H\le\sqrt N$,
+where $N$ bounds the output. The coefficient in the logarithmically
+weighted bound is $0.030$ times the singular series. At $N^{0.390}$
+the coefficient becomes $0.160$. We also treat $(x^2+h)/4$ on odd
+arguments for $h\equiv3\pmod8$. A marked prime starts a factorization
+of the inclusion--exclusion divisor. This permits two marks in the
+term that counts divisors near the square root. We enclose the
+resulting integrals by integer arithmetic. The deduction uses the
+factorable and bilinear estimates of Grimmelt, Merikoski, Pandey and
+Pascadi and an automorphic kernel estimate of Grimmelt and Merikoski.
+We give a restricted derivation of the smooth divisor estimate and
+discuss two corrections to intermediate steps in the source proofs.
+\end{abstract}
+
+\section{Results and scope}
+
+Let $\PP$ be the primes. For $h\ge1$ and $j=1,4$ put
+\begin{equation}\label{series}
+  \Sg_j(h)=\sqrt j\prod_{\ell>2}
+       \left(1-\frac{\chi_h(\ell)}{\ell-1}\right),
+  \qquad \chi_h(n)=\ch{-h}{n}\quad(n\text{ odd}).
+\end{equation}
+The product is over primes in increasing order, and the symbol is
+Jacobi's. We use $j=4$ only for $h\equiv3\pmod8$. For $j=1$ the
+local factor at $2$ is one. For $j=4$ we restrict $x$ to odd
+integers, and then every output is odd. The factor two in
+$\Sg_4$ accounts for this last restriction on the output.
+
+\begin{table}[ht]
+\centering
+\caption{Shift exponents and lower coefficients. The last two columns
+enclose the mass of the sieve weight before smoothing losses.}
+\label{rows}
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+$\beta$ (output) & $2\beta$ (argument) & $\kappa$ &
+Lower bound & Upper bound\\
+\midrule
+$0.385$ & $0.770$ & $0.030$ & $0.03569103$ & $0.03580834$\\
+$0.387$ & $0.774$ & $0.080$ & $0.09303358$ & $0.09313670$\\
+$0.390$ & $0.780$ & $0.160$ & $0.16381499$ & $0.16390263$\\
+$0.400$ & $0.800$ & $0.320$ & $0.32693474$ & $0.32699970$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}[Short averages]\label{main}
+Take a row of Table~\ref{rows}. Use the estimates
+\eqref{fac} and \eqref{bil} below, and the kernel bound
+\eqref{kernel} of Appendix~\ref{spectral}.
+Fix $A>0$, $B\ge0$, $0<a_0<a_1$ and $\epsilon>0$.
+Write $L=\log X$, and suppose
+\[
+     X^{2\beta}\le H\le XL^B .
+\]
+For $j=1$ take all positive $h\le H$ and $\mathcal X_1=\Z$.
+For $j=4$ take $h\le H$ positive with $h\equiv3\pmod8$ and
+$\mathcal X_4=2\Z+1$. Outside a set of $O(H/L^A)$ of the indicated
+shifts, every interval $I\subset[a_0X,a_1X]$ of length at least
+$\epsilon X$ satisfies
+\begin{equation}\label{interval}
+  \#\{x\in I\cap\mathcal X_j:(x^2+h)/j\in\PP\}
+    \ \ge\ \kappa\,\Sg_j(h)\frac{|I|}{2\sqrt j\,L}.
+\end{equation}
+The constant in the exceptional bound may depend on all the fixed
+parameters. There is no squarefreeness condition on $h$.
+\end{theorem}
+
+\begin{corollary}[Output normalization]\label{weighted}
+With the same inputs, for $N^\beta\le H\le\sqrt N$ and every fixed
+$A>0$, all but $O_A(H/(\log N)^A)$ positive integers $h\le H$ satisfy
+\begin{equation}\label{lambda}
+ \sum_{\substack{x\ge1\\x^2+h\le N}}\Lambda(x^2+h)
+ \ \ge\ \kappa\,\Sg_1(h)\sqrt{N-h}.
+\end{equation}
+Here $\Lambda$ denotes the von Mangoldt function.
+\end{corollary}
+
+\begin{proof}
+We shall prove \eqref{interval} with any fixed coefficient below the
+lower bound in Table~\ref{rows}, hence with $\kappa+0.0005$.
+Use $X=\sqrt N$ and $I=[10^{-3}X,\sqrt{N-H}]$. Its length divided
+by $\sqrt{N-h}$ is at least $0.999-o(1)$ uniformly. Each prime
+counted contributes at least $\log N-2\log 1000$ to \eqref{lambda}.
+The remaining terms are nonnegative, and
+$0.999(\kappa+0.0005)>\kappa$ in every row.
+\end{proof}
+
+\begin{corollary}[Prime shifts]\label{prime-shift}
+Under the same inputs let $X^{2\beta}\le P_0\le X$.
+For all but $O_A(P_0/L^A)$ primes $P_0\le p<2P_0$ one has
+\[
+  \#\{X\le k<2X:k^2+k+p\in\PP\}
+      \ge \kappa\,\Sg_4(4p-1)\frac{X}{2L}.
+\]
+\end{corollary}
+
+\begin{proof}
+Use $x=2k+1$, $h=4p-1$ and $H=8P_0$. The argument interval has
+length $2X$, and the map from primes to shifts is injective.
+\end{proof}
+
+\paragraph{Comparison.}
+Grimmelt, Merikoski, Pandey and Pascadi (GMPP)
+\cite[Theorem 1.2 and footnote 1]{GMPP} give \eqref{lambda} with
+coefficient $0.098$ for $N^{0.400}\le H\le N/2$ and describe an
+unverified calculation with $(\beta,\kappa)=(0.391,0.0001953)$.
+Our comparison is confined to $H\le\sqrt N$. The $0.390$ row
+improves both parameters at the short end of their stated theorem.
+The $0.385$ row shortens the average further at a smaller coefficient.
+Restricting the exceptional bound at $N^{0.400}$ to its first
+$N^{0.385}$ shifts would allow every one of these shifts to fail.
+Zhou's mean-square theorem \cite[Theorem 1.2]{Zhou} in degree two
+requires a shift range exceeding a root scale by a logarithmic
+factor. Blanco-Chac\'on, McGuire and Robinson
+\cite[Theorem 1.4]{BMR} estimate a mean square for $k^2+k+p$ with
+$4p-1$ squarefree and the shift bound at least $X^2/(\log X)^C$
+for arguments up to $X$. These comparisons imply no priority claim.
+
+\paragraph{Dependencies.}
+The arithmetic model and the basic factorization of sieve divisors
+are due to GMPP \cite[Definition 1 and Lemmas 9.3--9.5]{GMPP}.
+We start the factorization with a specified prime, keep two such
+primes in a smooth divisor sum, and remove a further class of pairs
+by a bilinear estimate. We give the precise arithmetic inputs in
+Section~\ref{inputs}. Appendix~\ref{factorable} addresses a support
+issue in the proof of \eqref{fac}. Appendix~\ref{spectral} derives
+the part of \cite[Proposition 2.3]{GMPP} needed here directly from
+\cite[Theorem 8.1]{kernelpaper}, including an adjustment to the
+common-zero argument of \cite[\S4]{forms}. The other parts of the
+external proofs are taken as cited. The result concerns typical
+shifts at each scale. In particular it supplies no bound for an
+individual prescribed shift, a fixed row of a prime-pair problem,
+or iteration to infinite depth.
+
+\section{A lower weight}\label{minorant}
+
+Fix one row. In a smooth piece of the count the square $x^2$ has
+size $Y\asymp X^2$, and $Y/8\le q=(x^2+h)/j<Y$. For a factor $d$
+write $|d|_Y=\log d/\log Y$. Use the parameters
+\begin{align*}
+ \nu_0&=\tfrac12-\beta,&
+ v&=\nu_0+10^{-4},&
+ w&=\tfrac14-v/2,\\
+ z&=w-v,&
+ u&=2w-10^{-4},&
+ b&=\tfrac12-2v .
+\end{align*}
+Let $V,W,Z,U$ denote $Y$ to the corresponding lower-case powers.
+The relevant bands of logarithmic sizes are
+\[
+ G=[z,v),\quad C=(w,u),\quad S=(w,b),\quad
+ J=[z,w/2),\quad E=G\cup(w,\infty).
+\]
+In each row
+\begin{equation}\label{bands}
+ 0<z<w/2<v<w<b<u,\qquad 2z>v,\qquad 2w>u,\qquad 1-2b>u.
+\end{equation}
+Choose a smooth $\Psi_Y$ with $0\le\Psi_Y\le1$, equal to one on
+$[U,\sqrt Y]$ and zero outside $[U/2,2\sqrt Y]$. Take the product of
+fixed lower and upper cutoffs in $d/U$ and $d/\sqrt Y$, respectively.
+Write
+\[
+ D(q)=\sum_{d\mid q}\Psi_Y(d),\qquad A(g)=1-g+\binom g2 .
+\]
+For squarefree $q$ with all prime sizes in $E$ and at most one in
+$J$, let $g,c,s$ count its primes in $G,C,S$, respectively. Define
+\begin{equation}\label{weight}
+ M(q)= A(g)(1-c-D(q))-\binom g3+(1-g)\binom s2 .
+\end{equation}
+Set $M(q)=0$ otherwise. We need the weight only on $[Y/8,Y)$,
+where it is bounded absolutely since every retained factor is
+at least $Y^z$.
+
+\begin{lemma}\label{point}
+For large enough $Y$ and $Y/8\le q<Y$, $M(q)\le\ind_{\PP}(q)$.
+\end{lemma}
+\begin{proof}
+For $g\ge1$ we have $A(g)\ge0$ and
+$A(g)-\binom g3=-\binom{g-1}3$. The rest is nonpositive.
+For $g=0$ a prime has weight one. On a retained composite with
+$s\le1$, either $c\ge1$ or the least prime divisor lies in
+$[U,\sqrt Y]$, so $c+D(q)\ge1$.
+
+Suppose $g=0$ and $s\ge2$. A pair from $S$ has product above
+$Y^{2w}$ and complementary divisor at least $Y^{1-2b}/8$.
+Both exceed $U$ by \eqref{bands}. The smaller divisor contributes
+one to $D(q)$. Distinct pairs of primes on a squarefree integer
+give distinct smaller divisors unless the pairs are complementary.
+This exception requires precisely four prime factors, all from $S$.
+There are then three divisions and $1-4-3+6=0$ bounds the weight
+from above. In every other case $D(q)\ge\binom s2$ and $c\ge2$.
+\end{proof}
+
+The gap $G$ lies below the interval where a bilinear estimate is
+available. A single marked prime from $G$ will be a starting factor.
+Two primes from its lower part $J$ already have product in the
+bilinear interval, by \eqref{bands}. These are the two uses of the
+cut at $w/2$.
+
+\section{Comparisons on multiples and products}\label{inputs}
+
+Let $P=\sqrt Y$. Fix a nonzero nonnegative $f\in C_c^\infty((1/2,1))$
+and put
+\[
+ I_f=\int_0^\infty f(t^2)\,dt,\quad
+ \eta=5\cdot10^{-6},\quad R=Y^{\eta/100},\quad H=Y^{1/2-\nu}.
+\]
+We have $-o(1)\le\nu\le\nu_0+o(1)$, which allows all the fixed
+scale changes in the proof. Write $e_r(t)=\exp(2\pi i t/r)$ and
+\[
+ K_r(k)=\frac1r\sum_{\alpha\bmod r}^{*}
+          \sum_{y\bmod r} e_r\bigl(\alpha(y^2-k)\bigr).
+\]
+The star restricts to units. Grouping additive characters by their
+exact conductor gives
+\[
+ \rho_h(d):=\#\{y\bmod d:y^2+h\equiv0\pmod d\}
+       =\sum_{r\mid d}K_r(-h).
+\]
+Thus $K_r$ is multiplicative in $r$ and, for odd squarefree $r$,
+$K_r(-h)=\chi_h(r)$. Also $K_2(k)=0$.
+
+Take arbitrary coefficients $|\gamma_h|\le1$, supported on the
+indicated shifts. In the notation of \cite[Definition 1]{GMPP}, put
+\begin{align*}
+ a_m&=\sum_{x\ge1}\gamma_{m-x^2}f(x^2/Y),\\
+ b_m&=\sum_{h<m}\gamma_h\frac{f((m-h)/Y)}{2\sqrt{m-h}}
+                        \sum_{r\le R}K_r(m-h),\qquad w_m=a_m-b_m .
+\end{align*}
+The index $x$ counts a positive root just once.
+Write $F\preccurlyeq G$ for $|F|\ll_\epsilon Y^\epsilon G$ for
+each fixed $\epsilon>0$, and $d\sim D$ for $D\le d<2D$.
+Divisor-bounded coefficients in what follows are bounded by a
+fixed power of the divisor function, up to a fixed constant.
+Such losses cost $Y^{o(1)}$ on the ranges in use.
+
+\subsection{The four estimates}
+
+For our parameters $Y^\eta<H\le Y^{1/2+o(1)}$.
+We list the comparisons in the form in which they will be used.
+
+\paragraph{Single moduli.}
+\cite[Proposition 2.1]{GMPP} gives
+\begin{equation}\label{single}
+ \sum_{d\le Y^{1/2-\eta}}\mu^2(d)\left|\sum_n w_{dn}\right|
+     \preccurlyeq H P R^{-1/2}.
+\end{equation}
+
+\paragraph{Products of two moduli.}
+For separate divisor-bounded coefficients supported on squarefree
+integers, \cite[Proposition 2.2]{GMPP} gives
+\begin{equation}\label{fac}
+ \sum_{\substack{d_i\sim D_i\\(d_1,d_2)=1}}
+   \alpha_{d_1}\lambda_{d_2}\sum_n w_{d_1d_2n}
+        \preccurlyeq H P R^{-1/2}
+\end{equation}
+when
+\[
+ D_1\le Y^{1/2-\nu-\eta},\qquad
+ D_2\le Y^{3/8-3\nu/4-\eta},\qquad
+ D_1^{5/2}D_2^3\le Y^{2-\eta}.
+\]
+We address the frequency cutoff used in its proof in
+Appendix~\ref{factorable}.
+
+\paragraph{Smooth divisor sums.}
+For $\psi\in C_c^\infty((1,2))$ fixed and $1\le K\le Y^{0.74}$ we use
+\begin{equation}\label{smooth}
+ \sum_{d\le 2Y^{0.2302}}\left|
+   \sum_{l,n}\mu^2(dl)\psi(dl/K)w_{dln}\right|
+    \preccurlyeq H P R^{-1/2}.
+\end{equation}
+This is within the range $d\le Y^{1/4-\eta}$,
+$K<Y^{1-\eta}$ of \cite[Proposition 2.3]{GMPP}.
+Appendix~\ref{spectral} supplies a derivation on our shorter ranges.
+The absolute value encloses the entire sum on $l,n$.
+
+\paragraph{Bilinear sums.}
+For $\nu\le 1/6-2\eta$, $M_0N_0=Y$, $M_0,N_0>1$ and
+$Y^{\nu+\eta}<N_0<Y^{1/4-\nu/2-\eta}$, the estimate of
+\cite[Proposition 2.4]{GMPP} is
+\begin{equation}\label{bil}
+ \sum_{m\sim M_0}\sum_n \alpha_m\lambda_n w_{mn}
+       \preccurlyeq HP R^{-1/4}.
+\end{equation}
+Both coefficients are divisor bounded. Only $\lambda_n$ needs
+squarefree support. In particular, in a Cauchy--Schwarz argument
+which drops the large coefficient and extracts $n_0=(n,n')$ from
+two copies $n=n_0n_1$, $n'=n_0n_2$, one can retain
+$\mu^2(n_0n_1n_2)=1$ in positive majorants.
+Off the diagonal $n_1n_2>1$, hence $n_1n_2$ is nonsquare as required
+in \cite[\S\S7--8]{GMPP}.
+
+\subsection{Two large sieve inequalities}
+
+For $|\gamma_h|\le1$ and $T\ge1$, Heath-Brown's real character
+estimate \cite[Corollary 4]{HB}, in the form of
+\cite[Lemma 3.3]{GMPP}, gives for $T\le Y$
+\begin{equation}\label{realLS}
+ \sum_{\substack{r\sim T\\ r\text{ odd}}}
+   \left|\sum_{h\le H}\gamma_h\chi_h(r)\right|
+       \preccurlyeq H\sqrt T+T\sqrt H .
+\end{equation}
+Indeed choose the phases of the outer coefficients and absorb
+$\ch{-1}{r}$. We also use the additive large sieve
+\cite[Lemma 3.2]{GMPP}. For coefficients $z_n$ on an interval of
+length $Q$ it bounds
+\begin{equation}\label{addLS}
+ \sum_{r\le 2T}\sum_{\alpha\bmod r}^{*}
+     \left|\sum_n z_n e_r(\alpha n)\right|^2
+       \ll (Q+T^2)\sum_n|z_n|^2 .
+\end{equation}
+The Fourier coefficients of $K_r$ have modulus at most
+$(2/r)^{1/2}$. Squaring the complete quadratic sum and translating
+one variable by $v$ leaves at most two classes with $r\mid 2v$.
+Consequently the sum of squares of the coefficients is at most two.
+
+Here is a useful proof of \eqref{single} which will also finish
+the proof of \eqref{smooth}. On any squarefree modulus $m\ll Y^{0.74}$,
+smooth summation over its multiples in $b$ gives, per shift,
+\begin{equation}\label{zero}
+ \frac{P I_f}{m}\sum_{\substack{r\mid m\\r\le R\\r\ {\rm odd}}}
+                         \chi_h(r)
+\end{equation}
+up to an error smaller than every fixed power of $Y^{-1}$.
+Every primitive frequency averages to zero unless $r\mid m$, and
+the period is at most $mR$ in a smooth variable of length $Y$.
+Poisson summation and repeated integration by parts give the stated
+error. The corresponding root mean is $P I_f\rho_h(m)/m$,
+which adds just the odd divisors above $R$. Against arbitrary
+modulus weights $\ll Y^{o(1)}$, grouping multiples of $r$ costs
+$\ll Y^{o(1)}/r$ from the factor $1/m$. Thus by \eqref{realLS}
+the difference for $r\sim T$, $r>R$, is
+\begin{equation}\label{roottail}
+  \preccurlyeq P(H/\sqrt T+\sqrt H).
+\end{equation}
+This sums to the required bound. For $m\le Y^{1/2-\eta}$ Poisson
+summation on each root progression in $x$ gives the root mean
+itself up to arbitrary power savings, proving \eqref{single} by
+duality.
+
+\subsection{Division by four}\label{divide}
+
+Write $(A_q,B_q)=(a_q,b_q)$ when $j=1$ and
+$(A_q,B_q)=\ind_{q\ {\rm odd}}(a_{4q},b_{4q})$ when $j=4$.
+Set $E_q=A_q-B_q$. In the divided case, for odd squarefree $d$,
+\[
+ \sum_{q:\,d\mid q}A_q=\sum_{m:\,2d\mid m}a_m .
+\]
+Indeed $x^2+h$ even forces $x$ odd, and then $x^2+h\equiv4\pmod8$.
+For the model, the zero frequencies on the right and left are,
+respectively,
+\begin{align*}
+ &\frac{P I_f}{2d}\sum_{\substack{r\mid d\\r\le R}}K_r(-h),\\
+ &\frac{P I_f}{8d}\sum_{i=0}^3 c_i
+              \sum_{\substack{r\mid d\\2^i r\le R}}K_r(-h),
+        \qquad(c_0,c_1,c_2,c_3)=(1,0,1,2).
+\end{align*}
+The left progression has $4q-h\equiv1\pmod8$, and the root counts
+at $1,2,4,8$ are $1,1,2,4$. The period for either calculation is at
+most $8dR$, so for $d\ll Y^{0.74}$ the Poisson errors are negligible.
+Since $\sum c_i=4$, only $R/8<r\le R$ can contribute to the
+difference. Summing over $d$ with divisor-bounded multiplicities,
+\eqref{roottail} gives $\preccurlyeq HP R^{-1/2}$.
+
+In \eqref{single}, \eqref{fac}, \eqref{smooth} this permits the use
+of $E$ at odd moduli by including a factor $2$ in the modulus,
+the first modulus, or the outer divisor, respectively. In
+\eqref{smooth} the condition $\mu^2(2dl)$ also forces $l$ odd.
+For \eqref{bil} put the factor $4$ into the large variable and
+restrict both original factors to odd numbers. A small variable in
+$[V,W]$ then gives $N_0$ comparable to it on every active dyadic
+block. At $\nu=\nu_0$ the lower and upper exponent margins after
+charging $\eta$ are $0.000095$ and $0.000045$. This leaves room for
+all fixed ratios and the $o(1)$ in $\nu$.
+
+\subsection{Weights supported on multiples of squares}\label{squares}
+
+Let $a(q)\ll Y^{o(1)}$ vanish unless $q\in[Y/8,Y)$ and $r^2\mid q$
+for some $r>Y^\xi$, with $\xi>0$ fixed. In the actual sum, for
+$r\le\sqrt H$ each root allows $O(H/r^2+1)$ shifts. For
+$r>\sqrt H$ the spacing between squares gives $|A_q|\ll1+H/P$.
+Hence
+\begin{equation}\label{sqreal}
+ \sum_q |a(q)A_q|\preccurlyeq PH Y^{-\xi}+Y/\sqrt H.
+\end{equation}
+This saves a power since $H\ge Y^{0.385-o(1)}$.
+
+For the signed sum with $B_q$ put $F(v)=f(v/Y)/(2\sqrt v)$,
+extended by zero. Replacing $F(jq-h)$ by $F(jq)$ costs
+$\preccurlyeq H^2R^{3/2}/P$ since $F'\ll Y^{-3/2}$ and
+$|K_r|\le\sqrt{2r}$. Keep any parity restriction in $a(q)$.
+On $r\sim T$, Cauchy--Schwarz over the reduced fractions and
+two applications of \eqref{addLS} now bound the sum by
+\begin{equation}\label{double}
+ \ll T^{-1/2}\big((H+T^2)H\big)^{1/2}
+       \left(\frac{Y+T^2}{Y}\sum_q|a(q)|^2\right)^{1/2}.
+\end{equation}
+Multiplication of a rational frequency by $j$ has at most $j$
+preimages modulo one. Here $R^2=o(H)$ and
+$\sum_q|a(q)|^2\le Y^{1-\xi+o(1)}$, by counting square multiples.
+Thus the signed model sum also saves a fixed power. We shall apply
+this estimate after reassembling the coefficient of each $q$.
+
+In particular, to impose $(t,l)=1$ across a bilinear split, expand
+$\sum_{a\mid t,\,a\mid l}\mu(a)$. Up to $a\le Y^{\eta/1000}$ the
+conditions separate and \eqref{bil} saves $Y^{\eta/400}$ before
+subpower losses. The sum of the omitted terms has divisor-bounded
+coefficients supported on $a^2\mid q$, $a>Y^{\eta/1000}$.
+Equations \eqref{sqreal} and \eqref{double} apply to that whole
+coefficient. This step will be needed even when the original marks
+are large, because $l$ can share a small prime with $t$.
+
+\section{Transfer of the marked weight}\label{transfer}
+
+\begin{proposition}\label{transferprop}
+For some fixed $\sigma>0$, uniformly over the $\gamma_h$,
+\[
+      \sum_q M(q)E_q\ll HP Y^{-\sigma}.
+\]
+\end{proposition}
+
+\begin{proof}
+Write $\rho_Z(n)$ for the indicator that $n$ has no prime divisor
+below $Z$. To avoid ambiguity with the root counts $\rho_h(d)$,
+we use the subscript $Z$ only for this indicator in this section.
+First impose only $\rho_Z(q)=1$, allowing primes in $[v,w]$ in
+logarithmic size and any number in $J$. On this rough support,
+failure of squarefreeness costs a power saving by
+Section~\ref{squares}. Expand \eqref{weight}. A binomial coefficient
+$\binom gm$ counts $m$ ordered, distinct marked primes of $G$ with
+a factor $1/m!$, and likewise for $S$. On the unmarked factors use
+\[
+     \rho_Z(n)=\sum_{\substack{d\mid n\\P^+(d)<Z}}\mu(d),
+\]
+where $P^+(1)=1$ and $P^+$ is the largest prime factor.
+In the divided case every variable in $q$ is odd, so the sieve
+divisors omit $2$.
+
+\paragraph{Separating constraints.}
+When integer functions of two sets of variables are compared, we
+use exact Fourier inversion. For $0\le a,b\le \lfloor Y\rfloor+1$
+expand $\ind_{a<b}$ as the indicator of residues
+$1,\ldots,\lfloor Y\rfloor+1$ at $b-a$ on a cyclic group of order
+$\lceil5Y\rceil$. The geometric sum bounds its normalized nonzero
+coefficients by $O(1/\min(k,\lceil5Y\rceil-k))$, so their absolute
+sum is $O(\log Y)$. Including zero treats weak inequalities.
+For empty remainders use $P^-(1)=\lfloor Y\rfloor+1$, where
+$P^-$ denotes the smallest prime factor. The smooth factor is also
+separable. With
+\[
+ \widehat\Psi_Y(\tau)=\int_0^\infty\Psi_Y(x)x^{-i\tau}\,\frac{dx}{x}
+\]
+we have $\widehat\Psi_Y(\tau)\ll_m(1+\log Y)(1+|\tau|)^{-m}$
+for every fixed $m$ by integration by parts in $\log x$.
+Mellin inversion of $\Psi_Y(xy)$ then leaves phases on $x$ and
+$y$ at logarithmic cost.
+
+\paragraph{Terms without $D$.}
+The mark lists are at most three $G$ primes alone, one $C$ prime
+with up to two $G$ primes, or two $S$ primes with up to one $G$
+prime. Choose the first $G$ label as $r$, taking $r=1$ if absent.
+Expand roughness on the remaining factor with divisor $d$.
+When $rd\le V$, group the factors as follows.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Marks & Upper bounds for modulus or factors & Estimate\\
+\midrule
+Only $G$ & $V^3$ & \eqref{single}\\
+$C$ alone & $UV$ & \eqref{single}\\
+$C$ with one or two $G$ & $U,\ V^2$ & \eqref{fac}\\
+Two $S$ with zero or one $G$ & $Y^bV,\ Y^b$ & \eqref{fac}\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the third line put the $C$ prime alone on the first side.
+In the last put $rd$ with the first $S$ prime. Thus the test
+$rd\le V$ is internal to a coefficient. The coprimality in
+\eqref{fac} keeps the two $S$ primes distinct. All multiplicities
+are bounded by fixed divisor powers, since each choice amounts
+to assigning divisors to a bounded number of labelled positions.
+
+For clarity, $u+v=0.4999$ and $3v\le0.3453$.
+For each of $(a_1,a_2)=(u,2v),(b+v,b)$ one checks
+\[
+ \begin{split}
+  1/2-\nu_0-\eta-a_1&\ge0.000095,\\
+  3/8-3\nu_0/4-\eta-a_2&\ge0.000195,\qquad
+  5a_1/2+3a_2\le1.89915 .
+ \end{split}
+\]
+These bounds follow by substitution at the two endpoints for $v$,
+since the expressions are affine. They absorb dyadic subdivisions
+and the factor two of Section~\ref{divide}.
+
+For $rd>V$ append to $r$ the shortest increasing prefix $t'$ of the
+prime factors of $d$ making $t=rt'>V$. With $d=t'e$ we have
+\begin{equation}\label{prefix}
+  V<t\le VZ=W,\qquad t/P^+(t')\le V,\qquad P^+(t')<P^-(e).
+\end{equation}
+The last appended prime belongs to $t'$ even when $r$ is larger
+than every prime of $t'$. The first two tests are internal to the
+small variable $t$, and the last separates as above. Put all other
+marks, $e$ and the unrestricted quotient into the large variable.
+An equality of marked primes on opposite sides forces a large
+square, so it can be dropped at the cost of Section~\ref{squares}.
+Now \eqref{bil} applies. Squarefree divisors and strict order
+in \eqref{prefix} give precisely one prefix for each labelled term.
+
+\paragraph{Terms containing $D$.}
+There are now at most two $G$ marks. Assign each ordered mark to
+the selected divisor or its complement, and let $R_1,R_2$ be the
+products in the two groups. In particular the two assignments
+with one mark on each side both occur with coefficient $1/2$ when
+there are two marks. On squarefree outputs the resulting expression
+uses exactly
+\[
+     q=R_1 k R_2 n,\qquad
+     \Psi_Y(R_1 k)\rho_Z(k)\rho_Z(n).
+\]
+The error from repetitions on the rough support again has a large
+square. Let $r$ be the first mark, or one if there are none.
+First expand $\rho_Z(n)$ with divisor $d_2$.
+For $rd_2>V$ use \eqref{prefix} on $d_2$ starting with $r$.
+The factor $k$ remains rough. If $r\mid R_1$ the smooth weight
+separates by Mellin inversion. All further tests are as in the
+previous paragraph.
+
+Suppose $rd_2\le V$. At this point insert
+$\mu^2(R_1R_2 k d_2)$. Indeed $k$ is still rough and $d_2$ is
+squarefree with every prime below $Z$. A new exclusion therefore
+forces the square of a prime at least $Z$. Now expand $\rho_Z(k)$
+with $k=d_1l$. The inserted factor becomes
+\begin{equation}\label{muinsert}
+       \mu^2(R_1R_2 d_1d_2l).
+\end{equation}
+In particular $d_1d_2$ is squarefree.
+
+For $rd_1d_2>V$ sort the primes of $d_1d_2$ together, retaining
+their labels $1,2$, and take the prefix in \eqref{prefix}. Write
+\[
+ d_i=t_i e_i,\quad t'=t_1t_2,\quad e=e_1e_2,\quad
+ t=rt_1t_2,\quad q/t=(R_1R_2/r)e_1e_2l(n/d_2).
+\]
+The remaining branch test is $rt_2\le\lfloor V/e_2\rfloor$.
+This and the order test in \eqref{prefix} are the two integer
+comparisons across the split. In $\Psi_Y(R_1t_1e_1l)$ the small
+part is $t_1$ times $r$ if assigned to $R_1$, and $t_1$ otherwise.
+Keep the restrictions of \eqref{muinsert} internal to either side.
+The prefix order prevents repeats between $t_1t_2$ and $e_1e_2$,
+and the marks are above those primes. Repeated marks cost a large
+square. There remains the cross condition $(t,l)=1$,
+which is essential. Apply the truncated M\"obius sum of
+Section~\ref{squares}. Its short terms now meet \eqref{bil},
+and its reassembled remainder saves a power.
+
+Finally let $rd_1d_2\le V$ and write $\delta_j=\sqrt j$.
+The modulus used with \eqref{smooth} has
+\begin{align*}
+ d_0&=\delta_j R_1R_2d_1d_2\le 2V^2,\\
+ d_0l&=\delta_j R_2d_2(R_1k)\le 4V^2\sqrt Y .
+\end{align*}
+Only one mark can remain in $R_1R_2/r$. Thus $2v\le0.2302$
+and $2v+1/2\le0.7302$. These bounds explain the advantage of
+putting $r$ in the initial test. The squarefree weight is precisely
+$\mu^2(d_0l)$, with the parity convention of Section~\ref{divide}.
+For a fixed $d_0$ all assignments of marks and of $d_1,d_2$
+have divisor-bounded multiplicity.
+
+To check the smooth test, partition $d_0l$ into $O(\log Y)$
+multiplicative ranges with a fixed smooth bump supported inside
+$(1,2)$ at scale $K$. One may take successive ratios $3/2$ and
+normalize translates of a positive bump by their sum.
+Mellin-invert $\Psi_Y(d_0l/(\delta_j R_2d_2))$. The phase of
+$K/(\delta_j R_2d_2)$ goes into the outer coefficient. The inner
+test is just the fixed bump times $x^{i\tau}$ at $x=d_0l/K$.
+In particular no arbitrary coefficient on $l$ is required.
+
+Here is a justification of uniformity in this last integral.
+On the Fr\'echet space of smooth functions supported on the fixed
+compact support of the bump, take the linear functionals given by
+the signed outer sums in \eqref{smooth}, normalized by $HP R^{-1/4}$
+and with outer coefficients of modulus at most one. For each fixed
+test these functionals are bounded by \eqref{smooth}, uniformly
+in the remaining parameters. Small bounded scales cause no problem
+by finite summation. The uniform boundedness principle controls
+the family by a constant times finitely many derivative seminorms.
+The cost for the modulated bump is polynomial in $1+|\tau|$,
+absorbed by the rapid Mellin decay. Outer divisor powers cost
+$Y^{o(1)}$. Apply the division correction to the reassembled sum,
+where the original support is in force.
+
+\paragraph{Removing forbidden configurations.}
+It remains to subtract the rough patterns containing a prime of
+size in $[v,w]$ or two primes of sizes in $J$. Enumerate all ordered
+prime lists on the rough support, with weight $1/m!$ for $m$ labels.
+Their lengths are bounded by $1/z$. Partition each label by its
+membership in the fixed bands, including the end points. For any
+forbidden list use the first index in $[v,w]$ if one exists, and
+otherwise the first pair of indices in $J$ in lexicographic order.
+The index choice uses no ordering of prime values. The selected
+prime or pair product is squarefree and lies in $[V,W]$ on distinct
+lists, by \eqref{bands}. All coefficients now separate except
+possibly for a smooth cutoff on a subset product and distinctness
+of labels across sides. The two have already been treated. Applying
+\eqref{bil} completes the proof, with only logarithmic costs and
+fixed divisor powers in addition to the explicit truncation cost.
+\end{proof}
+
+\section{Evaluation of the signed model}\label{model}
+
+Let $\mass$ be the integral of the limiting weight in
+\eqref{weight} with respect to the measures
+\begin{equation}\label{simplex}
+ \sum_{m\ge1}\frac{1}{m!}
+    \frac{dt_1\cdots dt_{m-1}}{t_1\cdots t_m},
+ \qquad t_i\in E,\quad t_m=1-\sum_{i<m}t_i,\quad
+              \#\{i:t_i\in J\}\le1 .
+\end{equation}
+The $m=1$ term is an atom of mass one. For the limiting weight,
+$g,c,s$ count coordinates in the three bands and $D$ counts subsets
+whose sum lies in $[u,1/2]$. Only finitely many $m$ occur.
+Put $D_*=L^K$ with $K$ fixed and large, and set
+\begin{equation}\label{short}
+ \begin{split}
+ T_D(h)&=\sum_{\substack{d\le D\\d\ {\rm odd}}}
+                      \frac{\mu(d)\chi_h(d)}{\varphi(d)},\\
+ B_1^*(h)&=T_{D_*}(h),\qquad
+ B_4^*(h)=\tfrac12\sum_{i=0}^3 c_i T_{D_*/2^i}(h).
+ \end{split}
+\end{equation}
+
+\begin{lemma}\label{modell}
+For any $C_0>0$, if $K$ is sufficiently large in terms of $C_0$,
+there is a real number $\mass_Y=\mass+o(1)$ independent of the
+shift weights, such that
+\begin{equation}\label{modelmain}
+ \sum_q M(q)B_q=
+  \frac{P I_f}{\sqrt j\log Y}\mass_Y
+     \sum_h\gamma_h B_j^*(h)
+       +O_{C_0}(HP L^{-C_0}).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Freeze $F(jq-h)$ at $F(jq)$ as in Section~\ref{squares}.
+Since $M$ is bounded, \eqref{double} applies with
+$\sum_q|a(q)|^2\ll Y$, with no $Y^{o(1)}$ loss. Summing the
+dyadic blocks above $D_*$ costs $O(HP/\sqrt{D_*})$.
+For the remaining frequencies all the primes in a contributing
+$q$ exceed $D_*$, so they are units modulo every relevant $r$.
+
+We spell out the summation over the last prime. Use ordered labels
+of length $m$ and fix the first $m-1$ primes, of product $t$.
+On the support the last prime has size $\asymp Y/t$ and is at least
+$Y^z$. The band tests cut its range into a bounded number of
+intervals. On each, the smooth weight including $F$ has supremum
+and total variation $O(1/P)$. This follows for each subset cutoff
+from the two fixed transitions, and there are only boundedly many
+subsets. By Siegel--Walfisz \cite[Theorem 11.5]{Kedlaya}, for every
+fixed $C_1,C_2>0$,
+\[
+ \pi(y;r,a)=\frac{\operatorname{Li}(y)}{\varphi(r)}
+       +O_{C_1,C_2}\bigl(y(\log y)^{-C_1}\bigr)
+ \quad ((a,r)=1,\ r\le(\log y)^{C_2}).
+\]
+Partial summation therefore replaces the last-prime sum in each
+unit class by its integral against $dy/(\varphi(r)\log y)$,
+with error $O_{C_1,K}(P/(tL^{C_1}))$ after adjusting the exponents.
+Over the other labels $\sum 1/t\ll1$ by the prime reciprocal
+estimate on $[Y^z,Y]$. All the residue sums and $K_r$ at these
+moduli cost at most fixed logarithmic powers. Repeated labels
+may be included in this calculation at a power-saving cost.
+Indeed there are $O(Y^{1-z})$ multiples of such squares, with
+bounded label multiplicity and polylogarithmic frequency loss.
+
+For an odd prime $\ell$, the unit mean of $K_\ell(jq-h)$ is
+$-\chi_h(\ell)/(\ell-1)$, by removing the residue $q=0$ from a
+complete sum. For powers $\ell^a$, $a\ge2$, summation over the
+last digit of a unit kills every primitive frequency. For $j=1$
+this also handles $2^a$, $a\ge2$, and $K_2=0$. For $j=4$ the
+argument is $1\bmod8$ on odd $q$. The root counts modulo $2^a$
+are four for every $a\ge3$, by the elementary square-root criterion
+for odd residues. Hence the primitive means are $1,0,1,2$ and
+then zero. For odd $r$ the parity of the last prime is automatic.
+The Chinese remainder theorem now gives the total unit mean,
+summed over $r\le D_*$, as $\sqrt j\,B_j^*(h)$.
+
+All these means multiply a single common integral and remaining
+prime sum. Write the latter exactly as $P I_f\mass_Y/(j\log Y)$.
+To see its limit, change variables in the last integral to $v=ty$.
+We have
+\[
+  \int F(jv)\,dv=P I_f/j,\qquad
+  \frac{\log(v/t)}{\log Y}=1-\frac{\log t}{\log Y}
+                                    +O(1/\log Y)
+\]
+on the support. The last logarithmic size is bounded away from
+zero whenever it contributes. For $0<a<b\le1$,
+$\sum_{Y^a\le p<Y^b}1/p\to\log(b/a)$ by the prime number theorem.
+Thus the other prime sums with weights $1/p$ tend to the product
+of the measures $dt_i/t_i$. One may approximate the integration
+regions by boxes away from their boundary hyperplanes. The band
+endpoints and the proper subset sums equal to $u$ or $1/2$ have
+measure zero for $m\ge2$, and the smooth transition strips shrink
+to those hyperplanes. The empty and full subsets have zero weight
+in $D$. The singleton term gives exactly the limiting prime mass
+one. This proves the limit in \eqref{simplex}. Keeping $\mass_Y$
+intact in \eqref{modelmain} avoids needing a rate for this limit.
+\end{proof}
+
+\subsection{From a short series to the full product}
+
+On all positive integers extend $\chi_h$ by the Kronecker character
+$\ch{-4h}{\,\cdot\,}$. This is a nonprincipal real character
+modulo $4h$, also when $h$ has a square factor. Define
+\[
+ L_o(h)=\sum_{n\ge1}\frac{\chi_h(n)}n,\qquad
+ C_h=\prod_{\ell>2}
+      \frac{1-\chi_h(\ell)/(\ell-1)}{1-\chi_h(\ell)/\ell}.
+\]
+The fixed-modulus prime number theorem in progressions implies
+convergence of the prime-ordered Euler product for $L_o(h)$ at one,
+by partial summation and passage from real arguments $s>1$.
+In particular $L_o(h)>0$ and $\Sg_j(h)=\sqrt j C_h/L_o(h)$.
+The factors of $C_h$ are positive and $1+O(\ell^{-2})$ uniformly,
+so $C_h\asymp1$. Periodicity gives $L_o(h)\ll\log(2h)$ and hence
+\begin{equation}\label{Slower}
+      \Sg_j(h)\gg L^{-1}\qquad(1\le h\le H).
+\end{equation}
+
+\begin{lemma}\label{ratio}
+For every $C_0>0$ and $K$ sufficiently large, uniformly for
+$D_*/8\le D\le D_*$,
+\begin{equation}\label{ratioeq}
+ \frac1H\sum_{1\le h\le H}|T_D(h)L_o(h)-C_h|^2\ll_{C_0}L^{-C_0}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+We use the P\'olya--Vinogradov bound
+$\ll\sqrt m\log(2m)$ for an interval sum of a nonprincipal
+character modulo $m$. For a primitive character this follows by
+Fourier inversion from the Gauss sum of modulus $\sqrt m$ and
+the geometric-series bound. If the conductor is $f_0\mid m$,
+inclusion--exclusion over the extra primes costs
+$2^{\omega(m/f_0)}\ll\sqrt{m/f_0}$, giving the same estimate.
+
+The tail of $L_o(h)$ beyond $H^{3/4}$ is
+$O(H^{-1/4}\log(2H))$ by partial summation.
+In the mean square of the sum over $D<m,n\le H^{3/4}$, restricted
+to odd indices, a nonsquare product $mn$ gives a nonprincipal
+Jacobi character in $h$. Its total contribution after summing
+over $m,n$ is
+\[
+ \ll H^{-1}\log(2H)
+       \left(\sum_{n\le H^{3/4}}n^{-1/2}\right)^2
+ \ll H^{-1/4}\log(2H).
+\]
+For square products write $m=ra^2,n=rb^2$ with $r$ squarefree.
+Their contribution is
+\[
+ \ll\sum_{r\le D}\frac1{rD}+\sum_{r>D}\frac1{r^2}
+ \ll\frac{\log(2D)}D .
+\]
+The multiplier $T_D$ is uniformly $O(\log(2D))$. Indeed,
+\[
+ \sum_{n\le D}\frac1{\varphi(n)}
+ =\sum_{d\le D}\frac{\mu^2(d)}{d\varphi(d)}
+                   \sum_{m\le D/d}\frac1m
+ \ll \log(2D),
+\]
+since $\sum_d1/(d\varphi(d))$ converges.
+
+Multiply the two series truncated at $D$. Through index $D$ the
+coefficients equal those of $C_h$, whose local coefficient at
+$\ell^a$ for $a\ge1$ is $-\chi_h(\ell)^a/(\ell^a(\ell-1))$.
+The absolute sum of these multiplicative coefficients weighted by
+the square root of their index converges uniformly. The omitted
+tail of $C_h$ is therefore $O(D^{-1/2})$. For $D<n\le D^2$
+the remaining finite product has coefficients multiplying
+$\chi_h(n)$ of size
+$\ll n^{-1}\sum_{d\mid n}d/\varphi(d)\ll_\eps n^{-1+\eps}$.
+The square-pair estimate just given costs
+$O_\eps(D^{-1+4\eps}\log(2D))$ in mean square. The nonsquares
+cost $O_\eps(D^{2+4\eps}\log(2D)/H)$.
+Taking $\eps=1/16$ and increasing $K$ proves \eqref{ratioeq}.
+\end{proof}
+
+\subsection{Completion of the interval bound}
+
+Fix $A>0$. Use Lemmas~\ref{modell} and \ref{ratio} with
+$C_0=A+6$ and the same sufficiently large $K$.
+Since $C_h\asymp1$, Chebyshev's inequality at threshold $1/L$
+and \eqref{short} give
+\[
+       B_j^*(h)/\Sg_j(h)=1+O(L^{-1})
+\]
+outside $O(H/L^{A+4})$ shifts, using at most four choices of $D$.
+This relative estimate needs no uniform lower bound on a real
+$L$-value.
+
+Let $E(h)$ be the difference between the smoothed actual count
+weighted by $M$ and $P I_f\mass_Y B_j^*(h)/(\sqrt j\log Y)$.
+Proposition~\ref{transferprop} and Lemma~\ref{modell} hold for all
+$|\gamma_h|\le1$. Taking $\gamma_h=\overline{E(h)}/|E(h)|$ for
+nonzero errors and zero otherwise gives
+$\sum_h|E(h)|\ll HP L^{-A-6}$ on the indicated shifts.
+Markov's inequality at $P/L^3$, followed by \eqref{Slower}, gives
+outside $O(H/L^A)$ shifts
+\begin{equation}\label{smoothed}
+ \sum_{x\in\mathcal X_j,\ x>0} f(x^2/Y)M((x^2+h)/j)
+    =(\mass+o(1))\,\Sg_j(h)\frac{P I_f}{\sqrt j\log Y}.
+\end{equation}
+In the divided case every argument in the sum has odd output.
+By Lemma~\ref{point} the left side is bounded above by the
+smoothed prime count.
+
+Partition $[a_0,a_1]$ into finitely many intervals with mesh
+sufficiently small relative to $\epsilon$ and the desired loss.
+In each cell choose a fixed scale $Y=cX^2$ such that its squared
+arguments lie in $(Y/2,Y)$, possible since $a_0>0$.
+Take $0\le f\le1$ smooth inside the cell in the squared variable
+so that $P I_f$ captures any prescribed fraction below one of the
+cell length in $x$. For each $I$ use just the cells strictly inside
+$I/X$, losing at most two cell lengths apart from endpoints.
+Their weights have disjoint supports. Take the union of the
+exceptional sets of all the fixed cells before choosing $I$.
+Since $\log Y=2L+O(1)$, this proves Theorem~\ref{main} for every
+fixed coefficient below $\mass$, once the numerical bounds below
+are established.
+
+\section{Enclosing the sieve integral}\label{mass}
+
+We describe an integer computation of the two bounds in
+Table~\ref{rows}. It uses factor counts, so the divisor term can be
+enclosed without subtracting large marked moments from each other.
+Only this finite calculation is computer-assisted in the proof.
+
+\subsection{Density recurrence}
+
+Divide $E$ up to null sets into five bands
+\[
+      J,\quad G\setminus J,\quad S,\quad C\setminus S,\quad
+      [u,\infty).
+\]
+Write them as $B_i$ in this order and use left-closed, right-open
+representatives for integration. These conventions concern densities
+almost everywhere. In the pointwise minorant the endpoint $w$
+remains excluded. For a nonzero vector $p=(p_1,\ldots,p_5)$ of
+nonnegative counts with $p_1\le1$, let $F_p$ be the convolution of
+$p_i$ copies of $\ind_{B_i}(x)/x$ for each $i$, divided by
+$\prod_i p_i!$. This normalization is the number of assignments of
+labels in \eqref{simplex} divided by the factorial there.
+Set $F_p(t)=0$ for $t\le0$. For $p=e_i$,
+$F_p(t)=\ind_{B_i}(t)/t$ for $t>0$. Otherwise
+\begin{equation}\label{recur}
+ t F_p(t)=\sum_{i:\,p_i>0}\int_{B_i} F_{p-e_i}(t-x)\,dx.
+\end{equation}
+Indeed, write $t$ as the sum of all the coordinates and cancel
+one denominator at a time. For a given band the number $p_i$ of
+choices cancels the factorial ratio.
+
+Put $g(p)=p_1+p_2$, $s(p)=p_3$, $c(p)=p_3+p_4$ and
+\[
+  Q(p)=A(g(p))(1-c(p))-\binom{g(p)}3+
+                  (1-g(p))\binom{s(p)}2 .
+\]
+Then
+\begin{align}
+ \mass={}&\sum_p Q(p) F_p(1)\notag\\
+ &-\sum_{\substack{p,p'\\p_1+p'_1\le1}}
+      A(g(p)+g(p'))\int_u^{1/2} F_p(t)F_{p'}(1-t)\,dt .
+       \label{convolution}
+\end{align}
+Both sides of the chosen divisor are nonempty. Choosing which
+labels go to each side changes the denominator for the joint
+profile from $\prod_i(p_i+p'_i)!$ to $\prod_i p_i!p'_i!$.
+There is no additional factor of $1/2$, since the specified side
+of logarithmic size below $1/2$ is already counted once.
+Profiles with lower support endpoint at least one contribute zero,
+including equality for convolutions of two or more factors. The
+singleton in the last band contributes exactly one at $t=1$.
+
+\subsection{Rational bounds}
+
+Take $n=320000$ cells of width $1/n$ and let $Q_0=10^{12}$.
+All the endpoints below one are grid vertices. Extend the last band
+to $(n+1)/n$ for the computation at one. Store an integer lower
+and upper bound in units of $1/Q_0$ on each cell. Off the support
+use zero. For a singleton present in cell $k$, starting at $k/n$,
+the bounds are
+\[
+   \left\lfloor\frac{Q_0 n}{k+1}\right\rfloor,\qquad
+   \left\lceil\frac{Q_0 n}{k}\right\rceil .
+\]
+No positive cell here starts at zero. At one use the separate
+singleton value just given.
+
+Induct on the number of factors. At a vertex $k/n$ and for a band
+$[a/n,d/n)$, sum the stored lower bounds of the parent $p-e_i$
+on cells $k-d,\ldots,k-a-1$, treating indices outside the domain
+as zero. Do the same for upper bounds. Sum over $i$ in
+\eqref{recur}, then divide by $k$, rounding down for lower bounds
+and up for upper bounds. This is exactly the factor $1/n$ from the
+integral followed by division by $k/n$.
+Between vertices the integral of each translated bounding step
+function is affine, since the band width and endpoints are integral
+numbers of cells. The sum divided by $t>0$ is a ratio of affine
+functions with constant derivative sign. Thus the smaller lower
+vertex bound and the greater upper vertex bound enclose the density
+throughout the cell. For $F_p(1)$ use the vertex itself.
+
+Complementary cells have indices $k$ and $n-1-k$ except on a null
+set. In the second line of \eqref{convolution} all factors and
+$A(g+g')$ are nonnegative. Use the upper product when subtracting
+for a lower bound, and the lower product for an upper bound. In
+the first line use the sign of $Q(p)$ to select the appropriate
+endpoint. The denominator of the final bounds is $nQ_0^2$.
+For $\beta=0.385$ the integer numerators are
+\[
+ 11421130386051242320699875191,\qquad
+ 11458668512982953215184951213 .
+\]
+The other rows use the identical recursion. Table~\ref{rows}
+rounds the fractions outwards to eight decimals. There are
+$165,165,164,164$ nonempty profiles with lower support below one,
+respectively. The four lower bounds all exceed $\kappa+0.0005$.
+This completes the numerical step of Theorem~\ref{main}.
+
+\subsection{Reproduction and limits of the checks}
+
+The programs and integer outputs are archived with the research
+notes \cite{archive}. From the repository root run the following
+with Python 3.10 or later, with assertions enabled.
+\begin{verbatim}
+cd research/polynomial-primes/generalization
+python audits/mass_check.py 320000
+python scales_certificate.py
+python scales_sanity.py
+python audits/transfer_check.py
+python audits/uniformity_check.py
+\end{verbatim}
+The first program implements \eqref{recur}--\eqref{convolution}.
+The second independently propagates eleven marked moments with
+zero or one label in $J$ on $80000$ cells. Its lower bounds rounded
+down to six decimals are $0.031298,0.089254,0.160822,0.325707$.
+Both calculations use integer arithmetic, and check the parameter
+inequalities. The remaining programs test examples of the pointwise
+inequality, prefix choices, both source corrections, the placement
+of the common-divisor condition, and finite residue averages.
+The archived transfer test changes $10654$ answers if the
+cross-coprimality test is suppressed. The test counts individual
+labelled terms on small artificial ranges, so this figure has no
+asymptotic interpretation. The programs do not check the analytic
+estimates.
+
+\section{An affine family of prime shifts}\label{affine}
+
+Here is an extension of Corollary~\ref{prime-shift} for varying
+coefficients. Let $A_0,D,D'>0$ be fixed, let $X^{2\beta}\le P_0\le X$,
+and take integers $a,B_0,C_0$ with $1\le |a|\le L^D$ and
+$|B_0|\le X$. Define
+\[
+ Q_p(k)=k^2+B_0k+ap+C_0,\qquad \Delta=B_0^2-4C_0 .
+\]
+For odd $B_0$ take $j=4$, $h_p=4ap-\Delta$ and require $a+C_0$
+odd. For even $B_0$ take $j=1$ and $h_p=ap-\Delta/4$.
+Suppose $1\le h_p\le P_0 L^{D'}$ throughout the prime range
+$P_0\le p<2P_0$. Then with the same inputs as Theorem~\ref{main}
+all but $O(P_0/L^{A_0})$ of these primes satisfy
+\[
+  \#\{X\le k<2X: Q_p(k)\in\PP\}
+       \ge \kappa\,\Sg_j(h_p)\frac{X}{2L}.
+\]
+Indeed, for odd $B_0$ take $x=2k+B_0$ in
+$4Q_p(k)=x^2+h_p$, so $h_p\equiv3\pmod8$ and the interval length
+is $2X$. If instead $a+C_0$ were even, every output at odd $p$
+would be even. For even $B_0$ use $x=k+B_0/2$, with interval length
+$X$. Both argument intervals lie in $[X/2,5X]$. Apply the theorem
+with $H=P_0L^{D'}$ and exceptional exponent $A_0+D'+1$, using
+injectivity of $p\mapsto h_p$.
+
+For odd $\ell$ the averages of the individual local factors over
+unit classes of $p\bmod\ell$ are
+\[
+ \begin{cases}
+  1-\ch{\Delta}{\ell}/(\ell-1),&\ell\mid a,\\[2pt]
+  1+\ch{\Delta}{\ell}/(\ell-1)^2,&\ell\nmid a .
+ \end{cases}
+\]
+In the second case the complete affine character sum is zero and
+deleting the class zero removes $\ch{\Delta}{\ell}$. Division by
+four does not change an odd quadratic symbol. The factor at two is
+$\sqrt j$. These are finite local identities. The result uses the
+product for each shift and requires no exchange of an infinite
+product with an average over primes.
+
+\appendix
+\section{The support in the factorable estimate}\label{factorable}
+
+This appendix concerns \cite[(5.17) and Lemma 5.9]{GMPP}.
+We use their local letters $g,b,b',u,m,n,n',\ell$ independently
+of the bands in Section~\ref{minorant}. After renaming the frequency
+$4\ell$, write $T_*=P|\ell|/(D_1D_2)$. A term can contain
+\[
+  \tfrac12 f\!\left(\left(\frac{n d_1gb}{P\ell}\right)^2\right),
+  \qquad n\equiv2b'u\pmod{|\ell|}.
+\]
+Here $d_1/D_1\in[1/2,5/2]$ and $gb/D_2\in[1,2]$.
+The implied lower cutoff is $T_* /(5\sqrt2)$.
+The printed cutoff $T_*/4$ can exclude a term. For example take
+\[
+ \begin{gathered}
+  P=H=4096,\quad D_1=512,\quad D_2=256,\quad d_1=994,\\
+  g=1,\quad b=503,\quad b'=499,\quad
+  \ell=2012,\quad u=250,\quad m=0,\quad n=12 .
+ \end{gathered}
+\]
+Then $g^2bb'u^2\equiv m$, $2b'u\equiv n$ and $2bu\equiv0$
+modulo $|\ell|$. The argument of $f$ is $2223081/4194304$,
+strictly inside its allowed interval, while $n/T_*=96/503$.
+A bump positive there exhibits the support problem.
+
+One can see the same issue at arbitrarily large scales by taking
+$D_1=Y^{0.39}$, $D_2=Y^{0.34}$, $H=P$, $g=1$, $d_1$ twice a
+prime near $1.95 D_1/2$ and distinct primes $b,b'$ near $1.95D_2$,
+where each ratio to its target tends to one. Set $\ell=4b$, and
+choose $n$ the nearest multiple of four to $0.21T_*$. Then
+$T_*\to\infty$. Solve $b'v'\equiv n/4\bmod b$ and set $u=2v'$.
+The same congruences hold, and the argument tends to
+$(0.21\cdot1.95^2)^2\in(1/2,1)$.
+
+\paragraph{Enlarging the frequencies.}
+Use $T_*/8\le |n|,|n'|\le4T_*$ for each frequency present.
+In a block $|\ell|\sim L_0$ put
+\[
+  T=\frac{P L_0}{D_1D_2},\qquad B'=\frac{D_2}{g},\qquad
+  M'=2Y^{2\eps}gL_0/D_1 .
+\]
+It suffices to allow $T/16\le|n|,|n'|\le16T$ and $|m|\le M'$.
+The resulting counts in \cite[\S5.4]{GMPP} can be checked directly.
+For each coprime pair $b,b'\sim B'$ impose
+\[
+ m\equiv g^2bb'u^2\pmod{|\ell|},
+ \qquad n\equiv2b'u,\quad n'\equiv2bu\pmod{|\ell|}
+\]
+with either or both of the last two congruences present, or neither.
+Count with the factor $1/\sqrt{L_0}$ and a further factor $L_0/T$
+per frequency present. We suppress the common external prefactor
+$YH^2g^{1/2}/(D_1^{1/2}D_2^3)$.
+
+With neither frequency, put $c=(g^2bb',\ell)$.
+For $m=0$ the root count is $c$ times the square root of the
+largest square divisor of $|\ell|/c$. Summed on $\ell$ this is
+$\preccurlyeq L_0$, by summing over $c\mid g^2bb'$ and using
+$\sum_{n\le x}\sum_{a^2\mid n}a\ll x\log(2x)$.
+For $m\ne0$ one needs $c\mid m$, and the number of roots is at most
+$Y^{o(1)} c\sqrt{(m/c,|\ell|/c)}$. Summing over such $m$ costs
+$\preccurlyeq M'$ by expansion over divisors of $|\ell|/c$.
+The resulting bound is $\preccurlyeq (B')^2\sqrt{L_0}(1+M')$.
+
+In the single and double frequency counts the divisibility tests
+use respectively
+\[
+  \ell\mid g^2bn^2-4b'm,\qquad
+  \ell\mid g^2nn'-4m .
+\]
+The integers on the right are nonzero. For $m=0$ this follows from
+the lower cutoffs. Otherwise, in each ratio of the first term to
+the second the absolute value is $\gg Y^{1/2-2\eps}/D_2$, using
+$|n|\gg T$ and one remaining nonzero integer factor. This tends to
+infinity for $D_2\le Y^{0.49}$ and $\eps<0.001$.
+With just $n$ present the sum over $\ell,u$ costs
+$\preccurlyeq (g^2bn^2,b')$ by the divisor bound and the linear
+congruence. Summing $b'$ costs $\preccurlyeq B'$ by divisors.
+There are $O(T)$ choices for $n$, giving the same bound as with
+neither frequency. The case of $n'$ alone is symmetric.
+
+With both frequencies the pair of linear congruences leaves at
+most two choices of $u$ since $(b,b')=1$. We also have
+$bn\equiv b'n'\pmod{|\ell|}$. Distinct reduced fractions $b/b'$
+in this count are separated by $\gg L_0/((n,n')(B')^2)$.
+Indeed their cross determinant is divisible by
+$|\ell|/(\ell,n,n')$ by the two congruences for the pairs.
+There are therefore $O(1+(n,n')(B')^2/L_0)$ choices.
+Summing over the divisors $\ell$ and using
+$\sum_{|n|,|n'|\asymp T}(n,n')\preccurlyeq T^2$ gives
+\[
+   \preccurlyeq\big((B')^2\sqrt{L_0}+L_0^{3/2}\big)(1+M').
+\]
+Restoring the common prefactor, using
+$L_0\ll Y^\eps D_1D_2^2/(gH)$ and summing over $g\le2D_2$
+bounds the four parts together by
+\[
+ \preccurlyeq Y^{1+5\eps}
+   \left(H^{3/2}+H^{1/2}D_2^2+H^{1/2}D_1+
+                        \frac{D_1D_2^2}{H^{1/2}}\right).
+\]
+This recovers the powers of \cite[Lemma 5.9]{GMPP} with the
+enlarged support. In particular the cutoff error does not give a
+counterexample to \eqref{fac}.
+
+\section{The smooth divisor estimate in the required range}\label{spectral}
+
+We prove \eqref{smooth} from the right-invariant kernel estimate of
+Grimmelt and Merikoski. This avoids having to extend all of
+\cite[Theorem 1.4]{forms} to arbitrary determinants. The ranges
+$2Y^{0.2302}$ and $Y^{0.74}$ leave room to sum over square factors.
+
+\subsection{The kernel input}
+
+Use $\mathcal G=\SL(\mathbb R)$,
+$\Gamma_d=\Gamma_0(d)\subset\SL(\Z)$, the subgroup with lower-left
+entry divisible by $d$, and the usual fractional linear action on
+the upper half-plane. For a compactly supported function $\Phi$ on
+$\mathcal G$ set
+\[
+  \Delta_d\Phi(g_1,g_2)=
+  \sum_{\gamma\in\Gamma_d}\Phi(g_1^{-1}\gamma g_2)
+       -\frac{\int_{\mathcal G}\Phi(g)\,dg}
+                     {\operatorname{vol}(\Gamma_d\backslash\mathcal G)}
+\]
+with consistent Haar measures. For a finite positive sum of point
+masses $\alpha$ on $\mathcal G$ write
+\[
+ \mathcal K_d(\alpha;Z',R')=
+  \iint \sum_{\gamma\in\Gamma_d}
+  \frac{\ind_{\{u_{R'}(g_1^{-1}\gamma g_2)\le (Z')^2\}}}
+       {\sqrt{1+u_{R'}(g_1^{-1}\gamma g_2)}}\,d\alpha(g_1)d\alpha(g_2),
+\]
+where
+\[
+ u_{R'}\begin{pmatrix}a&b\\c&d'\end{pmatrix}
+       =\tfrac14(a^2+(b/R')^2+(cR')^2+(d')^2-2).
+\]
+
+We use the following specialization of
+\cite[Definition 2 and Theorem 8.1]{kernelpaper}. Let
+$\Phi(g)=\phi(x,y)$ for $g i=x+iy$.
+Suppose $\phi$ is supported in
+$[X',2X']\times[Y',2Y']$ with $X'/Y'>\delta$, where
+$0<\delta<1$ is fixed, and satisfies
+$\|\partial_x^a\partial_y^b\phi\|_\infty
+ \le(\delta X')^{-a}(\delta Y')^{-b}$ for $a+b\le10$.
+For $Z_0,Z_1,Z_2\ge1$ with $Z_0Z_1Z_2\ge1+X'/Y'$ and
+positive finite point measures $\alpha_1,\alpha_2$ one has
+\begin{equation}\label{kernel}
+ \begin{split}
+ \left|\iint \Delta_d\Phi(g_1,g_2)\,d\alpha_1(g_1)d\alpha_2(g_2)\right|
+ &\preccurlyeq_\delta (X'/Y')^{1/2}Z_0^{1/4}\\
+ &\quad{}\times
+ \sqrt{\mathcal K_d(\alpha_1;Z_1,X')
+              \mathcal K_d(\alpha_2;Z_2,1)} .
+ \end{split}
+\end{equation}
+Here the parameters and their reciprocals are polynomially bounded
+in $Y$ as in the application. Indeed take the trivial character
+and Hecke index one in the cited theorem, using
+$\theta\le1/4$ by Selberg's eigenvalue bound as in
+\cite[\S6]{GMPP}. The two discrepancies in the majorant there
+are nonnegative. Dropping their subtracted means and using the
+pointwise bounds for the kernels gives \eqref{kernel} for these
+positive measures. This is the external spectral input.
+
+\subsection{Discrepancy of root progressions}
+
+Let $D'=Y^{0.24}$, $K\le Y^{0.74}$, and $s^2$ be the largest
+square divisor of $h$. Put $f_+(v)=\ind_{v>0} f(v^2)$ and
+\[
+   E_h(m)=\sum_{\substack{x\in\Z\\m\mid x^2+h}} f_+(x/P)
+             -\rho_h(m)\frac{P I_f}{m}.
+\]
+We claim that for each $1\le h\le H$
+\begin{equation}\label{rootestimate}
+ \sum_{d\le D'}\left|\sum_{m:\,d\mid m}\psi(m/K) E_h(m)\right|
+            \preccurlyeq s^{3/2}Y^{0.498}.
+\end{equation}
+For $K<P Y^{-0.001}$ use Poisson summation on every root class.
+Otherwise put $P_1=P$, $P_2=K Y^{0.001}\ge P$.
+Replacing the root mean by the same progression sum weighted by
+$(P/P_2)f_+(x/P_2)$ incurs an error smaller than any fixed power
+of $Y^{-1}$, since $P_2/m\gg Y^{0.001}$.
+The two resulting sums are over integral positive definite matrices
+\[
+    Q=\begin{pmatrix}a&b\\b&c\end{pmatrix},\quad ac-b^2=h,\quad d\mid c
+\]
+with weights
+\begin{equation}\label{weights}
+       \psi(c/K)(P/P_i) f_+(b/P_i),\qquad i=1,2 .
+\end{equation}
+Indeed, take $b=x$, $c=m$ and $a=(x^2+h)/m$.
+
+The associated point of the upper half-plane is
+$z_Q=(b+i\sqrt h)/c$. A lift $g_Q$ may be chosen with
+$g_Qg_Q^{\mathsf T}=Q/\sqrt h$, so
+$z_{\tau Q\tau^{\mathsf T}}=\tau z_Q$.
+In coordinates $x=b/c$, $y=\sqrt h/c$ one has
+$dx\,dy/y^2=db\,dc/(c\sqrt h)$ in absolute value.
+The two Haar integrals of \eqref{weights} agree exactly by changing
+$b$ to $b/P_i$. Thus they cancel on subtracting the two full
+discrepancies for each $d$.
+
+Choose one representative in each $\SL(\Z)$-orbit with
+$|b|\le c/2$ and $c\le 2\sqrt h$. These inequalities follow by
+taking the shortest primitive vector last and translating the
+first vector to reduce the cross term, so $c\le a$ and
+$h\ge3c^2/4$. They also imply finiteness of this list. For each
+representative $Q$ and left coset
+$\Gamma_d\tau\in\Gamma_d\backslash\SL(\Z)$ with
+$d\mid(\tau Q\tau^{\mathsf T})_{22}$ place mass
+$|\operatorname{Stab}_{\SL(\Z)}(Q)|^{-1}$ at $\tau g_Q$.
+Call the resulting measure $\alpha_d$. The divisibility condition
+is invariant on the coset. Summation over $\Gamma_d$ now counts
+each matrix once, since its preimages in the full group form a
+coset of the full stabilizer. This convention includes forms with
+extra automorphisms. The first measure in \eqref{kernel} is unit
+mass $\delta_1$ at the identity.
+
+Write $R_i=P_i/K$. In \eqref{weights} the first coordinate lies
+between $R_i/(2\sqrt2)$ and $R_i$, and the second lies between
+$\sqrt h/(2K)$ and $\sqrt h/K$. Make a fixed smooth partition in
+the first coordinate into overlapping intervals
+$[X',2X']$ with $X'\asymp R_i$, $X'\le R_i$. Take
+$Y'=\sqrt h/(2K)$. After extracting $P/P_i$ and a fixed constant,
+the chain rule gives all the required derivative bounds with a
+fixed sufficiently small $\delta$. Also
+$X'/Y'\asymp P_i/\sqrt h\to\infty$. Take
+\[
+  Z_1=D',\qquad Z_2=1+D'/\sqrt h,\qquad
+  Z_0=1+\frac{2P_i}{D'(D'+\sqrt h)}.
+\]
+Their product is at least $1+2P_i/\sqrt h\ge1+X'/Y'$.
+Apply \eqref{kernel} and Cauchy--Schwarz in $d$ to each piece
+after cancellation of the full Haar means. Up to subpower losses
+the bound per piece is
+\begin{equation}\label{piece}
+  \frac P{P_i}\left(\frac{P_i}{\sqrt h}\right)^{1/2}
+        Z_0^{1/4}\sqrt{\mathcal K_1\mathcal K_2},
+\end{equation}
+where
+\[
+ \mathcal K_1=\sum_{d\le D'}\mathcal K_d(\delta_1;Z_1,X'),\qquad
+ \mathcal K_2=\sum_{d\le D'}\mathcal K_d(\alpha_d;Z_2,1).
+\]
+
+\subsection{The two geometric bounds}
+
+We prove
+\begin{equation}\label{geom}
+ \begin{split}
+ \mathcal K_1&\preccurlyeq D'(1+R_i)+R_i^{-1}+Z_1,\\
+ \mathcal K_2&\preccurlyeq s^3(D'\sqrt h+hZ_2).
+ \end{split}
+\end{equation}
+
+For $\mathcal K_1$ group matrices
+$\left(\begin{smallmatrix}a&b\\c&d'\end{smallmatrix}\right)$
+in dyadic blocks where the maximum of
+$|a|,|b|/X',|c|X',|d'|$ is comparable to $T\ll Z_1$.
+Each weight is $O(1/T)$, and $T\gg1$ by determinant one.
+When $c=0$, $a=d'=\pm1$ and the weighted count over levels is
+$O(D'(1+R_i))$ per block. For $c\ne0$ the condition $d\mid c$
+costs a divisor bound. The case $b=0$ then costs
+$\preccurlyeq R_i^{-1}$. If $bc\ne0$ there are $O(T^2)$ pairs
+$b,c$ and divisor-boundedly many factorizations $ad'=1+bc$
+unless $bc=-1$. The latter gives $O(T)$ matrices. This proves
+the first bound.
+
+We record the local multiplicities for the second bound. The
+square-root count at a prime power gives
+\[
+       \rho_h(m)\preccurlyeq \min(s,\sqrt{(h,m)}) .
+\]
+In fact, if $p^e\mid h$ there are $p^{\lfloor e/2\rfloor}$
+roots modulo $p^e$. For $v_p(h)<e$ solutions require
+$v_p(h)=2l$ and there are at most $4p^l$ roots by removing $p^l$
+from the variable and solving a unit congruence.
+
+A matrix $Q$ as above has $\preccurlyeq s$ projective zeros
+of $ax^2+2bxy+cy^2$ modulo any $d\le D'$. Count primitive pairs
+up to multiplication by units. At $p^e\Vert d$ remove the common
+content $p^l$ of the three entries, with $l$ capped at $e$.
+If $l=e$ there are at most $2p^e$ projective classes and
+$p^{2e}\mid h$. Otherwise there are $p^l$ lifts per class from
+modulus $p^{e-l}$. The new determinant is $h/p^{2l}$. A unit
+diagonal entry forces the opposite coordinate to be a unit on a
+zero, so completing the square in its affine chart gives at most
+$4p^{\lfloor v_p(h)/2\rfloor-l}$ classes before lifting. If only
+the off-diagonal entry is a unit, at odd $p$ the two coordinate
+zeros are simple. At $2$ divide the polynomial by two and work on
+both affine charts. Each derivative is odd, hence each class at
+two has unique lifts until the last, free binary digit. Modulus
+two itself gives at most three classes. Multiplying the bounds by
+the Chinese remainder theorem gives the assertion.
+
+To unfold $\mathcal K_2$, fix the second representative $Q_2$
+and its coset $\Gamma_d\tau_2$. As the first coset and subgroup
+element vary, $\tau_2^{-1}\gamma\tau_1$ runs through $\SL(\Z)$
+once before the divisibility restriction. Thus the first form
+becomes an arbitrary $Q_1$ in its orbit. Its stabilizer multiplicity
+is cancelled by its mass. The second representative remains reduced
+and its stabilizer weight is at most one. The lower row of $\tau_2$
+modulo $d$, up to unit scaling, is a common projective zero of
+$Q_1,Q_2$, since the two transformed lower-right entries vanish.
+Distinct cosets have distinct projective rows, as is seen by
+multiplying one matrix by the inverse of the other.
+The kernel weight now depends on
+\[
+ \mathfrak u=\frac{|z_{Q_1}-z_{Q_2}|^2}
+                  {4\,\Im z_{Q_1}\Im z_{Q_2}},
+\]
+the value of $u_1$ on the relative element. There are
+$\preccurlyeq s\sqrt h$ reduced representatives by counting
+$b_2\bmod c_2$. Hence $Q_1=Q_2$ costs
+$\preccurlyeq s^2D'\sqrt h$.
+
+For distinct matrices form the cross product
+$\mathbf u=(a_1,b_1,c_1)\times(a_2,b_2,c_2)$ and put
+\begin{equation}\label{quartic}
+             \mathcal R=u_2^2-4u_1u_3 .
+\end{equation}
+At a common projective zero the vector $\mathbf u$ is proportional
+modulo each prime power to $(x^2,2xy,y^2)$, since an outer
+coordinate of the latter is a unit and one can eliminate that
+coordinate in both equations. Thus $d\mid\mathcal R$. The two
+forms cannot be proportional over the reals by equality of
+determinants and positivity. If $\mathcal R=0$, their nonzero
+cross product would be a real scalar multiple of
+$(x^2,2xy,y^2)$ for some real nonzero pair. Both forms would then
+vanish there, an impossibility. The coefficient $4$ in
+\eqref{quartic} corrects the coefficient $2$ after
+\cite[(4.1)]{forms}. For instance $(2,1,1),(1,0,1)$ both have
+determinant one and the common zero $(1,2)$ modulo five. Their
+cross product is $(1,-1,-1)$, giving $5$ in \eqref{quartic}
+and $3$ with the printed coefficient.
+
+The support $\mathfrak u\le Z_2^2$ forces $c_1\ll Z_2^2 c_2$
+and bounds all entries by powers of $Y$. In particular the divisor
+bound on $\mathcal R$ absorbs the entire level sum, leaving at
+most $\preccurlyeq s$ projective choices. For a fixed $c_1$,
+in each block
+$k\le|b_1/c_1-b_2/c_2|<k+1$ there are
+$\preccurlyeq s$ choices for $b_1$ by the root count.
+The weight is at most
+\[
+    \frac{1}{\sqrt{1+\mathfrak u}}
+       \ll \frac{\sqrt h}{(1+k)\sqrt{c_1c_2}} .
+\]
+For $k\ge1$ use the horizontal difference. For $k=0$ use
+$1+\mathfrak u\ge(c_1+c_2)^2/(4c_1c_2)$ and $c_2\le2\sqrt h$.
+Summation over $k$ costs a logarithm. Next
+$\sum_{c_1\ll Z_2^2c_2}c_1^{-1/2}\ll Z_2\sqrt{c_2}$.
+Including the reduced representatives gives
+$\preccurlyeq s^3 h Z_2$, proving \eqref{geom}.
+
+\subsection{Exponents and restoration of squarefreeness}
+
+We have $Y^{-0.24}\le R_i\le Y^{0.001}$, so
+$\mathcal K_1\preccurlyeq Y^{0.241}$. Write $B'=D'+\sqrt h$.
+Equations \eqref{piece} and \eqref{geom} give
+\[
+ \preccurlyeq s^{3/2}P Y^{0.1205}
+       P_i^{-1/2}(B')^{1/2}\left(1+\frac{2P_i}{D'B'}\right)^{1/4}.
+\]
+The expression decreases with $P_i$ and increases with $B'$,
+as is apparent on taking fourth powers. Substitute $P_i=P$ and
+$B'\le Y^{0.25+o(1)}$. The resulting exponent of $Y$ outside
+$s^{3/2}$ is at most
+$0.25+0.1205+0.125+0.0025+o(1)=0.498+o(1)$.
+This proves \eqref{rootestimate}.
+
+To return to \eqref{smooth}, take arbitrary outer phases at
+$d_0\le2Y^{0.2302}$, set $m=d_0l$, and first compare the actual
+sum with the root mean. The total over all $h\le H$ with
+$s>Y^{0.0003}$ costs $\preccurlyeq HPY^{-0.0003}$.
+Indeed there are $O(HY^{-0.0003})$ such shifts by summing square
+multiples. The actual sum for each shift costs $\preccurlyeq P$
+by counting divisors of $x^2+h$. For the mean use
+\[
+ \sum_{m\sim K}\rho_h(m)\preccurlyeq K,\qquad
+ \sum_{h\le H}\rho_h(m)\preccurlyeq H .
+\]
+Both follow from $\rho_h(m)\preccurlyeq\sqrt{(h,m)}$ by expanding
+over divisors $a$ of the fixed argument, with at most $2K/a$ or
+$H/a$ positive multiples in the summation range.
+
+For the other shifts expand $\mu^2(m)=\sum_{e^2\mid m}\mu(e)$.
+For $e\le Y^{0.002}$ the least common multiple
+$[d_0,e^2]\le2Y^{0.2342}<D'$ has divisor-bounded multiplicity
+as $d_0,e$ vary. Thus \eqref{rootestimate} gives
+$\preccurlyeq HY^{0.49845}$ in all. For larger $e$ the total
+actual cost is at most
+\[
+ \preccurlyeq
+ \sum_{Y^{0.002}<e\le\sqrt{2K}}
+       (P/e^2+1)\sum_{h\le H}\rho_h(e^2)
+ \preccurlyeq H(PY^{-0.002}+\sqrt K).
+\]
+Here $m$ and $d_0$ are divisors of $x^2+h$. For the root mean,
+the second average root bound and counting multiples of $e^2$
+give $\preccurlyeq HPY^{-0.002}$. All these errors are smaller
+than $HP R^{-1/2}$ by fixed powers. With squarefree support now
+restored, \eqref{zero} and \eqref{roottail} compare the root mean
+to $b$ and give precisely \eqref{smooth}.
+
+\section*{Verification and provenance}
+
+Here is the finite inequality behind the transfer check. Given a finite
+list of shifts, write $C_h$ for the prime count in a row and $A_h$ for
+the sum of the lower weight on that row. Let $B_h$ and $J_h$ be any
+two successive approximations. For arbitrary targets $T_h$ and $\delta>0$,
+\[
+ \delta\,\#\{h:C_h<T_h\}
+ \le \sum_h |B_h-A_h|+\sum_h |J_h-B_h|
+               +\sum_h (T_h+\delta-J_h)_+ .
+\]
+Indeed $A_h\le C_h$, so on a failed row the three terms on the
+right dominate $T_h+\delta-A_h>\delta$. Each absolute difference
+uses a single sign for the whole row. The formal specialization to
+$3/100$ multiplies counts and approximations by $100$ and uses three
+times the expected count as target. The difficulty is to bound the
+resulting sums uniformly as the intervals grow.
+
+The accompanying Lean~4 library proves the pointwise minorant for
+integer outputs, uniqueness of the marked split, rational exponent
+inequalities, several finite cell bounds and a finite reduction of the
+$3/100$ estimate to signed discrepancy sums. It verifies the enlarged
+frequency window and the omitted term in Appendix~\ref{factorable}.
+It also proves the corrected
+common-root divisibility and the nonvanishing of the resultant for distinct
+positive definite forms of equal determinant. The formal checks of the
+reported rational endpoints do not derive those endpoints from the integral.
+The two full numerical evaluations use separate Python programs.
+The analytic transfer, the integral evaluation and the external estimates
+have not been proved in Lean.
+Theorem~\ref{main} therefore has no complete machine-checked proof here.
+The \href{https://github.com/quadwuas-code/sun-simultaneous-primes/tree/main/formal}{supplement}
+lists the proved statements and the remaining obligations.
+
+OpenAI Codex assisted with the mathematical arguments, the literature
+search, the exposition and the verification code. The manuscript is
+intended for independent mathematical review.
+
+\clearpage
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{BMR}
+I. Blanco-Chac\'on, G. McGuire and O. Robinson,
+\emph{Primes of the form $n^2+n+p$ have density 1},
+Theorem 1.4.
+\url{https://arxiv.org/abs/1707.06014v1}.
+
+\bibitem{kernelpaper}
+L. Grimmelt and J. Merikoski,
+\emph{Weighted averages of $\SL(\mathbb R)$ automorphic kernel,
+Part I. Non-oscillatory functions}, Definition 2 and Theorem 8.1.
+\url{https://arxiv.org/abs/2505.00489v2}.
+
+\bibitem{forms}
+L. Grimmelt and J. Merikoski,
+\emph{On the greatest prime factor and uniform equidistribution
+of quadratic polynomials}, Theorems 1.4 and 2.1, Sections 3--4.
+\url{https://arxiv.org/abs/2505.00493v2}.
+
+\bibitem{GMPP}
+L. Grimmelt, J. Merikoski, M. Pandey and A. Pascadi,
+\emph{Primes and the M\"obius function over quadratic polynomials},
+version 1. All equation and proposition numbers refer to this version.
+\url{https://arxiv.org/abs/2610.41356v1}.
+
+\bibitem{HB}
+D. R. Heath-Brown,
+\emph{A mean value estimate for real character sums},
+Acta Arith. \textbf{72} (1995), 235--275.
+\url{https://doi.org/10.4064/aa-72-3-235-275}.
+
+\bibitem{Kedlaya}
+K. S. Kedlaya, \emph{Notes on analytic number theory},
+Chapter 11, Theorem 11.5.
+\url{https://kskedlaya.org/ant/chapter-11.html}.
+
+\bibitem{Zhou}
+N. H. Zhou, \emph{Primes in higher-order progressions on average},
+Theorem 1.2.
+\url{https://arxiv.org/abs/1704.01908v4}.
+
+\bibitem{archive}
+\emph{Sun simultaneous primes},
+\href{https://github.com/quadwuas-code/sun-simultaneous-primes/tree/8f0d47b08d7115ba8cb83466a1b798284af2ea9f/research/polynomial-primes/generalization}{polynomial-prime research archive on GitHub},
+revision \texttt{8f0d47b}. The generalization directory includes the
+programs and their recorded output in \texttt{scales\_checks.txt}
+and \texttt{audits/checks.txt}.
+\end{thebibliography}
+\end{document}
