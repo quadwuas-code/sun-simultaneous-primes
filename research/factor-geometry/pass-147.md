@@ -96,7 +96,7 @@ $$
 $$
 for large $A$, by telescoping the product difference and using $d\le13 b A$. All powers from $m$ through $m+d-1$ lie in the tested block. Their bound times $\|P\|_1$ is less than one, a contradiction. This proves the implication with $c_*=10^{-6}\eta$.
 
-The test thus demands more than defeating an artificial bilinear example. An alternative projection would have to handle rapidly turning logarithmic phases without simply assuming their prime correlations are small. This high-height obstruction is separate from [A145](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c863cacc8320711d9935ac059d59aa2a01c658ab/research/almost-all/pass-145.md)'s inverse-log exceptions and from a close **real** zero in C142.
+The test thus demands more than defeating an artificial bilinear example. An alternative projection would have to handle rapidly turning logarithmic phases without simply assuming their prime correlations are small. This high-height obstruction is separate from [A145](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ab76664aeb3394865ab25e62ce7978b4020f2eb6/research/almost-all/pass-145.md)'s inverse-log exceptions and from a close **real** zero in C142.
 
 ## C2. A quadratic small-divisor core and one medium-prime bit
 
@@ -141,6 +141,6 @@ with $P_J$ prime. There are $\gg M^{1.7}/(d_J L)$ choices for each by the modulu
 
 To get the stated full-scale bound use $\gg M^{.3}$ disjoint translates of the short interval inside $[4.10,4.20]M^2$, freezing at the corresponding left endpoints. Choose $P_J$ uniformly from its allowed primes. In each translate an integer $Q_J$ determines $d_J$ uniquely by its large prime, and if $|J|=j$ it can occur from at most $O(M^{1-j/3})$ triples, each with probability $O(M^{j/3}L/M^{1.7})$. Hence the total multiplicity over all choices, after averaging, is $O(M^{-.7}L)$ per integer. Summation proves the lower. At the larger cutoff in (158), possible sharp changes in the $d<\sqrt Q$ condition do not benefit this example: all products of the selected singleton primes still lie below $1.13M$.
 
-The need for pair information here is different from [B145](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2dcefbcad150fba4c98fa232bfc06160e7ab802f/research/pointwise-sieve/pass-145.md)'s conditional-list model. In particular, knowing **that** a smooth quadratic representation fails below this scale does not evaluate a signed arithmetic sum above it.
+The need for pair information here is different from [B145](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/bc8d4a22a77f0d593c6380e892c944f8a4c5ddb2/research/pointwise-sieve/pass-145.md)'s conditional-list model. In particular, knowing **that** a smooth quadratic representation fails below this scale does not evaluate a signed arithmetic sum above it.
 
 **Mutual checks.** C2 checked C1's moving-height range, Poisson tails, differencing, Jensen bound, disk factors and interpolation. C1 checked C2's merge cutoff, small-side indicators, separation errors, singleton products and averaged multiplicity lower bound. These are internal checks, not external certification. Signed: sun_r28_c1 and sun_r28_c2.

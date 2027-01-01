@@ -2,7 +2,7 @@
 
 **55/100 (+0)** on the pointwise rubric. There is genuine progress on the exceptional-set estimates. The bounds still permit infinitely many inputs with no witness.
 
-Use exactly [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/df6b439f9e0c2bf96434e118c069a9c195538072/research/almost-all/pass-011.md)'s fixed $b$ with $6b<\min(.05,.08,c_s)$, integer $Y$ in place of $X$, $L=\log Y$, $H=\lfloor\sqrt Y\rfloor$, $T=4H^2$, $z=\exp((\log T)^{.1})$. Write $R_n$ for the number of **actual prime pairs** $n+k,n+k^2$ at $1\le k\le H$ and
+Use exactly [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/faff55a34b2900ac61c90680295ba6808db34bdc/research/almost-all/pass-011.md)'s fixed $b$ with $6b<\min(.05,.08,c_s)$, integer $Y$ in place of $X$, $L=\log Y$, $H=\lfloor\sqrt Y\rfloor$, $T=4H^2$, $z=\exp((\log T)^{.1})$. Write $R_n$ for the number of **actual prime pairs** $n+k,n+k^2$ at $1\le k\le H$ and
 $$
  E_A=\{Y\le n<2Y:R_n<H\exp(-4L^{3b})\}.
 $$
@@ -20,7 +20,7 @@ This is an absolute exception, not a bound for the fraction of $E_A$ missed. The
 
 ## C2. Two-sided corrected comparison at the original deficiency threshold
 
-Let $w$ be the conductor of the possible exceptional character $\chi$ in A011's **exact quadratic model**, $\beta$ the zero. This is not a priori [C052](pass-052.md)'s choice. Use [A009](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/df6b439f9e0c2bf96434e118c069a9c195538072/research/almost-all/pass-009.md)'s displayed $C_{\rm corr}$, denoted by $D_n$ here, with $\theta_n=n^{\beta-1}$. Legal classes $x\bmod w$ have both $x+n,x^2+n$ units; with the average over those classes,
+Let $w$ be the conductor of the possible exceptional character $\chi$ in A011's **exact quadratic model**, $\beta$ the zero. This is not a priori [C052](pass-052.md)'s choice. Use [A009](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/faff55a34b2900ac61c90680295ba6808db34bdc/research/almost-all/pass-009.md)'s displayed $C_{\rm corr}$, denoted by $D_n$ here, with $\theta_n=n^{\beta-1}$. Legal classes $x\bmod w$ have both $x+n,x^2+n$ units; with the average over those classes,
 $$
  D_n=C_z(n)\,\mathbb E_x[(1-\theta_n\chi(x+n))(1-\theta_n\chi(x^2+n))].
 $$
@@ -31,7 +31,7 @@ $$
 $$
 Indeed keep A011's level $\exp(L^{.2})$, depths near $L^{.05}$ and both corrections. For all Bonferroni moduli $m$, $wm\le\exp(L^{4b}+O(L^{.15}))$ is within level and every conductor prime is below $z$. A009's legal-class AP error now costs at most $w L^{O(1)}\exp(-L^{.08})$ in normalized mean by A011 (1). Keep the two adjacent truncations: both main terms differ from the full product by at most $L^{O(1)}\exp(-c L^{.05}\log L)$ by A011's factorial tail, nonnegative weights, bounded sign factors and at most $w/\varphi(w)$ class cost. Each sign factor $1-\epsilon x^{\beta-1}$, $n\le x\le3n$, $\epsilon=\pm1$, freezes at $n$ with relative $1+O(1/L)$ by A009 ($u/(e^u-1)\le1$ for $u=(1-\beta)\log n$); likewise for the linear average. Thus the frozen product is $D_n$ on both sides, with multiplicative slack only on the main term.
 
-[A001](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/df6b439f9e0c2bf96434e118c069a9c195538072/research/almost-all/pass-001.md)'s absolute row-sign comparison with the quadratic Leng correction costs $L^{O(1)}\exp(-c' L^{c_s})$ plus polynomially small errors including proper prime powers, since the MTW loss is a fixed exponent. Total additive weighted mean is $\ll\exp(-L^{5.5b})$. Apply Markov at $\exp(-L^{4.5b})$, then use that each genuine pair's log weights multiply to $L^2(1+O(1/L))$. This proves the formula. The class-number input of A009 gives
+[A001](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/faff55a34b2900ac61c90680295ba6808db34bdc/research/almost-all/pass-001.md)'s absolute row-sign comparison with the quadratic Leng correction costs $L^{O(1)}\exp(-c' L^{c_s})$ plus polynomially small errors including proper prime powers, since the MTW loss is a fixed exponent. Total additive weighted mean is $\ll\exp(-L^{5.5b})$. Apply Markov at $\exp(-L^{4.5b})$, then use that each genuine pair's log weights multiply to $L^2(1+O(1/L))$. This proves the formula. The class-number input of A009 gives
 $$
  1-\theta_n\gg\min(1,L/(\sqrt w\log^2(2w))),
 $$

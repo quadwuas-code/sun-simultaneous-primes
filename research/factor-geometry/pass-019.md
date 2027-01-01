@@ -2,7 +2,7 @@
 
 **55/100 (+0).** C2 bounded actual composites from the local splitting mass and sharpened the character-sum scale. C1 proved a transfer from a real zero and the limiting prime asymptotic. Both checked the result. This is **not** a claim that such zeros exist, nor that arbitrary $n$ passes the test.
 
-Use the exact [B015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e352c3dc4f7ee4ed80057ff6fc8fd4ec3f5b3496/research/pointwise-sieve/pass-015.md) sample: $n/2<k\le n$, $p=n+k$ prime, $X'=\#\{p\}$, $Q=n+k^2$, $z=(X')^{1/28}$, $D=z^{1.3}$, $V(t)=\prod_{\ell<t}(1-f_\ell)$ with the [C017](pass-017.md) reduced-root fractions, $W=X'V(z)\gg n/\log^3 n$. Write $P$ for the number of prime $Q$, $U$ for the number of squarefree $Q$ with **all** prime factors $>D$ on these rows. Let
+Use the exact [B015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/60bde9069fc6150b0e43cef957e3d965f5be724e/research/pointwise-sieve/pass-015.md) sample: $n/2<k\le n$, $p=n+k$ prime, $X'=\#\{p\}$, $Q=n+k^2$, $z=(X')^{1/28}$, $D=z^{1.3}$, $V(t)=\prod_{\ell<t}(1-f_\ell)$ with the [C017](pass-017.md) reduced-root fractions, $W=X'V(z)\gg n/\log^3 n$. Write $P$ for the number of prime $Q$, $U$ for the number of squarefree $Q$ with **all** prime factors $>D$ on these rows. Let
 $$E=\sum_{D<\ell\le n,\ \ell\ {\rm prime}} f_\ell.$$
 Then uniformly for large $n$,
 $$U>.41 W,\qquad 0\le U-P\ll W\left(E^{1/4}+(\log n)^{-1/2}\right).$$

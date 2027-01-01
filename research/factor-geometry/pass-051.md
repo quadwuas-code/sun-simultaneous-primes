@@ -28,7 +28,7 @@ Decompose any prefix into at most $O(L)$ dyadic index blocks and apply Cauchy, s
 
 **Bracketing matters.** Only the principal scalar is now replaced on either side by the common scalar of C044, at total cost $\ll L^{-K+O_C(1)}Y$ by its boundary counts and the Euler product bounds. The local factors multiply it by $g_n(q)J(n)$, so it cancels on subtracting the $q=1$ estimate with multiplier $g_n(q)$; allow fixed extra log precision for this subtraction. Use opposite brackets at $q,1$ and retain the two different low-mode sums. This proves the distance assertion. In particular the signed sum has upper bound given by adding the appropriate upper endpoints after multiplication by the actual $\xi_q(n)$, plus $o(W_A)$. One cannot use a small boundary *scalar* to drop a whole family of nonprincipal character terms pointwise.
 
-This isolates the low-conductor obstruction on any given subset, including [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/df6b439f9e0c2bf96434e118c069a9c195538072/research/almost-all/pass-011.md)'s deficient inputs, with at most $O(Y^{.99999})$ excluded inputs in total. It gives no relative bound if that set is smaller, and does **not** make the low modes or the remaining $q>D$ tail negligible there.
+This isolates the low-conductor obstruction on any given subset, including [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/faff55a34b2900ac61c90680295ba6808db34bdc/research/almost-all/pass-011.md)'s deficient inputs, with at most $O(Y^{.99999})$ excluded inputs in total. It gives no relative bound if that set is smaller, and does **not** make the low modes or the remaining $q>D$ tail negligible there.
 
 ## C2. One failure forces simultaneous signed excess on three nested actual samples
 
@@ -44,7 +44,7 @@ $$
 | .22 | .12640 | .17719 | 8.91 | .0116 |
 | .24 | .09589 | .15516 | 7.72 | .0037 |
 
-Indeed $2P_2(c)+T_p^c$ has C050 credit, changing the initial survival ratio to $.08/c$ and all available-level denominators from $.20$ to $c$. With $\theta=.9999$, $N=1000$, 32 rounds of [B032](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/55a10b70402918d4b416b9a26a4698de85a4de30/research/pointwise-sieve/pass-032.md) and 10,000 equal cells $[l,r]$ on $[c,.69]$,
+Indeed $2P_2(c)+T_p^c$ has C050 credit, changing the initial survival ratio to $.08/c$ and all available-level denominators from $.20$ to $c$. With $\theta=.9999$, $N=1000$, 32 rounds of [B032](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8637121ffe4f5cde54cff92eb5f25220f98a1793/research/pointwise-sieve/pass-032.md) and 10,000 equal cells $[l,r]$ on $[c,.69]$,
 $$
  (.08/c)\left[2(1-H_{\lfloor1000\theta/c\rfloor})-\sum (r-l)(1+U_{\lfloor1000(\theta-r)/c\rfloor})/l\right]
 $$

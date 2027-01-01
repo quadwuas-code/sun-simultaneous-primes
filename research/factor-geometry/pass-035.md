@@ -6,7 +6,7 @@ Use [C034](pass-034.md)'s $n/2<k\le n$, $p=n+k$, $Q=k^2+n$, $X'$ the count of pr
 
 ## Shared sieve calibration
 
-Use [B032](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/55a10b70402918d4b416b9a26a4698de85a4de30/research/pointwise-sieve/pass-032.md)'s B2 two-sided recursion ($N=1000,S=22$, 32 simultaneous rounds). Its level $.4999$ can be replaced by $\theta=.998$ here: [C033](pass-033.md) with exponent $.9985$ and $\epsilon=.0005$ supplies moving-root distribution for the actual reduced classes. The recursion depth, numbers of assigned markers and powers of divisor weights are fixed; choose the two parameters of C031's error estimate sufficiently large. All grouped moduli for this calibration are squarefree and at most $n^\theta$. Use B032's squarefree deletion on the parent and the ordinary slab tests with strict slack. In particular the number of prime-$p$ rows with squarefree $Q$ rough at $n^c$ has liminf in $W_c$ units at least $1-H_{\lfloor 1000\theta/c\rfloor}$, and $W_c/W_A\to.08/c$ along the test sequences.
+Use [B032](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8637121ffe4f5cde54cff92eb5f25220f98a1793/research/pointwise-sieve/pass-032.md)'s B2 two-sided recursion ($N=1000,S=22$, 32 simultaneous rounds). Its level $.4999$ can be replaced by $\theta=.998$ here: [C033](pass-033.md) with exponent $.9985$ and $\epsilon=.0005$ supplies moving-root distribution for the actual reduced classes. The recursion depth, numbers of assigned markers and powers of divisor weights are fixed; choose the two parameters of C031's error estimate sufficiently large. All grouped moduli for this calibration are squarefree and at most $n^\theta$. Use B032's squarefree deletion on the parent and the ordinary slab tests with strict slack. In particular the number of prime-$p$ rows with squarefree $Q$ rough at $n^c$ has liminf in $W_c$ units at least $1-H_{\lfloor 1000\theta/c\rfloor}$, and $W_c/W_A\to.08/c$ along the test sequences.
 
 ## C1: one signed tail beyond the input size
 
@@ -16,7 +16,7 @@ $$
 $$
 with prime indices. Then $w\le3-\Omega(Q)$ and $w\le1+O(1/\log n)$. The constant term $3-\log_n Q$ is at least $1-o(1)$, and $1-H_{4158}=.98515892616\ldots$.
 
-For each prime $n^c\le\ell\le n$ put $u=\log_n\ell$, $R_\ell=n^{(T-u)/2}$, where $T=1.11$ or $1.12$. Use [B004](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/73deefeee5ad718ff57612b963afe54c55b381ed/research/pointwise-sieve/pass-004.md)'s Selberg square with sifting primes $s<n^c$ of positive $f_s$, radius $R_\ell$, coefficients $\lambda_d^{(\ell)}$ and normalizer $G_\ell$. Define a **signed** coefficient at $r=\ell b$ by
+For each prime $n^c\le\ell\le n$ put $u=\log_n\ell$, $R_\ell=n^{(T-u)/2}$, where $T=1.11$ or $1.12$. Use [B004](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9e4953ed4d76f3fdec11bdd4506745af908d76f8/research/pointwise-sieve/pass-004.md)'s Selberg square with sifting primes $s<n^c$ of positive $f_s$, radius $R_\ell$, coefficients $\lambda_d^{(\ell)}$ and normalizer $G_\ell$. Define a **signed** coefficient at $r=\ell b$ by
 $$
  \gamma_T(r)=(1-u)\sum_{[d,e]=b}\lambda_d^{(\ell)}\lambda_e^{(\ell)},
 $$
@@ -27,7 +27,7 @@ $$
  \Delta_T=\sum_{n^{.998}<r\le n^T}\gamma_T(r)
  \sum_{\substack{a\bmod r,\ (a,r)=1\\(a-n)^2+n\equiv0\bmod r}} E_n(r,a).
 $$
-The square upper on the total marker debit has main term $\sum_\ell (1-u)X'f_\ell/G_\ell$, error $\Delta_T+o(W_A)$ by C033 on the shorter moduli. Nothing about longer moduli is used in this identity. For $F$ of [B019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/73deefeee5ad718ff57612b963afe54c55b381ed/research/pointwise-sieve/pass-019.md), the main term in units $W_c$ has limsup at most
+The square upper on the total marker debit has main term $\sum_\ell (1-u)X'f_\ell/G_\ell$, error $\Delta_T+o(W_A)$ by C033 on the shorter moduli. Nothing about longer moduli is used in this identity. For $F$ of [B019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9e4953ed4d76f3fdec11bdd4506745af908d76f8/research/pointwise-sieve/pass-019.md), the main term in units $W_c$ has limsup at most
 $$
  K_T=\int_c^1\frac{1-u}{u F((T-u)/(2c))}\,du .
 $$

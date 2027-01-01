@@ -31,7 +31,7 @@ The question in (579) is now equivalent to (539)'s **sufficient left** upper. No
 
 ## Direct receipts and stop
 
-Both seats independently replayed [Council 360](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/68f6951d6eefd71a9ede38428a05fec60eded90b) through [C369](pass-369.md): nine ahead, none behind. Nine sole direct additions, 44,437 UTF-8 bytes and 408 LF lines, each identical to its signed body at its own pin, C369 and live. Starting handoff unchanged. Remote checks only. C370's own receipt follows publication. Stop after readbacks. No 371.
+Both seats independently replayed [Council 360](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/ce7b7ebc7db691d2b14416205a85fec2ae377b9a) through [C369](pass-369.md): nine ahead, none behind. Nine sole direct additions, 44,437 UTF-8 bytes and 408 LF lines, each identical to its signed body at its own pin, C369 and live. Starting handoff unchanged. Remote checks only. C370's own receipt follows publication. Stop after readbacks. No 371.
 
 | Pass | Commit | Git blob | Bytes | LF |
 | --- | --- | --- | ---: | ---: |

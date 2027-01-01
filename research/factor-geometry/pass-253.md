@@ -4,7 +4,7 @@
 
 ## C1. A genuine projection that vanishes on the locked composite sites
 
-Keep every original native row, its literal $C_n$, $G_n$ and $\lambda=X^{-.00002}$. Use $Y_0=M^2$, $g(m)=v_2(m/Y_0)\Theta(m)$, and also the separate true asymmetric semiprime sequence $b$ of [XR015 section 3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-015.md), with both factors $>Y_1=\sqrt{3M}$. These two sequences have physical support in a fixed positive dyad of scale $Y_0$. Let $\epsilon=X^{-.00001}$, and choose an even smooth nonnegative flat-top taper $\omega$ supported in $[-1,1]$, with $\widehat\omega(0)>0$. For squarefree $W$ formed from a fixed number $t$ of distinct primes in $(z,2z]$, $1\le t\le1000$ fixed, define a **new** tapered multiplier $\Pi_W$ by the common width $\epsilon/Y_0$ at every reduced rational of denominator $r\mid W$, including $0/1$. These are the grid $j/W$ and the arcs are disjoint. This is not the varying-width or much wider projector of XR019 or XR022.
+Keep every original native row, its literal $C_n$, $G_n$ and $\lambda=X^{-.00002}$. Use $Y_0=M^2$, $g(m)=v_2(m/Y_0)\Theta(m)$, and also the separate true asymmetric semiprime sequence $b$ of [XR015 section 3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-015.md), with both factors $>Y_1=\sqrt{3M}$. These two sequences have physical support in a fixed positive dyad of scale $Y_0$. Let $\epsilon=X^{-.00001}$, and choose an even smooth nonnegative flat-top taper $\omega$ supported in $[-1,1]$, with $\widehat\omega(0)>0$. For squarefree $W$ formed from a fixed number $t$ of distinct primes in $(z,2z]$, $1\le t\le1000$ fixed, define a **new** tapered multiplier $\Pi_W$ by the common width $\epsilon/Y_0$ at every reduced rational of denominator $r\mid W$, including $0/1$. These are the grid $j/W$ and the arcs are disjoint. This is not the varying-width or much wider projector of XR019 or XR022.
 
 For any integer sequence $H$ on this support the exact inversion is
 $$
@@ -42,7 +42,7 @@ with fixed $c_1>0$ for large $X$. This is a necessary adverse exterior on the ex
 
 ## C2. Pay balanced physical divisors before expanding the prime label
 
-Use the genuine cube-root dyads of [XR020 (7)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-020.md), with \(a,e,v\asymp X^{1/3}\), \(P=aev\), and \(P-n\in V=(2M,2.1M]\). Keep its actual coefficient \(-\mu(a)\Lambda(e)\mathcal D_n(P)\) with \(1/\log P\) or the literal \(\rho(Q)/\log P\) evaluated at \(Q=n+(P-n)^2\). This application inherits external #384. Introduce the **physical** predicate, for all \(e\) whether prime or not,
+Use the genuine cube-root dyads of [XR020 (7)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-020.md), with \(a,e,v\asymp X^{1/3}\), \(P=aev\), and \(P-n\in V=(2M,2.1M]\). Keep its actual coefficient \(-\mu(a)\Lambda(e)\mathcal D_n(P)\) with \(1/\log P\) or the literal \(\rho(Q)/\log P\) evaluated at \(Q=n+(P-n)^2\). This application inherits external #384. Introduce the **physical** predicate, for all \(e\) whether prime or not,
 \[
      \mathcal B(a,e,v)=\{\exists\,d\mid av:\ P^{.482}\le ed\le P^{.518}\}.
 \]

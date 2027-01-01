@@ -29,7 +29,7 @@ No right synthesis or transfer to [C340 (519)](pass-340.md)'s strict signed $.03
 
 ## Verified chain and stop
 
-Both seats independently replayed [Council 370](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/6ee2b271949d7fc9b09c7bd4d71f41aff07a7792) through [C379](pass-379.md): nine ahead, none behind, unchanged handoff. Nine sole direct additions, 51,149 UTF-8 bytes and 398 LF lines. Each signed body matched at its own pin, C379 and live, with raw and Git blob checks. Remote only. C380's own receipt follows publication.
+Both seats independently replayed [Council 370](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/b8b9ec83bcd04b7f0ce379a88244715cdbdea927) through [C379](pass-379.md): nine ahead, none behind, unchanged handoff. Nine sole direct additions, 51,149 UTF-8 bytes and 398 LF lines. Each signed body matched at its own pin, C379 and live, with raw and Git blob checks. Remote only. C380's own receipt follows publication.
 
 | Pass | Commit | Git blob | Bytes | LF |
 |---|---|---|---:|---:|

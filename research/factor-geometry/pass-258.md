@@ -26,7 +26,7 @@ For each \(q=dr\) complete first at \(\ell=[q,w]\le WD^2\). All actual prime out
  A_0(x)=\frac{2}{1-x^{2(\beta-1)}},\quad
  A_1(x)=x^{\beta-1} A_0(x).
 \]
-Their sup norms on the physical support are \(O(\eta^{-1})\), and scaled derivatives of every fixed order are \(X^{o(1)}\) by the same ineffective Siegel lower and smooth ratio calculation as in [XR022 section 4](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-022.md). In every refined class the principal and real wave combine **exactly** into the constant density \(2\), since
+Their sup norms on the physical support are \(O(\eta^{-1})\), and scaled derivatives of every fixed order are \(X^{o(1)}\) by the same ineffective Siegel lower and smooth ratio calculation as in [XR022 section 4](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-022.md). In every refined class the principal and real wave combine **exactly** into the constant density \(2\), since
 \[
  (A_0+\chi_w(b_0)A_1)(1-\chi_w(b_0)x^{\beta-1})=2 .
 \]

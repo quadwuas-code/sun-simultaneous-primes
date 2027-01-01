@@ -2,7 +2,7 @@
 
 **R19, 55/100 (+0) on every pass.** Both workers originated and checked results. The largest matched frequencies are now too sparse to obstruct the proposed neighborhood bound by themselves. Separately, within each block of at most $M$ starts, a small collection of residue classes covers every severe sign imbalance from a character with large active conductor on the longer-window arithmetic candidates. Neither restriction rules out a single start with no simultaneous primes. These are internally checked deductions, not external verification.
 
-**Verified pass pins:** [C101](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/71555d968890a01721586b1b7c96d8c9843b2f99) | [C102](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/d3a02fdb78c3c9680270c37f3b982d3819d880a8) | [C103](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/d841a1dab271bee90b99bfac9ee0928f9c14672f) | [C104](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/3df47165aac221ac5183daf13eea861c48ad5d6d) | [C105](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/7eb8191baca98e5ba4aea03ce5569facbde777be).
+**Verified pass pins:** [C101](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/d29d24bd47d2480ce49068fe7f5a0f47c224e859) | [C102](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/183d052ec50914579dea8e1bd4567dba915d6824) | [C103](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/84a0d3337e25eb11f54ce2b9daec924349621af7) | [C104](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/129a96ba043b56dfa8b6964eacf6491d65c5fa67) | [C105](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/06f382e99ccdde596965ab3149e23e7c45befea0).
 
 ## C1. Actual prime pairs near a square: a two-step correlation test
 
@@ -79,7 +79,7 @@ exceptional starts of the form $n=mr^2$ over the shell. Indeed in each interval 
 
 ## Council 105: six OPEN tests
 
-**Common verified snapshots:** [A105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e30e523b7de3151e11bb5c3b8404704ccc911ef1/research/almost-all/pass-105.md) | [B105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8e9cdf500b11c6cddd9ff2152658529dd9281b4e/research/pointwise-sieve/pass-105.md) | [C105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7eb8191baca98e5ba4aea03ce5569facbde777be/research/factor-geometry/pass-105.md).
+**Common verified snapshots:** [A105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3f80ee5d3191725e9b85f42ae15a7d19e978ffe5/research/almost-all/pass-105.md) | [B105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/cafc9abd24ac1d9b2c0dd96056b5e7988368c211/research/pointwise-sieve/pass-105.md) | [C105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/06f382e99ccdde596965ab3149e23e7c45befea0/research/factor-geometry/pass-105.md).
 
 The ballot is on assigning these tests, not on their truth or external validation. Keep the different populations, orientations, normalizations and exceptional sets separate.
 

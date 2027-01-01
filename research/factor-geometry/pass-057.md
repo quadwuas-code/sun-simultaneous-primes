@@ -12,7 +12,7 @@ In particular **all** genuine zero rows outside this allowance have $Q_n\ge(1-O(
 
 Use C056's kept primitive zero sums through height $Y$ at conductor level $\exp(L^{.23})$, same corrections and omissions. For a dyadic height block $U$ put $u=\max(1,UH/Y)$, $a=1-\Re\rho$. An individual term after division by $H$ is $\ll Y^{-a}/u$ by the difference integral or the two endpoints. A011's normalized mean square for any subcollection in this block is $\ll L^2u^{-2}\sum_\rho Y^{-2a}$, per character.
 
-* For $a\le.00004$ the [A016 spaced-zero lemma](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ad0df4a4bb43b4c63f7525936d1bc6a43d4751e3/research/almost-all/pass-016.md) gives a pointwise $\ll\exp(-c L^{1/4})$ after the removed zero, since the surviving strip is $a\gg L^{-3/4}$. Its proof still works at our conductor level: its only growth cost $D^{.0004}$ remains $Y^{o(1)}$. The $L^{O(1)}Y^{.94a}$ count uses the full height $Y$.
+* For $a\le.00004$ the [A016 spaced-zero lemma](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c2b6a886de94c994121735cc5a60a2799fb9dffd/research/almost-all/pass-016.md) gives a pointwise $\ll\exp(-c L^{1/4})$ after the removed zero, since the surviving strip is $a\gg L^{-3/4}$. Its proof still works at our conductor level: its only growth cost $D^{.0004}$ remains $Y^{o(1)}$. The $L^{O(1)}Y^{.94a}$ count uses the full height $Y$.
 * For $.00004\le a<1/2$ use the classical density bounds displayed in [Chen–Gupta–Li (1.4),(1.5)](https://arxiv.org/pdf/2507.08296v2#page=2), hence up to $2U$ the number with $1-\Re\rho\le a$ is $\ll Y^{o(1)}(Y^{1/2}u)^{F(a)}$ per primitive character, where
 $$
  F(a)=\begin{cases}3a/(2-3a),&a\le1/4,\\ 3a/(1+a),&a\ge1/4.\end{cases}

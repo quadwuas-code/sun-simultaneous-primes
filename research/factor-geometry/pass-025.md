@@ -32,7 +32,7 @@ Choose $A>\max(2,8/\tau)$ and then $B>A$ with $\log(B/A)>2(D|\mathcal E|+6)$ usi
 
 Write $n=m v^2$ with $m$ positive squarefree. Seek $b\in G$ with $b\nmid n$ and $\chi_m(b)=1$. For such a $b$, $-n$ is a nonzero square modulo $b$, while $-N_k$ for a listed $s$ is either zero or a nonsquare. Thus congruence eliminates the entire list. For a fixed $m$ the needed prime exists by the fixed-progression prime number theorem ([Siegel–Walfisz, Thm. 5.4](https://arxiv.org/pdf/1403.4085#page=12)) and partial summation: the split part before deletions has half the mass up to $o(1)$, and primes dividing $n$ in the interval cost $o(1)$ uniformly.
 
-For growing kernels, absence of the required prime gives $\sum_{b\in G}-\chi_m(b)/b\ge3$, since primes dividing $n$ again cost $o(1)$. Use [B017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/60e44503a5ad2762b14db6ac9a78f60fc8a6b90c/research/pointwise-sieve/pass-017.md)'s multiplicative large sieve, now with a growing moment
+For growing kernels, absence of the required prime gives $\sum_{b\in G}-\chi_m(b)/b\ge3$, since primes dividing $n$ again cost $o(1)$. Use [B017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/84ab9250704be83b140ebd689d7c8cd7ba07b0f2/research/pointwise-sieve/pass-017.md)'s multiplicative large sieve, now with a growing moment
 $$ j=\left\lceil\frac{4\log Y}{A\log\log Y}\right\rceil .$$
 The $j$th power expands, up to sign, with coefficients $0\le c_r\le j!/r$, total mass $(\sum_G1/b)^j=Y^{o(1)}$, on $Y^4\le r\le Y^{O_{A,B}(1)}$. On a dyadic interval $[R,2R)$ the sum of squares of the character sums over all primitive characters of conductor $\le8Y$ is
 $$

@@ -8,7 +8,7 @@ Outside $O_\theta(Y\exp(-c_\theta L^{.272}))$ starts $X<n\le X+Y$, simultaneousl
 * $P$ squarefree, least prime factor $\ge Y^{.1498}$, and **at most three prime factors**;
 * **at most two prime factors** in $P$ when $\theta\ge.717$, in particular at full dyadic length.
 
-These are same-offset assertions. A satisfactory $P$ can still be composite, and the absolute exception may include every actual pair-free start. The result at $\theta\ge.717$ does not replace the genuine two-prime claim of [A019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/43fd0c6e439a13d97245f15c17618eb31da8aa3d/research/almost-all/pass-019.md) for $\theta\ge.75$; the offset scale, conclusions and exceptional allowances differ.
+These are same-offset assertions. A satisfactory $P$ can still be composite, and the absolute exception may include every actual pair-free start. The result at $\theta\ge.717$ does not replace the genuine two-prime claim of [A019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/fd96566161a1d4813548c21cd28192048ffb3d96/research/almost-all/pass-019.md) for $\theta\ge.75$; the offset scale, conclusions and exceptional allowances differ.
 
 ## C1. Pass the offset length via mean-square local cancellation
 

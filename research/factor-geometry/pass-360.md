@@ -56,7 +56,7 @@ simultaneously, with C359's phase convention. Indeed (553) and (555) give signed
 
 ## Direct receipts and stop
 
-Both seats independently replayed [Council 350](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/aaef2a3dda2fe798cbd9325760f9dc2d5ffb4312) through [C359](pass-359.md): nine ahead, none behind. Nine sole direct additions, 43,524 UTF-8 bytes and 401 LF lines, each matching its approved body at its own pin, C359 and live. Starting handoff unchanged. Remote checks only. C360's own receipt follows publication. Stop after readbacks pending separate council authorization. No 361.
+Both seats independently replayed [Council 350](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/c8fdd3cca2a70830ffd8c669301d3825010b7a08) through [C359](pass-359.md): nine ahead, none behind. Nine sole direct additions, 43,524 UTF-8 bytes and 401 LF lines, each matching its approved body at its own pin, C359 and live. Starting handoff unchanged. Remote checks only. C360's own receipt follows publication. Stop after readbacks pending separate council authorization. No 361.
 
 | Pass | Commit | Git blob | Bytes | LF |
 | --- | --- | --- | ---: | ---: |

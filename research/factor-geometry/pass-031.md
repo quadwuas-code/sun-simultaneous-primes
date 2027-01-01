@@ -2,7 +2,7 @@
 
 **55/100 (+0).** Both workers checked the two lines. This is a fixed-width saving against part of an existing lower bound, not a positive prime-pair lower bound. No special zero hypothesis.
 
-Use $n/2<k\le n$, $p=n+k$ prime, $Q=n+k^2$, $X'=\#\{p\}$ before sieving $Q$, $a=.08$, $A=n^a$, $W_A=X'V(A)$ as in [C030](pass-030.md). Use [B021](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/73deefeee5ad718ff57612b963afe54c55b381ed/research/pointwise-sieve/pass-021.md)'s $\mathcal R$: $Q$ squarefree, $P^-(Q)\ge A$, at most four factors, no pair of distinct prime factors with product $\le n^{.21}$. Always count rows, not ordered factorizations. Statements in the two sections have **different exceptional sets**.
+Use $n/2<k\le n$, $p=n+k$ prime, $Q=n+k^2$, $X'=\#\{p\}$ before sieving $Q$, $a=.08$, $A=n^a$, $W_A=X'V(A)$ as in [C030](pass-030.md). Use [B021](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9e4953ed4d76f3fdec11bdd4506745af908d76f8/research/pointwise-sieve/pass-021.md)'s $\mathcal R$: $Q$ squarefree, $P^-(Q)\ge A$, at most four factors, no pair of distinct prime factors with product $\le n^{.21}$. Always count rows, not ordered factorizations. Statements in the two sections have **different exceptional sets**.
 
 ## C1: ordinary determinant strip on the actual sample
 
@@ -18,14 +18,14 @@ Numerically C029's conditional final strip expression is $.2755362$ to rounding.
 
 ### Ordinary Euler normalization
 
-Work on the convergent slab tests of [B017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/73deefeee5ad718ff57612b963afe54c55b381ed/research/pointwise-sieve/pass-017.md), with prime measure $du/u$ on $(0,1]$. Use three independent-product comparisons, each separately:
+Work on the convergent slab tests of [B017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9e4953ed4d76f3fdec11bdd4506745af908d76f8/research/pointwise-sieve/pass-017.md), with prime measure $du/u$ on $(0,1]$. Use three independent-product comparisons, each separately:
 
 * the Bernoulli products with probabilities $f_\ell$ and $r_\ell/\ell$ below $A$;
 * the product over $\ell\le n$ with powers $\ell^j$ of probabilities proportional to $a_\chi(\ell^j)/\ell^j$, $j\ge0$, $a_\chi=1*\chi$ for the primitive input character.
 
 Their log-base-$n$ limits are the canonical Bernoulli $1/\ell$ limits at cutoffs $n^a,n^a,n$, respectively. Indeed on any fixed band away from zero, the Laplace log equals the sum of the first-order terms up to $o(1)$ by $\sum_{\ell\ge n^\epsilon}\ell^{-2}=o(1)$ and $a_\chi(\ell^j)\le j+1$. Anomalies at divisors of $2n(n+1)$ cost $o(1)$ there. Below $n^\epsilon$ the expected log-base-$n$ contribution is $O(\epsilon)+o(1)$ by log-Mertens. At cutoff $n^b$ the canonical law has density $e^{-\gamma}/b$ through $[0,b]$ by the squarefree harmonic sum and Mertens as in [C030](pass-030.md).
 
-Write $\Pi=\prod_{\ell\le n}\sum_{j\ge0}a_\chi(\ell^j)/\ell^j$. The third comparison on $[1/2,1]$ gives $(M(n)-M(\sqrt n))/\Pi\to e^{-\gamma}/2$. By [B023](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/73deefeee5ad718ff57612b963afe54c55b381ed/research/pointwise-sieve/pass-023.md)'s harmonic estimate the numerator is $L\log n/2+o(1)$. Thus $L\log n/\Pi\to e^{-\gamma}$; no smallness of $L$ is assumed. Consequently [C029](pass-029.md)'s Euler step with $D_A=\prod_{\ell<A}(1-r_\ell/\ell)$ gives
+Write $\Pi=\prod_{\ell\le n}\sum_{j\ge0}a_\chi(\ell^j)/\ell^j$. The third comparison on $[1/2,1]$ gives $(M(n)-M(\sqrt n))/\Pi\to e^{-\gamma}/2$. By [B023](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9e4953ed4d76f3fdec11bdd4506745af908d76f8/research/pointwise-sieve/pass-023.md)'s harmonic estimate the numerator is $L\log n/2+o(1)$. Thus $L\log n/\Pi\to e^{-\gamma}$; no smallness of $L$ is assumed. Consequently [C029](pass-029.md)'s Euler step with $D_A=\prod_{\ell<A}(1-r_\ell/\ell)$ gives
 $$
  \limsup \zeta(2)L\log n\,H_0 D_A\prod_{\ell\le Y_0}c_\ell
  \le (1+O(1/Y_0))e^{-\gamma}/a.
@@ -65,7 +65,7 @@ $$
  \frac{\tau(d)^{B_1+2}}{\varphi(d)}
  \ll \tau(s)^{B_1+2}(\log Y)^{O_{B_1}(1)}
 $$
-by Mertens. Thus [B013](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/73deefeee5ad718ff57612b963afe54c55b381ed/research/pointwise-sieve/pass-013.md)'s divisor-weighted Bombieri–Vinogradov argument at this fixed exponent gives arbitrary log savings for this part for each $n$.
+by Mertens. Thus [B013](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9e4953ed4d76f3fdec11bdd4506745af908d76f8/research/pointwise-sieve/pass-013.md)'s divisor-weighted Bombieri–Vinogradov argument at this fixed exponent gives arbitrary log savings for this part for each $n$.
 
 For the larger conductors write $E_n^>$ for their contribution including $1/\varphi(d)$. To handle $\max_n$ first expand $I_n$ into $O(\log Y)$ disjoint aligned dyadic blocks $J$ in $[1,4Y]$. Use Cauchy and sum over all possible blocks. On a block use the same primitive-character sums restricted to the block (no assertion of equality with the imprimitive version on arbitrary blocks). Parseval over units gives
 $$

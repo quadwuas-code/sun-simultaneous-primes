@@ -1,6 +1,6 @@
 # C017 — A uniform pointwise bound at every proper divisor scale
 
-**55/100 (+0), jointly checked.** C1 matched the local factors and summed exceptional weights, and obtained the direct small-divisor estimate. C2 extended the determinant geometry away from the center and supplied the primitive-content correction. The entire near-balanced region, even adverse semiprimes, is now negligible on the exact [B015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e352c3dc4f7ee4ed80057ff6fc8fd4ec3f5b3496/research/pointwise-sieve/pass-015.md) scale. This gives no saving after summing all far scales.
+**55/100 (+0), jointly checked.** C1 matched the local factors and summed exceptional weights, and obtained the direct small-divisor estimate. C2 extended the determinant geometry away from the center and supplied the primitive-content correction. The entire near-balanced region, even adverse semiprimes, is now negligible on the exact [B015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/60bde9069fc6150b0e43cef957e3d965f5be724e/research/pointwise-sieve/pass-015.md) scale. This gives no saving after summing all far scales.
 
 Use $n/2<k\le n$, $p=n+k$ prime, $Q=k^2+n$, $X'=\#\{p\}$ before roughness, $z=(X')^{1/28}$, and $\mathcal S$ the squarefree $z$-rough rows. Put
 $$V=\prod_{\ell<z}(1-f_\ell),\quad f_\ell=\frac{\#\{k\bmod\ell: k^2+n\equiv0,\ k+n\not\equiv0\}}{\ell-1}$$

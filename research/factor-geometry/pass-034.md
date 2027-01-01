@@ -6,7 +6,7 @@
 
 For all sufficiently large $Y$, outside $O(Y^{.4999}\log Y)$ **integers** $Y<n\le2Y$, the P3 count with $P^-(Q)\ge n^{.135}$ exceeds $.0055 W_A$. This makes [C033](pass-033.md)'s global exponent explicit with a different constant. Inside the family of **all** $m\le n^{.0002}$, the exceptional count is $O(Y^{.499})$ in total, with $n=mr_0^2$ and $m$ squarefree.
 
-Set $\eta=.0002$, $a=1.3/28$, $D=(X')^a$, $W_D=X'\prod_{\ell\le D}(1-f_\ell)$, $\theta=.749$, $c=.135$, $b=.732$, $W_c=X'V(n^c)$. Use the collision estimate C033 at $\theta'=.74925$, $\epsilon=.0005$; indeed $2\theta'-1+\epsilon=.499$ and $n^\theta\le Y^{\theta'}$ eventually. Work off this exceptional set. For $m\le n^\eta$ use [B027](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/73deefeee5ad718ff57612b963afe54c55b381ed/research/pointwise-sieve/pass-027.md)'s limit argument along any hypothetical sequence of failures. The $\lambda=0$ case gives genuine prime pairs already by [C020](pass-020.md); otherwise for every interval $I$ the profile satisfies
+Set $\eta=.0002$, $a=1.3/28$, $D=(X')^a$, $W_D=X'\prod_{\ell\le D}(1-f_\ell)$, $\theta=.749$, $c=.135$, $b=.732$, $W_c=X'V(n^c)$. Use the collision estimate C033 at $\theta'=.74925$, $\epsilon=.0005$; indeed $2\theta'-1+\epsilon=.499$ and $n^\theta\le Y^{\theta'}$ eventually. Work off this exceptional set. For $m\le n^\eta$ use [B027](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9e4953ed4d76f3fdec11bdd4506745af908d76f8/research/pointwise-sieve/pass-027.md)'s limit argument along any hypothetical sequence of failures. The $\lambda=0$ case gives genuine prime pairs already by [C020](pass-020.md); otherwise for every interval $I$ the profile satisfies
 $$
  \int_I h\le |I|+\eta .
 $$
@@ -16,7 +16,7 @@ $$
 $$
 Indeed the dominating extra jump sum has mean $\eta(2+\log(t/\eta))$ on the $\log_n$ scale and $F$ is $.57$-Lipschitz. Also $V(n^t)/V(n^c)\le(c/t)e^{\eta/t}+o(1)$ by partial summation, uniformly for $a\le t\le c$ by compactness, with the same bound at the moving floor $D$ using $t=a$.
 
-Start with [B025](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/73deefeee5ad718ff57612b963afe54c55b381ed/research/pointwise-sieve/pass-025.md)'s $.99717W_D$ squarefree rough lower. As in C033, in subtracting least primes $D<\ell<n^c$ keep the main telescope exact. The remaining excess $1/(F-L)-1$ is priced by $V(\ell)/V(n^c)$ times the limiting prime measure $h(u)du/u$ at $u=\log_n\ell$. For the weight
+Start with [B025](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9e4953ed4d76f3fdec11bdd4506745af908d76f8/research/pointwise-sieve/pass-025.md)'s $.99717W_D$ squarefree rough lower. As in C033, in subtracting least primes $D<\ell<n^c$ keep the main telescope exact. The remaining excess $1/(F-L)-1$ is priced by $V(\ell)/V(n^c)$ times the limiting prime measure $h(u)du/u$ at $u=\log_n\ell$. For the weight
 $$w=4-\log_n Q/b-\sum_{\ell\mid Q,\ \ell\ {\rm prime}}(1-\log_n\ell/b)_+$$
 on the remaining population, use C032's actual-prime square for each marker, now with cutoff $n^c$. Both squares use radius $n^{(\theta-u)/2}$; all grouped moduli are within the moving-root level. The discrepancy between $D$ and $n^a$ costs $o(1)$ in limiting integrals by Mertens; the denominators stay uniformly positive.
 
@@ -37,12 +37,12 @@ These are upper bounds on the integrands against $h(u)du$ since $L$ decreases an
 | $G$ | .04352819 | 1.81986553 |
 | $H$ | 1.18771849 | 6.44904628 |
 
-Reproduction within $.000001$: for logs reduce arguments to $[1,2]$ by powers of 2, then use the [B019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/73deefeee5ad718ff57612b963afe54c55b381ed/research/pointwise-sieve/pass-019.md) series with 40 terms including for $\log 2$; for $e^x$ with $0\le x<.005$ use through degree 12 with tail at most $2x^{13}/13!$. Use outward bounds on both adjacent values for positive differences. Thus the population and weighted sum, in units $W_c$, have respective liminf bounds
+Reproduction within $.000001$: for logs reduce arguments to $[1,2]$ by powers of 2, then use the [B019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9e4953ed4d76f3fdec11bdd4506745af908d76f8/research/pointwise-sieve/pass-019.md) series with 40 terms including for $\log 2$; for $e^x$ with $0\le x<.005$ use through degree 12 with tail at most $2x^{13}/13!$. Use outward bounds on both adjacent values for positive differences. Thus the population and weighted sum, in units $W_c$, have respective liminf bounds
 $$
  U=1-.00283(c/a)e^{\eta/a}-\int G-\eta T(G)>.94784,\qquad
  M=(4-2/b)U-\int H-\eta T(H)>.01262 .
 $$
-By C032 the P3 lower in units $W_A$ is at least $\frac{.08}{c}e^{-\eta/.08}M/(4-2/b)>.0055$. This rules out the assumed failures for small kernels. On ordinary-profile inputs the same inequalities hold with $h=1$ (the positive $\eta$ terms just weaken the estimates). The remaining $O(\log Y)$ exceptional kernels from [B017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/73deefeee5ad718ff57612b963afe54c55b381ed/research/pointwise-sieve/pass-017.md) have $m>Y^\eta$ and hence each contributes $O(Y^{.4999})$ inputs, giving the stated total. No claim on the remaining exceptional inputs.
+By C032 the P3 lower in units $W_A$ is at least $\frac{.08}{c}e^{-\eta/.08}M/(4-2/b)>.0055$. This rules out the assumed failures for small kernels. On ordinary-profile inputs the same inequalities hold with $h=1$ (the positive $\eta$ terms just weaken the estimates). The remaining $O(\log Y)$ exceptional kernels from [B017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9e4953ed4d76f3fdec11bdd4506745af908d76f8/research/pointwise-sieve/pass-017.md) have $m>Y^\eta$ and hence each contributes $O(Y^{.4999})$ inputs, giving the stated total. No claim on the remaining exceptional inputs.
 
 ## C1: exactly one small prime if a surviving row has three
 

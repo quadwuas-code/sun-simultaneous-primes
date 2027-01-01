@@ -45,7 +45,7 @@ $$
                  |(L'/L)(\sigma+it,\chi)|^2dt
        \ll_\epsilon X^{1+2\epsilon+o(1)}\Delta .
 $$
-Remove higher powers at cost $O(X^{1/2+o(1)})$ pointwise. On units expand $e(-bm/q)$ in characters. The coefficients at numerator one have squared sum one, the principal coefficient is $\mu(q)/\varphi(q)$, and varying the reduced numerator only multiplies each by the corresponding character phase. Orthogonality over $b$ therefore costs $\varphi(q)$, not its square. Nonunit primes are absent since $m>X>q$. This proves (169a) by arbitrary $\epsilon$. This numerator orthogonality also occurs in [B152 (9)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8958f7d88dcca7b1bb880e5dd8389113103e2279/research/pointwise-sieve/pass-152.md); here one needs the extra integral in the displacement.
+Remove higher powers at cost $O(X^{1/2+o(1)})$ pointwise. On units expand $e(-bm/q)$ in characters. The coefficients at numerator one have squared sum one, the principal coefficient is $\mu(q)/\varphi(q)$, and varying the reduced numerator only multiplies each by the corresponding character phase. Orthogonality over $b$ therefore costs $\varphi(q)$, not its square. Nonunit primes are absent since $m>X>q$. This proves (169a) by arbitrary $\epsilon$. This numerator orthogonality also occurs in [B152 (9)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8eec37787d8aa473fab0fb40cb5f9601aad8965d/research/pointwise-sieve/pass-152.md); here one needs the extra integral in the displacement.
 
 For each fixed $b/q$ take the inverse Fourier transform on the integer line of $F_{b,q}(\xi-b/q)$ cut at $2\Delta_q$. For a DFT mode within $\Delta_q$, the normalized masked coefficient of $B$ is the coefficient of this inverse transform plus the corresponding cut principal term, up to $O_A(X^{-A})$ for every fixed $A$. Indeed $W\Delta_q\gg X^{.0538}$, so outside the doubled interval the smooth finite-difference bound of C142 applies. All input norms are polynomial. The same argument extends the principal integral over a full period in the displacement, since $J$ decays rapidly away from zero.
 
@@ -68,7 +68,7 @@ $$
        \ll X^{1.5866+o(1)} .
  \end{aligned}
 $$
-This uses all denominator types, but not the Gaussian-operator conclusion of [A153 (1)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/6c1ac3acc501fc7d5ce8ce47c6aa60c7e9f8f4c7/research/almost-all/pass-153.md). There the cutoff $Y^{.24}$ concerns a different width and geometry.
+This uses all denominator types, but not the Gaussian-operator conclusion of [A153 (1)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/6b9d92222dd9d47a36326b0200be555a7f4573d2/research/almost-all/pass-153.md). There the cutoff $Y^{.24}$ concerns a different width and geometry.
 
 For $q\le X^{.12}$ the principal term is negligible outside C142's reserved bands, by the smooth mask bound at distance $X^{-.70}$. For larger $q$ its total squared mass per mask and center is $\ll WX^{o(1)}/q^2$, since Fourier inversion gives the smooth sampled wave $v(m/X)e(bm/q)$ times the principal coefficient up to negligible tails. Thus for each higher dyad the maximum principal packet mass is $\ll WX^{o(1)}/h$ by the same occupancy count, and the total over masks, packets and centers is $\ll X^{1+o(1)}$. Its squared packet cost is $\ll X^{1.5005+o(1)}$. Logarithmically many dyads cost a subpower factor. This gives the first line of (169) for $B$ with only the reserved list.
 

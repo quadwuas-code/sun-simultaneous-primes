@@ -65,7 +65,7 @@ $$
  \ \Longrightarrow\
  \inf_{\chi,\beta}(1-\beta)\log q>0 ,}                                  \tag{102}
 $$
-where $\chi$ ranges over primitive real nonprincipal Dirichlet characters of conductor $q$ and $\beta\in(0,1)$ over their real zeros. No effective constant is claimed. We do **not** assert that a sequence with $(1-\beta)\log q\to0$ exists. Nor do we derive (102)'s right side from Sun's conjecture. The issue is with the specific sufficient test [C115 (94a)](pass-115.md), including the positive price charged even on starts with actual hits. Compare [B115](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/6cd0842eb7c612592d1395efeded349f5daaaf21/research/pointwise-sieve/pass-115.md)'s distinction between prefix deficits and no-hit starts, here at a different window and a power-sized conductor.
+where $\chi$ ranges over primitive real nonprincipal Dirichlet characters of conductor $q$ and $\beta\in(0,1)$ over their real zeros. No effective constant is claimed. We do **not** assert that a sequence with $(1-\beta)\log q\to0$ exists. Nor do we derive (102)'s right side from Sun's conjecture. The issue is with the specific sufficient test [C115 (94a)](pass-115.md), including the positive price charged even on starts with actual hits. Compare [B115](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/311d944a4047c5785ebfb11ae1e0a16301b6c542/research/pointwise-sieve/pass-115.md)'s distinction between prefix deficits and no-hit starts, here at a different window and a power-sized conductor.
 
 Assume such a sequence, necessarily $q\to\infty$. Take
 $$

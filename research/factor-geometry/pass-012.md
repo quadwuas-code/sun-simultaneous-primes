@@ -2,7 +2,7 @@
 
 **35/100 (+0).** Unconditional obstruction to an absolute estimate, not a lower bound on the complete signed box. C2 derived the prime-pair construction and a quadratic large-sieve count. C1 independently found a Burgess count and the fixed-width endpoint sieve. Both checked the combined argument.
 
-Write $W(n)$ for the sum of $\log d$ over [C011](pass-011.md) central ordered incidences with **prime** $d$. Thus $n/2<k\le n$, $p=n+k$ prime, $dm=Q=k^2+n$, $n/2<d,m\le2n$. Each such orientation contributes $-\mu(d)\log d=+\log d$ to the [B010](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/02988571f687d76866e0fefd2a6e07cd0455c12b/research/pointwise-sieve/pass-010.md) raw central sum.
+Write $W(n)$ for the sum of $\log d$ over [C011](pass-011.md) central ordered incidences with **prime** $d$. Thus $n/2<k\le n$, $p=n+k$ prime, $dm=Q=k^2+n$, $n/2<d,m\le2n$. Each such orientation contributes $-\mu(d)\log d=+\log d$ to the [B010](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2cc5fb037640365426477f697d2cbec401eee576/research/pointwise-sieve/pass-010.md) raw central sum.
 
 For every sufficiently large $X$,
 $$\sum_{X\le n\le 4X} W(n)\gg X^2/\log X.$$

@@ -252,7 +252,7 @@ By (104), in every stated progression a positive fraction now have $S'_n\le-c\et
 
 ### Optional cross-check through A119's actual double composites
 
-In this modified test choose [A119 (1)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b8c16861bf6745902f45e76c43d2285c1964b74b/research/almost-all/pass-119.md)'s marks on $V$ with its square-root cutoff and deterministic legal choices. Except on $O(\sqrt M)$ unmarked offsets per start, its second moved start $n+t$ at offset $k-v$ keeps $Q$ exactly and forces the linear partner composite. Thus writing $C$ for A119's double-composite indicator we can replace the raw prime term $g(Q)$ in both $x'$ and $y'$ by
+In this modified test choose [A119 (1)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b2bd907f3862f6d8081b2e6515dc5f943466c340/research/almost-all/pass-119.md)'s marks on $V$ with its square-root cutoff and deterministic legal choices. Except on $O(\sqrt M)$ unmarked offsets per start, its second moved start $n+t$ at offset $k-v$ keeps $Q$ exactly and forces the linear partner composite. Thus writing $C$ for A119's double-composite indicator we can replace the raw prime term $g(Q)$ in both $x'$ and $y'$ by
 $$
           (\log Q)\,1_{\rm marked}\,(1-C(n+t,k-v)),
 $$

@@ -95,7 +95,7 @@ It peaks at one, and if $j=\Omega(Q)\ge r$, then $\sum_{p\mid Q}u_p\le1$ gives $
 
 ### What the sign comparison now costs
 
-Adapt the pair of phases from [B089](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b3a8fffb2121464c53f98758a38bd9a0a816341e/research/pointwise-sieve/pass-089.md), **not** its support or projection. Extend $h_\pm(p)=\pm e^{i\pi/6}\sqrt{u_p}$ completely multiplicatively. Put
+Adapt the pair of phases from [B089](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c85ed2025d4038da7ead867a30a853c8c64763fe/research/pointwise-sieve/pass-089.md), **not** its support or projection. Extend $h_\pm(p)=\pm e^{i\pi/6}\sqrt{u_p}$ completely multiplicatively. Put
 $$
  S_*=\frac1{\sqrt3}\Re\sum_{\mathcal C_z^*}(h_+(Q)-h_-(Q)),\qquad
  B_j=\sum_{\mathcal C_z^*:\,\Omega(Q)=j}V(Q).

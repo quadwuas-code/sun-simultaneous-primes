@@ -2,7 +2,7 @@
 
 **35/100 (+0).** Two independently derived, mutually checked estimates on the actual unfiltered high half. Both save more than the council's pilot scale on their stated regions. Neither estimates the full signed sum.
 
-Use the [B010 raw rows](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/02988571f687d76866e0fefd2a6e07cd0455c12b/research/pointwise-sieve/pass-010.md): $n/2<k\le n$, $p=n+k$ prime, $Q=k^2+n$. In the central pilot $Q=dm$ with $n/2<d,m\le2n$, count ordered incidences with coefficient $-\mu(d)\log d$. No roughness, squarefreeness or canonical least factor is assumed. On these rows $(Q,n)=(Q,k)=1$ and $Q$ is odd for large $n$.
+Use the [B010 raw rows](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2cc5fb037640365426477f697d2cbec401eee576/research/pointwise-sieve/pass-010.md): $n/2<k\le n$, $p=n+k$ prime, $Q=k^2+n$. In the central pilot $Q=dm$ with $n/2<d,m\le2n$, count ordered incidences with coefficient $-\mu(d)\log d$. No roughness, squarefreeness or canonical least factor is assumed. On these rows $(Q,n)=(Q,k)=1$ and $Q$ is odd for large $n$.
 
 ## C1 — Simultaneous rational stripes through the divisor hyperbola
 

@@ -28,7 +28,7 @@ Use the possible Page zero $\beta$ for primitive real character $\chi$ of conduc
 $$
  \frac{1-1_{w\mid l}\chi(u)x^{\beta-1}}{\varphi(l)}\,dx
 $$
-by $O(Y\exp(-c\sqrt L))$ with the usual omission. Indeed difference [Thorner–Zaman (4.2)](https://arxiv.org/pdf/2108.10878#page=9) at common height $\exp(\sqrt L)$ as in [A012](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ad0df4a4bb43b4c63f7525936d1bc6a43d4751e3/research/almost-all/pass-012.md), using modulus 2 for 1. The classical zero-free region and Page uniqueness as there leave $1-\Re\rho\gg L^{-1/2}$ apart from the selected term. Each remaining difference integral costs $\ll Y\exp(-c'\sqrt L)/(1+|\Im\rho|)$ by direct integration below height 1 and endpoints above. The unit-height count costs only $O(L^2)$ after the harmonic sum per character; the explicit formula remainder is also acceptable.
+by $O(Y\exp(-c\sqrt L))$ with the usual omission. Indeed difference [Thorner–Zaman (4.2)](https://arxiv.org/pdf/2108.10878#page=9) at common height $\exp(\sqrt L)$ as in [A012](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c2b6a886de94c994121735cc5a60a2799fb9dffd/research/almost-all/pass-012.md), using modulus 2 for 1. The classical zero-free region and Page uniqueness as there leave $1-\Re\rho\gg L^{-1/2}$ apart from the selected term. Each remaining difference integral costs $\ll Y\exp(-c'\sqrt L)/(1+|\Im\rho|)$ by direct integration below height 1 and endpoints above. The unit-height count costs only $O(L^2)$ after the harmonic sum per character; the explicit formula remainder is also acceptable.
 
 With $m=[r,w]$ (brackets denote lcm), define
 $$
@@ -98,7 +98,7 @@ $$
 $$
 respectively. The first two sums remove just one forbidden value for $t^2-t\ne0$, using $\sum_t(\frac{t^2-t}{\ell})=-1$. For the product, the two zero shifts contribute $\ell-1$ each, all other shifts $-1$ each. The quadratic character identity follows by completing the square and counting solutions of $x^2-y^2=c\ne0$. CRT bounds every remaining local average in modulus by 1. Thus the signed expression divided by the unsigned is at least $1-(\ell+2)/((\ell-1)^2+1)\ge10/17$.
 
-Otherwise $w\mid24r$ by primitivity of a real quadratic character. The effective class-number bound of [A009](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ad0df4a4bb43b4c63f7525936d1bc6a43d4751e3/research/almost-all/pass-009.md) applies also at the present Page level, yielding $F_x(v)\gg w^{-1/2}$ since $\log^2(2w)\ll L^{.6}$ in this branch. Nonnegativity now gives the combined integrand $\gg r/w\gg1$; the no-zero case is immediate. No sign factor was frozen at the cost of an absolute logarithmic error.
+Otherwise $w\mid24r$ by primitivity of a real quadratic character. The effective class-number bound of [A009](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c2b6a886de94c994121735cc5a60a2799fb9dffd/research/almost-all/pass-009.md) applies also at the present Page level, yielding $F_x(v)\gg w^{-1/2}$ since $\log^2(2w)\ll L^{.6}$ in this branch. Nonnegativity now gives the combined integrand $\gg r/w\gg1$; the no-zero case is immediate. No sign factor was frozen at the cost of an absolute logarithmic error.
 
 ## Joint conclusion
 

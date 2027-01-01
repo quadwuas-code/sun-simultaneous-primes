@@ -65,7 +65,7 @@ Put $\lambda_0=|t|/X^2$. The unweighted phase derivative in $m$ sweeps $o(1)$ ov
 
 Repeat C148's blockwise descent on the real and imaginary parts of these new atoms, with threshold $W X^{-d_\tau-.0003}$. The phase-aligning constants per cell give the middle line of (161) at the stop. Compactness is unchanged. Again $\sum |c_v|^2\ll X^{o(1)}$ per block and $|c_v|>X^{-d_\tau-.0003}$ at each step. Since $\gamma_\tau-2d_\tau\ge.0082$, (161a) gives squared cost $\ll W X^{-.0076+o(1)}$ per block. By the bandwidth this yields $X^{.9924+o(1)}$ in total. All local squared norms needed in C148 are unchanged in order by descent, so its transfer to the median applies without assuming that the residual is divisor bounded.
 
-[Team A's new band estimate](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7f1b8091149729d09179ce794395bcb482349d94/research/almost-all/pass-149.md) controls its specified Gaussian product-plane projection even for general square-summable input. The offset derivative here instead uses the fixed separation between $k^2$ and $s^2$ in the actual C101 blocks. Neither estimate pays the other's remaining spectrum.
+[Team A's new band estimate](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f35c77d664b24807abbac42292439f00884ae9d5/research/almost-all/pass-149.md) controls its specified Gaussian product-plane projection even for general square-summable input. The offset derivative here instead uses the fixed separation between $k^2$ and $s^2$ in the actual C101 blocks. Neither estimate pays the other's remaining spectrum.
 
 ## C2. A linear relative bound down to the new divisor scale
 
@@ -95,7 +95,7 @@ $$
   = (1+O_*(.0001))\,yR_n \prod_{\ell\le z}(1-1/\ell)
                  +O(yX^{-\epsilon}/L^2),                               \tag{162a}
 $$
-where $|O_*(b)|\le b$. Include $v=1$. In [B023](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e6f0003437a7bde8810d43bfd5584b6d5c0107e0/research/pointwise-sieve/pass-023.md)'s convolution proof take respectively $(h,j,\rho)=(.262,42,.00013)$ or $(.2548,104,.000021)$. For $w\ge X^h$,
+where $|O_*(b)|\le b$. Include $v=1$. In [B023](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/56ecea0cca7cf469363944dfb96b7241992e91e2/research/pointwise-sieve/pass-023.md)'s convolution proof take respectively $(h,j,\rho)=(.262,42,.00013)$ or $(.2548,104,.000021)$. For $w\ge X^h$,
 $$
  \left|\sum_{d\le w}\chi(d)\right|\ll w X^{-\rho}
 $$

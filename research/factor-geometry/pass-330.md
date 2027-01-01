@@ -51,7 +51,7 @@ The fixed-length linked zero mode in [C325](pass-325.md) is still unpaid. Keep t
 
 ## Direct receipts and stop
 
-Both seats independently checked [Council 320](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/6060bace44b0f26452090fe90558b6a01fb75b41) through [C329](pass-329.md): nine ahead, zero behind, each sole direct child adding only its own approved LF file. The nine files total 57,432 UTF-8 bytes and 483 added lines. Own pins, C329 pin and live copies matched, including an unchanged starting handoff. Remote checks only. C330's own receipt follows publication. Stop after both readbacks pending separate Council 330 authorization. No 331.
+Both seats independently checked [Council 320](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/9e7416e76829b33a6a9a12870828766e8a8cbb8f) through [C329](pass-329.md): nine ahead, zero behind, each sole direct child adding only its own approved LF file. The nine files total 57,432 UTF-8 bytes and 483 added lines. Own pins, C329 pin and live copies matched, including an unchanged starting handoff. Remote checks only. C330's own receipt follows publication. Stop after both readbacks pending separate Council 330 authorization. No 331.
 
 | Pass | Commit | Git blob | Bytes |
 | --- | --- | --- | ---: |

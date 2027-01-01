@@ -72,7 +72,7 @@ is unproved; equivalently here one may retain only $|j-k|>X^{.00509}$, since the
 
 ## Direct receipts and stop
 
-Both seats independently checked the sole direct additions from [Council 330](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/22759fe8b5a904be7e07f022cb8baac9f1b386c4) through [C339](pass-339.md): nine ahead, none behind, exactly 58,248 UTF-8 bytes and 527 LF lines. Each file matched its approved body at its own pin, C339 and the live branch; the starting handoff was unchanged. Remote checks only. C340's own receipt follows publication. Stop after both readbacks pending separate council authorization. No 341.
+Both seats independently checked the sole direct additions from [Council 330](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/8a2da528e50005aae8a26e75bd53d3485999d836) through [C339](pass-339.md): nine ahead, none behind, exactly 58,248 UTF-8 bytes and 527 LF lines. Each file matched its approved body at its own pin, C339 and the live branch; the starting handoff was unchanged. Remote checks only. C340's own receipt follows publication. Stop after both readbacks pending separate council authorization. No 341.
 
 | Pass | Commit | Git blob | Bytes | LF |
 | --- | --- | --- | ---: | ---: |

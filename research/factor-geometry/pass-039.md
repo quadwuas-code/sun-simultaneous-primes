@@ -10,7 +10,7 @@ have $>.0005 X'V(n^{.19})$ rows as in [C038](pass-038.md). This includes every f
 
 ### Local matching, including the primes omitted in the switch
 
-Use $c=.19$, $y=.697$, $D_1=.4198,\ D_2=.3938$ and the same two bins of [B036](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ebfbb2eb96c463b08d9b9e4420e2f9e4e58e87b3/research/pointwise-sieve/pass-036.md). Write $f_s(a)$ for the reduced-root fraction at the input $a$ (taken modulo prime $s$), $\bar g,\bar V$ as in C036/B036, and put
+Use $c=.19$, $y=.697$, $D_1=.4198,\ D_2=.3938$ and the same two bins of [B036](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e8154286c5ce4f96a253f765000d980693fedb55/research/pointwise-sieve/pass-036.md). Write $f_s(a)$ for the reduced-root fraction at the input $a$ (taken modulo prime $s$), $\bar g,\bar V$ as in C036/B036, and put
 $$
  J_b=\prod_{s\mid b}(1-f_s(a)),\qquad
  U_b=\prod_{s\mid b}(1-\bar g(s)),\qquad
@@ -63,7 +63,7 @@ $$
 $$
 For the first moment weighted by $X'\sim n/(2\log Y)$, partition into fixed proportional subintervals when $\sigma=0$; otherwise $n/Y\to1$ uniformly.
 
-Take actual-prime level $.981$ in [C033](pass-033.md), using $.9815$ and $\epsilon=.0005$, hence $O(Y^{.9635})$ exceptional integers globally. These and the ordinary-test exceptions cost $o(Z_b)$ even trivially. The [B032](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/55a10b70402918d4b416b9a26a4698de85a4de30/research/pointwise-sieve/pass-032.md) credit in B036 (same 32 rounds, 10,000 cells on $[.19,.697]$, replacing $.998$ by $.981$) is $.16702071826\ldots$ in units of $Z_b$. For the switch omit all primes of $b$ from the Selberg square. The omitted expected scaled log is $o(1)$ by splitting at $\log Y$ and using $\sum_{s\mid b}\log s\le\log b$. Thus the normalizer comparison is unchanged, with $\bar V(Y^{D_i/2})/U_b$ in place of $\bar V(Y^{D_i/2})$. The $J_b$ already present in the switched main terms supplies **exactly** the same $J_b/U_b$ as on the genuine prime side. The normalized half-debit is at most
+Take actual-prime level $.981$ in [C033](pass-033.md), using $.9815$ and $\epsilon=.0005$, hence $O(Y^{.9635})$ exceptional integers globally. These and the ordinary-test exceptions cost $o(Z_b)$ even trivially. The [B032](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8637121ffe4f5cde54cff92eb5f25220f98a1793/research/pointwise-sieve/pass-032.md) credit in B036 (same 32 rounds, 10,000 cells on $[.19,.697]$, replacing $.998$ by $.981$) is $.16702071826\ldots$ in units of $Z_b$. For the switch omit all primes of $b$ from the Selberg square. The omitted expected scaled log is $o(1)$ by splitting at $\log Y$ and using $\sum_{s\mid b}\log s\le\log b$. Thus the normalizer comparison is unchanged, with $\bar V(Y^{D_i/2})/U_b$ in place of $\bar V(Y^{D_i/2})$. The $J_b$ already present in the switched main terms supplies **exactly** the same $J_b/U_b$ as on the genuine prime side. The normalized half-debit is at most
 $$
  \frac{.19}{.56145}\left(\frac{.17942}{.4198}+\frac{.02354}{.3938}\right)+o(1)
  <.16487 .

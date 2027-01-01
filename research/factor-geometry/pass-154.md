@@ -99,7 +99,7 @@ $$
     \sum_{a\bmod d}^*\int_{|\beta|\le W_d/Y}|G_n(a/d+\beta)|^2\,d\beta
                     \ll X^{o(1)}(1+dW_d/M).
 $$
-Enlarge to all numerators. Orthogonality requires $k^2\equiv l^2\bmod d$. The diagonal costs $O(dW_d/M)$. At difference $j=k-l\ne0$ the kernel costs $O(1/(M|j|))$ by the original scale of $k,l$. The congruence $j(2l+j)=0\bmod d$ allows $O(M(2j,d)/d)$ integers $l$ since $d<M$. Sum $(2j,d)/|j|$ by divisors for the result. Compared with [B154 (13)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/345e778e6dfb93f57a5059338c81dcb45a2e3012/research/pointwise-sieve/pass-154.md)'s integrated kernel, here we use two square integrals and keep the actual row spacing.
+Enlarge to all numerators. Orthogonality requires $k^2\equiv l^2\bmod d$. The diagonal costs $O(dW_d/M)$. At difference $j=k-l\ne0$ the kernel costs $O(1/(M|j|))$ by the original scale of $k,l$. The congruence $j(2l+j)=0\bmod d$ allows $O(M(2j,d)/d)$ integers $l$ since $d<M$. Sum $(2j,d)/|j|$ by divisors for the result. Compared with [B154 (13)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/915984e6533ac490877657d470f98b1d6fdb426e/research/pointwise-sieve/pass-154.md)'s integrated kernel, here we use two square integrals and keep the actual row spacing.
 
 By Cauchy the aggregate approximation error per start is at most
 $$

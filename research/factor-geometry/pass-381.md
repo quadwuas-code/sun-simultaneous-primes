@@ -22,7 +22,7 @@ The negative complementary return is unpriced, and the exact triple debit makes 
 
 ## C2. More original exterior is paid while the exact capped scalar stays fixed
 
-In [XR018 §3 (7)–(9)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-018.md), keep \(Y_0=M^2\), \(R_2=X^{.349}\), the original \(W_C(q)\), and the exact capped \(b=C_z(R_2)\). Add only annuli \(\psi(Y_0\beta/W_*(q))-\psi(Y_0\beta/W_C(q))\) around each reduced numerator for all \(q\le R_2\), where
+In [XR018 §3 (7)–(9)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-018.md), keep \(Y_0=M^2\), \(R_2=X^{.349}\), the original \(W_C(q)\), and the exact capped \(b=C_z(R_2)\). Add only annuli \(\psi(Y_0\beta/W_*(q))-\psi(Y_0\beta/W_C(q))\) around each reduced numerator for all \(q\le R_2\), where
 \[
  W_*(q)=\min(X^{.7008}/q,\ X^{1.0496}/q^3,\ X^{.7872}/q^2).
 \]

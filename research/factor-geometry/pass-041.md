@@ -12,7 +12,7 @@ $$
  u_s(n)=(1-f_s(n))/(1-\bar g_s),\quad
  F_b(n)=\prod_{s\mid b}u_s(n),\quad U_b=\prod_{s\mid b}(1-\bar g_s),
 $$
-where $f_s$ is C035's reduced-root fraction. Take the [B004 square](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef2d6e3d0a241b490a8182f8133f0d0ed8ec1eb8/research/pointwise-sieve/pass-004.md) at radius and cutoff $R$ with $\bar g_s$ **omitting** $s\mid b$, normalizer $G_b$. On the switched rows set $w(n,k)=(\sum_{a\mid p}\lambda_a)^2$, zero elsewhere. Define
+where $f_s$ is C035's reduced-root fraction. Take the [B004 square](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/48a7377a6e97dc21ee5c632eb055725422e79a61/research/pointwise-sieve/pass-004.md) at radius and cutoff $R$ with $\bar g_s$ **omitting** $s\mid b$, normalizer $G_b$. On the switched rows set $w(n,k)=(\sum_{a\mid p}\lambda_a)^2$, zero elsewhere. Define
 $$
  S_n=\sum_k w(n,k),\qquad L=\frac{Y\bar V(R)}{2\log Y},\quad
  \kappa=\frac{M U_b}{G_b\bar V(R)},\quad

@@ -4,7 +4,7 @@
 
 ## C1. Carry the lock-free long reserve into the exact same-start mixed test
 
-Use the genuine short-deficient set $E$ of [Council 250](handoff-250.md), with its endpoint convention and only independently certified genuine successes removed. Keep [XR011 section 3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-011.md)'s chosen original B095 high cell, true linear primes, physical roughness and high star $A_n^*$. Let $f=c_0\log L$ be its allowed constant long floor, taking $c_0>0$ sufficiently small (say $c_0\le .04$). Put $Y=4.5M^2$ and use the **literal** hit debit $g_F(y)=v_2(y/Y_0)\sqrt{\log Y/\log y}\,\Theta(y)$. Fix a C254-good common product $W$, independent of the row selector. Write $\mathcal C_n^W=\{k\in\mathcal C_n:(Q_k,W)=1\}$ and $N_n=|\mathcal C_n^W|=(1-o(1))C_n$ uniformly.
+Use the genuine short-deficient set $E$ of [Council 250](handoff-250.md), with its endpoint convention and only independently certified genuine successes removed. Keep [XR011 section 3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-011.md)'s chosen original B095 high cell, true linear primes, physical roughness and high star $A_n^*$. Let $f=c_0\log L$ be its allowed constant long floor, taking $c_0>0$ sufficiently small (say $c_0\le .04$). Put $Y=4.5M^2$ and use the **literal** hit debit $g_F(y)=v_2(y/Y_0)\sqrt{\log Y/\log y}\,\Theta(y)$. Fix a C254-good common product $W$, independent of the row selector. Write $\mathcal C_n^W=\{k\in\mathcal C_n:(Q_k,W)=1\}$ and $N_n=|\mathcal C_n^W|=(1-o(1))C_n$ uniformly.
 
 Define a smaller sufficient long star, with the same soft floor after summation:
 $$
@@ -15,7 +15,7 @@ This changes only the **mixed** floor carrier; the separate native $\lambda C_n$
 
 ### Match the two marginals before splitting the signed long atom
 
-As in [XR016 section 3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-016.md), distribute $.00025$ over the original high rough mass to obtain high atoms $a_i$ with sum $A_n$. On $\mathcal C_n^W$ set
+As in [XR016 section 3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-016.md), distribute $.00025$ over the original high rough mass to obtain high atoms $a_i$ with sum $A_n$. On $\mathcal C_n^W$ set
 $$
  f_n'=f-ML^{-3}/N_n,\qquad b_j=\big(f_n'-g_F(Q_j)\big)/M .
 $$

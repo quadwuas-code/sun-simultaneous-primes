@@ -16,7 +16,7 @@ $$
  \left|\sum_{k:q\mid P}W_2(k)\Theta(Q)-b_s(q)T_s\right|
  \ll_{J,C_0} X L^{-J} . \quad}                                             \tag{39}
 $$
-The modulus is not restricted to primes or squarefree integers. In contrast to [A066 (2)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0bba38de3dfbf8922025582200ad046cefa06461/research/almost-all/pass-066.md), we put the absolute value **inside the root sum**, with a lower level and a different box. This is an internal deduction using the same FI Möbius input as C086. Its arithmetic gain comes from the parabola $k=-s^2$ in a Gaussian difference calculation. No uniform result on an arbitrary specified root is implied.
+The modulus is not restricted to primes or squarefree integers. In contrast to [A066 (2)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a1f15ec04bf64d7449313fffd1d2efa09a32cd1f/research/almost-all/pass-066.md), we put the absolute value **inside the root sum**, with a lower level and a different box. This is an internal deduction using the same FI Möbius input as C086. Its arithmetic gain comes from the parabola $k=-s^2$ in a Gaussian difference calculation. No uniform result on an arbitrary specified root is implied.
 
 ### Preparation, centering and linear terms
 

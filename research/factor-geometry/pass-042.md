@@ -44,7 +44,7 @@ $$
 $$
 with **unchanged** $\kappa$. We claim the projection estimate with $a/b$ replaced by any $a/(bq)$, $D_n$ by $S_n-\mu'_n$, and implied constants or rates allowed to depend on $b,q$. This covers any fixed squarefree denominator by taking only its primes outside $b$ into $q$.
 
-First show the actual mass of $S$ from $s\mid p$ is negligible on each block for fixed $s\mid q$. Use the [B004](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef2d6e3d0a241b490a8182f8133f0d0ed8ec1eb8/research/pointwise-sieve/pass-004.md) independent Bernoulli main-term model for events $s\mid p$ with parameters $\bar g_s$ on primes below $R$ outside $b$. For allowed squarefree $t$ the transform of the C041 coefficients is
+First show the actual mass of $S$ from $s\mid p$ is negligible on each block for fixed $s\mid q$. Use the [B004](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/48a7377a6e97dc21ee5c632eb055725422e79a61/research/pointwise-sieve/pass-004.md) independent Bernoulli main-term model for events $s\mid p$ with parameters $\bar g_s$ on primes below $R$ outside $b$. For allowed squarefree $t$ the transform of the C041 coefficients is
 $$
  y_t=\sum_{t\mid a}\lambda_a\bar g(a)=
  \frac{\mu(t)h(t)}{G_b}\quad(t\le R),\qquad

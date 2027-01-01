@@ -1,6 +1,6 @@
 # C056: Split actual missing pairs into signed losses, without discarding a conductor range
 
-**55/100 (+0).** This is an absolute exceptional-count improvement, not an estimate relative to the unknown failures. All deductions here are internal. Use [C055](pass-055.md)'s $Y,L,H,T,z,R_n$, and [A001](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ad0df4a4bb43b4c63f7525936d1bc6a43d4751e3/research/almost-all/pass-001.md)'s $\Theta,\Psi,C_z$. With $c_s$ the fixed stretched exponent in [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ad0df4a4bb43b4c63f7525936d1bc6a43d4751e3/research/almost-all/pass-011.md), put $\alpha=\min(1/4,c_s)$, so $\alpha>6b$. For some fixed $c>0$ we get
+**55/100 (+0).** This is an absolute exceptional-count improvement, not an estimate relative to the unknown failures. All deductions here are internal. Use [C055](pass-055.md)'s $Y,L,H,T,z,R_n$, and [A001](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c2b6a886de94c994121735cc5a60a2799fb9dffd/research/almost-all/pass-001.md)'s $\Theta,\Psi,C_z$. With $c_s$ the fixed stretched exponent in [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c2b6a886de94c994121735cc5a60a2799fb9dffd/research/almost-all/pass-011.md), put $\alpha=\min(1/4,c_s)$, so $\alpha>6b$. For some fixed $c>0$ we get
 $$
  \#\{Y\le n<2Y:R_n=0\}\ll Y\exp(-c L^\alpha).
 $$
@@ -38,7 +38,7 @@ $$
  H^{-1}\sum_{d\le D:q_0\mid d}2^{\omega(d)}E^*(n;d)
  \ll L^{O(1)}q_0^{-1/2}
 $$
-by [A009](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ad0df4a4bb43b4c63f7525936d1bc6a43d4751e3/research/almost-all/pass-009.md)'s divisor estimate. That cost is $o(D_n/L)$ even after normalization.
+by [A009](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c2b6a886de94c994121735cc5a60a2799fb9dffd/research/almost-all/pass-009.md)'s divisor estimate. That cost is $o(D_n/L)$ even after normalization.
 
 Use both adjacent Bonferroni depths near $L^{.12}$ in A009's legal cells, sieving primes away from the active conductor. All moduli are at most $\exp(O(L^{.22})+O(L^{.1}))<D$. The kept errors, summed over at most $w\le z$ legal residues if active and multiplied by $O(\log z)$, give $B_n$ up to absolute constants. The factorial tail $L^{O(1)}\exp(-c_4L^{.12}\log L)$ is negligible even relative to $D_n$ by the floor below. Both freezes of the nonnegative factors are relative $1+O(1/L)$ as in A009. If inactive the omitted quadratic character term is pointwise $O(L^{O(1)}\exp(-L^{1/4}))$ on the normalized row. In the active boundary case, inserting $w=z$ in the quadratic sieve costs $O(L^{1.1}(1/z+1/H))$ pointwise by at most two residue roots and the change in normalization. This too is $o(D_n/L)$. Thus $P_n>D_n/4$ can occur on at most $O(Y\exp(-c_5 L^{1/4}))$ inputs using the uniform floor $D_n\gg L^{-.1}z^{-1/2}$.
 

@@ -56,6 +56,6 @@ $$
 $$
 The latter coefficient is below $.144$. Hence each maximum above costs at most $2P_{2,i}$. Fewer than $m/3$ intervals can have $P_{2,i}>.00602W$ since $.002/.00602<1/3$. On every remaining interval the three inequalities follow by substitution, using $.14606/(.080008\cdot.20205)>9.03$.
 
-This is a restriction **on** the actual failure population outside exceptions, not a bound ruling out its existence. In particular it does not confine [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/df6b439f9e0c2bf96434e118c069a9c195538072/research/almost-all/pass-011.md)'s sparse deficient set, which can lie entirely inside these exceptions.
+This is a restriction **on** the actual failure population outside exceptions, not a bound ruling out its existence. In particular it does not confine [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/faff55a34b2900ac61c90680295ba6808db34bdc/research/almost-all/pass-011.md)'s sparse deficient set, which can lie entirely inside these exceptions.
 
 Joint C1/C2 signoff. No almost-all P2, all-input or simultaneous-primality conclusion.

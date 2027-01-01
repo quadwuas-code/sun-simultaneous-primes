@@ -34,7 +34,7 @@ The moment comparison gives \(\Pr(D)\gg_\theta1\).
 
 Finally the two \(T^+\)'s have ratio \(1+O(1/L)\) by (399). The change between the two \(J_B\)'s is \(O(1/L)\) on the physical interval by [C256](pass-256.md)'s flat-top estimate. The unweighted positive marked count is \(O(A_i C_n)\) by (391) and positivity of the flat \(J_B\), so the two actual shell values differ by \(O(A_i C_n/L)+O(MX^{-.495008+o(1)})=o(T)\). Thus the same \(D\) works for both weights at the stated threshold.
 
-On the full integer shell and fixed-polylog progressions, even removing the internal [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e54abd02616f24a138a8c92f16b7e7fa148c6d3f/research/almost-all/pass-011.md) exceptional set and a possible endpoint leaves a positive fraction. This does **not** place an obstruction on any genuinely unresolved deficient name, or settle the corrected signed gate there.
+On the full integer shell and fixed-polylog progressions, even removing the internal [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/722253f9b794db282f6005d6e063d20904cff517/research/almost-all/pass-011.md) exceptional set and a possible endpoint leaves a positive fraction. This does **not** place an obstruction on any genuinely unresolved deficient name, or settle the corrected signed gate there.
 
 ## C2. A common list of costly unit residues and a global bound for the stronger RMS test
 

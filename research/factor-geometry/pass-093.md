@@ -95,7 +95,7 @@ would force a genuine hit on that row. One can sum the same inequality over any 
 
 ### Uniform expansion on the actual outputs
 
-Use [B088](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b3a8fffb2121464c53f98758a38bd9a0a816341e/research/pointwise-sieve/pass-088.md)'s ordered products but with one output, **no linear replacement**, and the common prime lower endpoint $z$. The following details check the new scales. Put $T=D^{10}$, $\tau=\log T/\log z=2.2\cdot10^{-8}$. Keep primitive zeros through conductor $D$, height $T$, $a_\rho=1-\Re\rho<.00004$. Apply C077's repulsion and counting proof at base $z$, enlarging the conductor to $T$ only in the bound. For the possible simple real outlier $\beta$ of conductor $w$, write $\eta=1-z^{\beta-1}$, or one if absent. For the rest
+Use [B088](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c85ed2025d4038da7ead867a30a853c8c64763fe/research/pointwise-sieve/pass-088.md)'s ordered products but with one output, **no linear replacement**, and the common prime lower endpoint $z$. The following details check the new scales. Put $T=D^{10}$, $\tau=\log T/\log z=2.2\cdot10^{-8}$. Keep primitive zeros through conductor $D$, height $T$, $a_\rho=1-\Re\rho<.00004$. Apply C077's repulsion and counting proof at base $z$, enlarging the conductor to $T$ only in the bound. For the possible simple real outlier $\beta$ of conductor $w$, write $\eta=1-z^{\beta-1}$, or one if absent. For the rest
 $$
  \sum' z^{-a_\rho}<10^{-12}\eta.
 $$

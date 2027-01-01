@@ -78,7 +78,7 @@ Here $P_2(.20)$ means actual prime $p=n+k$ and squarefree $Q=k^2+n$ with at most
 $$
  2P_2(.20)+T_p^*>.15810 W_A
 $$
-outside $o(Y)$ inputs. To reproduce: use [B032](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/55a10b70402918d4b416b9a26a4698de85a4de30/research/pointwise-sieve/pass-032.md)'s $1000,22,32$ recurrence. The lower error $H_{4999}=.00177553482\ldots$; on $10,000$ equal cells of $[.20,.69]$ the one-half marker upper as in C035 is $.80057843971\ldots$ with upper index $\lfloor(799900-49i)/200\rfloor$ for $1\le i\le10,000$. Twice $.4$ times the remaining credit exceeds $.15811$ before slack.
+outside $o(Y)$ inputs. To reproduce: use [B032](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8637121ffe4f5cde54cff92eb5f25220f98a1793/research/pointwise-sieve/pass-032.md)'s $1000,22,32$ recurrence. The lower error $H_{4999}=.00177553482\ldots$; on $10,000$ equal cells of $[.20,.69]$ the one-half marker upper as in C035 is $.80057843971\ldots$ with upper index $\lfloor(799900-49i)/200\rfloor$ for $1\le i\le10,000$. Twice $.4$ times the remaining credit exceeds $.15811$ before slack.
 
 **Fixed prime-power classes in the pooled upper.** In C048 put $b=\operatorname{lcm}(t,\prod_{s\le z}s)$ over primes, fixed while $Y$ grows. At $s^\alpha\parallel b$ and $n\equiv a_0\bmod b$ the mean number of roots $k\bmod s^\alpha$ of $k^2=Q-a_0$ with $k+a_0$ a unit, averaging $Q$ over units, is exactly $1-f_s(a_0)$. Indeed count $k$ for which both $k^2+a_0$ and $k+a_0$ are units: each admissible residue modulo $s$ has $s^{\alpha-1}$ lifts, cancelling the same factor from $\varphi(s^\alpha)$. The square omits primes dividing $b$ and the local products still use distinct primes only.
 

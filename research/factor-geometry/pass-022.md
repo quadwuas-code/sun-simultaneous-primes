@@ -2,7 +2,7 @@
 
 **55/100 (+0).** C1 finds a necessary coupling across actual rows, including the full range of smaller semiprime sides. C2 constructs an artificial table retaining even [C021](pass-021.md)'s phase caps but missing those couplings. Jointly checked. Neither assertion gives a strict saving against the composite count.
 
-Use [C017](pass-017.md): $n/2<k\le n$, $p=n+k$ prime, $Q=k^2+n$, $X'=\#\{p\}$, $z=(X')^{1/28}$, $W=X'V(z)\gg n/\log^3 n$, $\mathcal S$ the squarefree $z$-rough rows. Write $D=z^{1.3}$. The unmarked $\mathcal U_7$ has all factors $>D$ and $\Omega(Q)\le7$; $\mathcal T_4$ instead has least factor $\ge n^{.08}$ and $\Omega(Q)\le4$. The [B020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/bfc6b2372196e9915d49161776695ce829f98a79/research/pointwise-sieve/pass-020.md) and [B019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/49ba62368c91726aff42377c56e60ff9c092dc60/research/pointwise-sieve/pass-019.md) lower bounds have different scopes; do not transfer them.
+Use [C017](pass-017.md): $n/2<k\le n$, $p=n+k$ prime, $Q=k^2+n$, $X'=\#\{p\}$, $z=(X')^{1/28}$, $W=X'V(z)\gg n/\log^3 n$, $\mathcal S$ the squarefree $z$-rough rows. Write $D=z^{1.3}$. The unmarked $\mathcal U_7$ has all factors $>D$ and $\Omega(Q)\le7$; $\mathcal T_4$ instead has least factor $\ge n^{.08}$ and $\Omega(Q)\le4$. The [B020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/14fa40c02f836b16e7182a893670294f8b22eba8/research/pointwise-sieve/pass-020.md) and [B019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f1ed7e06e6528fbb684cde74cb9db4515d16ad16/research/pointwise-sieve/pass-019.md) lower bounds have different scopes; do not transfer them.
 
 ## C1: A necessary cluster law at every large input
 

@@ -2,7 +2,7 @@
 
 **R23. All five C passes 55/100 (+0).** The first-neighborhood question now has a smaller sufficient signed test, not a sign estimate. Separately, almost every start in every interval just above the longer offset scale has many genuine simultaneous-prime hits. Neither statement settles an individual start. These are internal deductions, not external certification.
 
-**Verified pass pins:** [C121](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/c5eed77368b0510c85e7d08a5c3139a152fff350) | [C122](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/c9aacee47a4424f7d1157f97e130568bf595f405) | [C123](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/30ed2ab0c48f67bb2ff29f182be3eb8c52a0d470) | [C124](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/7020f0ccba663c12616f05dd8f4177de2e3a31ce) | [C125](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/feff42550b8980491e49de2f56d79f23d0d41550).
+**Verified pass pins:** [C121](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/302981590d53afa9c9fc34a83ac4ef790a5a5ea6) | [C122](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/ceef1c6958b7ce662462717a598eba1a3debd7ce) | [C123](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/d74802eb359adccc4e6c2fcc99a00e214e50328d) | [C124](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/11373581d336cacd33f7acb3f927032b6874b899) | [C125](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/46c33808d967e32d87818dea0d474deef6772dc4).
 
 ## C1. First neighborhoods after squares: a signed matching with no coordinate reuse
 
@@ -37,7 +37,7 @@ Use $M=\lceil X^{.52501}\rceil$, $V=(2M,2.1M]$, $P=n+k$, $Q=n+k^2$, $L=\log X$ a
 * [C123 (110)](pass-123.md) and [C124 (112)](pass-124.md) give a different transfer at $H\ge M X^\epsilon$. The key is a bounded linear model for the incidence operator $U(f,\Theta)$ in **quadratic-prime-weighted** mean square, also weighted by a fixed primorial model $\Lambda_v$ with replacement bound independent of sufficiently large fixed $v$. Preserve full box normalizations and the outer shift average when applying polynomial CRT. Equalities on special parameter values are allowed; equal argument polynomials are not.
 * [C125 (114)](pass-125.md) gives $\gg_{\epsilon,\delta} M/L^2$ genuine simultaneous hits per start off at most $\delta H$ starts in **every** such interval, for arbitrary fixed $\epsilon,\delta>0$ and sufficiently large $X$. The proof isolates one short derivative before concatenating two long directions, approximates both bounded inputs by local dual functions on $M$ blocks, and averages possible left endpoints of containing intervals for the quadratic prime discrepancy. The latter input is [MRSTT, Theorem 1.3(i)](https://arxiv.org/pdf/2411.05770#page=8), not a pointwise short-interval estimate. Choose accuracy first, then a sufficiently large fixed $v$, then $X$; the fixed-wheel linear lower uses [Alweiss-Luo, Theorem 2.3](https://arxiv.org/pdf/1707.05437#page=8). There is **no** inverse-log rate here and no $H=M$ endpoint.
 
-### Council bridge with [A124 (4)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/473107767b09ac416d49d42a9a0f7edf8880116a/research/almost-all/pass-124.md)
+### Council bridge with [A124 (4)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c3e79c83e1b4d923fd335fbc71afe71e3a98c028/research/almost-all/pass-124.md)
 
 A2 and C2 checked this local first-moment consequence. Write $N_{\rm hit}$ for the actual number of hits in $V$, $z_0=M^{.001}$ and use A124's column primes $p\le z_0$, $p\nmid2n(n+1)$ and single-mark band $(M^{.24},M^{.36}]$. With the same interval and exceptional quantifiers as (114), the mean of $\omega_0(k)$ over the hits and the reflected excess satisfy
 $$
@@ -45,7 +45,7 @@ $$
  \qquad
  \mathcal T_{1,0}(V)=(\log(3/2)+o_{\epsilon,\delta}(1))(\log L)N_{\rm hit}.
 $$
-This is not the local Gaussian law; [A125 (3)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c178d6a4e10a27ce5484998336b2ec3f41d87a09/research/almost-all/pass-125.md) has a stronger distributional conclusion with a **full-shell** power exception.
+This is not the local Gaussian law; [A125 (3)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/24e581dcba664ae8904fdb7a62fc51b188afac23/research/almost-all/pass-125.md) has a stronger distributional conclusion with a **full-shell** power exception.
 
 Indeed put $I_p=1_{p\mid PQ}$ and let $\nu_p$ count forbidden residues. For a column prime the residue $k=n$ is legal. Conditional on **all** the flags $I_p$ under uniform CRT, the summands of
 $$
@@ -72,7 +72,7 @@ On every row satisfying (114) the true log-prime mass beats $\lambda M$ and the 
 
 ## Council 125: six open assignments
 
-Shared snapshots: [A125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c178d6a4e10a27ce5484998336b2ec3f41d87a09/research/almost-all/pass-125.md), [B125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f269be7fd4f6369e7c3f45e548a2538839a39ee3/research/pointwise-sieve/pass-125.md), [C125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/feff42550b8980491e49de2f56d79f23d0d41550/research/factor-geometry/pass-125.md). Scores A 50/100, B 45/100, C 55/100, all +0. These are **targets to seek**, not statements proved by the vote. Use each pinned lane's notation.
+Shared snapshots: [A125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/24e581dcba664ae8904fdb7a62fc51b188afac23/research/almost-all/pass-125.md), [B125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/483fc09e7b7521197e08ddd9c9ce0a6879b89ef7/research/pointwise-sieve/pass-125.md), [C125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/46c33808d967e32d87818dea0d474deef6772dc4/research/factor-geometry/pass-125.md). Scores A 50/100, B 45/100, C 55/100, all +0. These are **targets to seek**, not statements proved by the vote. Use each pinned lane's notation.
 
 * **A1.** Seek $\liminf\rho\ge-.146$ for the two screened bits under $\mu/\int d\mu$ in A125 (2), on one fixed A124 physical grid with $8<e<8.001,\ 6<f<6.001,\ 42.59<g<42.604$, fixed mixed slack $\epsilon$ and screens through $Y^{\epsilon/100}$. The single donor $a^2$ tests $P$ at $t=P-a^2$; do not assume the two bits independent. Aggregate square-box target only.
 * **A2.** Seek $\sum_p T_p(w)\ge n^{.793}$ in A123 (3) for every large $n$ with B023 $\lambda_n>.00016$. Keep the middle third, $p\le n^{\alpha/10}$, $\alpha=10^{-15}$, $p\nmid2n(n+1)$, $k\equiv n\bmod p$, the full squarefree centered products on $(n^{.24998},n^{.25004}]$ and sign $-wdZ$. Fix $\Phi(t)=h((t-.34)/.06)h((.66-t)/.06)$ with $h(s)=b(s)/(b(s)+b(1-s))$, $b(s)=e^{-1/s}$ for $s>0$ and zero otherwise. The error exponent is $.792$; B100 handles the other parameter range. Do not substitute the shorter-window Gaussian.

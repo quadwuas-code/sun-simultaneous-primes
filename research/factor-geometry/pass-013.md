@@ -15,7 +15,7 @@ $$g(a)=\prod_{q\mid a}\frac{q-2}{q-1},$$
 since precisely $q-2$ choices of $r\bmod q$ give a nonzero $r-r^2$. The total number of roots modulo $d$ over our pairs equals
 $$\sum_{a}\sum_{\ell}\sum_{p\in J\ {\rm prime}}\rho_a(p)\left(1+\left(\frac{1-4p}{\ell}\right)\right).$$
 
-For the constant term use the [B001 weighted Bombieri–Vinogradov input](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/02988571f687d76866e0fefd2a6e07cd0455c12b/research/pointwise-sieve/pass-001.md) at both endpoints. If $E_a$ is the max unit-class error against $\#\{p\in J\}/\varphi(a)$, the error for each $\ell$ is at most $\tau(a)\varphi(a)E_a$. Summing gives $\ll (X/\log X)\sum_a\tau(a)E_a\ll X^2/\log^6 X$. For each sign,
+For the constant term use the [B001 weighted Bombieri–Vinogradov input](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2cc5fb037640365426477f697d2cbec401eee576/research/pointwise-sieve/pass-001.md) at both endpoints. If $E_a$ is the max unit-class error against $\#\{p\in J\}/\varphi(a)$, the error for each $\ell$ is at most $\tau(a)\varphi(a)E_a$. Summing gives $\ll (X/\log X)\sum_a\tau(a)E_a\ll X^2/\log^6 X$. For each sign,
 $$\sum_{a}\frac{g(a)}a\gg\log X.$$
 Indeed pair each squarefree $b\le A/3$ coprime to $6$ with $3b$; one has the required sign and contributes at least $g(b)/(6b)$. The harmonic mass of such $b$ is $\gg\log A$ by positive squarefree density in that set; $\sum_b1/(bg(b))\ll\log A$ by the Euler product since $1/g(q)=1+O(1/q)$ for $q\ge5$. Cauchy proves the claim. Hence the main term is $\gg\delta^2 X^2/\log X$.
 

@@ -60,7 +60,7 @@ $$
     \bar\chi(n+k)e_q(-b(n+k^2))
    =\sum_{u\bmod q} K(b,u)e_q(-un).
 $$
-We claim $\|K\|_{2\to2}\ll q^{-1/6+o(1)}$ in counting norms. This is a different matrix from [A064's two quadratic variables](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/fca55dc43451f4d4227367ca45de59621097daf7/research/almost-all/pass-064.md); we give a proof including the imprimitive levels.
+We claim $\|K\|_{2\to2}\ll q^{-1/6+o(1)}$ in counting norms. This is a different matrix from [A064's two quadratic variables](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/12dee07da522d713e50b4082128d0ab08d150013/research/almost-all/pass-064.md); we give a proof including the imprimitive levels.
 
 CRT makes this a tensor product up to unit reindexing. Work at $Q=\ell^v$, local conductor $d_0=\ell^h$, $s=v-h$. The quadratic average has modulus at most $\sqrt{2/Q}$ by squaring and summing the difference. At $h=0$ the other factor is $c_Q(b-u)/\varphi(Q)$; its absolute row and column sums are at most two. This gives $O(Q^{-1/2})$. For $h>0$, summing over lifts and using primitive Gauss orthogonality, the second factor vanishes unless $b-u=\ell^s z$ for a unit $z\bmod d_0$, when it is a constant of modulus $\sqrt{d_0}/\varphi(d_0)$ times $\chi(z)$, absorbing the sign into the constant. Consequently the absolute row and column sums give $O(\ell^{-s/2})$.
 

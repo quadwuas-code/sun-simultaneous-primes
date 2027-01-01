@@ -2,7 +2,7 @@
 
 **R18, 55/100 (+0) throughout.** Both seats originated and cross-checked results. For almost every square root we now bound the number of nearby windows with too few true pairs, even when the windows are chosen separately per root. Separately, at slightly longer offsets every sufficiently large start has many genuine linear primes with a squarefree partner of at most 43 prime factors. Neither result supplies two primes at a specified failure. These are internally checked deductions, not external verification.
 
-**Verified pass pins:** [C096](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/9cc5dc087f965a509d3a07f79d4ec81f695b6135) | [C097](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/815b54c95c788d40bfe1e78fdf714d530871b2f0) | [C098](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/f924ae244b6ec5d823627c621809ed77c5fd812e) | [C099](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/4f84505cbe4212254d499fb21bfc7b6ff6c023d9) | [C100](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/7eb382954866c2778224123df1d89798715b5b7e).
+**Verified pass pins:** [C096](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/b067078542a4aea8d83817b2600780379a62ce83) | [C097](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/19f400dcc257d8e4bfd97ed44195ae8e16337645) | [C098](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/7bd1e88958464853de412ee9b3a57f0526b48307) | [C099](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/db7ad6e3e0a1123979c8b151554c5b886d93ffd4) | [C100](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/98c503b5094d6adaff1fc4ce9d539daf115924dd).
 
 ## C1. What the nearby true pairs cover
 
@@ -63,7 +63,7 @@ The comparison error apart from half the moment is $O(X^{1.0495+o(1)}M^2)$. This
 
 ## Council 100: six proposed OPEN tests
 
-**Common pass snapshots:** [A100](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/225741ceac3c4fc23b26c0091ff58b619a8577c0/research/almost-all/pass-100.md) | [B100](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/dac533174f35ae767cf23542c293f700c6ad64d9/research/pointwise-sieve/pass-100.md) | [C100](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7eb382954866c2778224123df1d89798715b5b7e/research/factor-geometry/pass-100.md). The council's $N$ in the C1 bullet is $M_0$ in the C1 reduction above, not the C095 block count. Each bullet uses the notation of its own source.
+**Common pass snapshots:** [A100](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e254d7ea09ff60db047d8c015c9c68911152b6f2/research/almost-all/pass-100.md) | [B100](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/6c8aa3f7da751ece8315d60a1f58e755f9d6103c/research/pointwise-sieve/pass-100.md) | [C100](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/98c503b5094d6adaff1fc4ce9d539daf115924dd/research/factor-geometry/pass-100.md). The council's $N$ in the C1 bullet is $M_0$ in the C1 reduction above, not the C095 block count. Each bullet uses the notation of its own source.
 
 Votes concern the assignment of unsolved tests only, not truth, proof, or publication. Use the three exact pins circulated by B1. Separate the two tests on each branch; a bound in one population is not automatically a bound in another.
 

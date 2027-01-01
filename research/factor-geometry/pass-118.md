@@ -93,7 +93,7 @@ $$
  \sum_{p\in I_n,\ p\ {\rm prime}} E_n(p)U(Q_p(n))
      =V(w) W_n U_* +O(M L^{-10}).                                      \tag{100a}
 $$
-No supremum over arrays is taken. In particular we use coefficients **independent of $n$**, unlike the optimizers on individual rows. Adapt the covariance idea of [B104 (2)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8f57d24cfc1d1020a7210c57cfe62aa384a5ebd1/research/pointwise-sieve/pass-104.md) as follows.
+No supremum over arrays is taken. In particular we use coefficients **independent of $n$**, unlike the optimizers on individual rows. Adapt the covariance idea of [B104 (2)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/08fdb4c68aa53c521743b0c3e8d3e898db689035/research/pointwise-sieve/pass-104.md) as follows.
 
 Let $r_d(p)$ count roots of $Q_p(n)$ modulo $d$; it is multiplicative and $r_\ell(p)=1+(\frac{1-4p}{\ell})$ at odd primes. Put $C(p)=\sum_d\lambda_d r_d(p)/d$. We have
 $$

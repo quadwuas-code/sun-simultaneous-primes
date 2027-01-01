@@ -80,7 +80,7 @@ It minorizes joint survival by nonnegativity of the upper weights and their domi
 
 ### 4. A positive fraction, not just a pooled lower
 
-For clarity the two upper sieves here use only the elementary square of [B147 (B)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/294de229d96f333bab9119a087e8c4affa8dce23/research/pointwise-sieve/pass-147.md) and the last paragraph of [C160 (183)](pass-160.md), **not** its conditional prime asymptotic. Take primes $p\le X^{.001}$, bad-event probabilities $u_p<1$ in the uniform residue model, omit zero rates, and radius $R=X^{.01}$. For squarefree products write $u(d)=\prod_{p\mid d}u_p$, $v(d)=\prod_{p\mid d}u_p/(1-u_p)$, $G=\sum_{d\le R}v(d)$. Square the sum of simultaneous bad-event indicators for $d\le R$ with coefficients
+For clarity the two upper sieves here use only the elementary square of [B147 (B)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3f15aadcbc95f0c56894fc1a7ad870488c92946e/research/pointwise-sieve/pass-147.md) and the last paragraph of [C160 (183)](pass-160.md), **not** its conditional prime asymptotic. Take primes $p\le X^{.001}$, bad-event probabilities $u_p<1$ in the uniform residue model, omit zero rates, and radius $R=X^{.01}$. For squarefree products write $u(d)=\prod_{p\mid d}u_p$, $v(d)=\prod_{p\mid d}u_p/(1-u_p)$, $G=\sum_{d\le R}v(d)$. Square the sum of simultaneous bad-event indicators for $d\le R$ with coefficients
 $$
  \lambda_d=\frac{\mu(d)}G\prod_{p\mid d}(1-u_p)^{-1}
                \sum_{\substack{e\le R/d\\(e,d)=1}}v(e).

@@ -1,6 +1,6 @@
 # C016: The actual central box is negligible, pointwise
 
-**55/100 (+20).** C1 and C2, both active, jointly checked. This controls the central box of [B015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e352c3dc4f7ee4ed80057ff6fc8fd4ec3f5b3496/research/pointwise-sieve/pass-015.md), **not** all long terms. The parity of a central side is unrestricted.
+**55/100 (+20).** C1 and C2, both active, jointly checked. This controls the central box of [B015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/60bde9069fc6150b0e43cef957e3d965f5be724e/research/pointwise-sieve/pass-015.md), **not** all long terms. The parity of a central side is unrestricted.
 
 Use exactly $n/2<k\le n$, $p=n+k$ prime, $Q=n+k^2$, $X'=\pi(2n)-\pi(3n/2)$, $z=(X')^{1/28}$, and the squarefree $z$-rough rows $\mathcal S$. Put $V=\prod_{\ell<z}(1-b_n(\ell))$ as in B015: $b_n(\ell)$ counts roots of $(p-n)^2+n$ in unit classes modulo $\ell$ divided by $\ell-1$. Define
 $$T(n)=\sum_{k\in\mathcal S}\#\{(d,m):dm=Q,\ n/2<d,m\le 2n\}.$$

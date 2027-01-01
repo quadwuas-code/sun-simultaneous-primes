@@ -60,7 +60,7 @@ with [C329 (497)](pass-329.md)'s original signed synthesis, masks and right-hand
 
 ## Direct receipts and stop
 
-Both seats independently replayed [Council 340](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/c2cd5f071c68547cca998c7f28755bf21b4dc6dd) through [C349](pass-349.md): nine ahead, none behind; nine sole direct approved additions totaling 59,669 UTF-8 bytes and 501 LF lines, each identical at own pin, C349 pin and live branch. The starting handoff is unchanged. Remote checks only. C350's own receipt follows publication. Stop after readbacks pending separate council authorization. No 351.
+Both seats independently replayed [Council 340](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/441a464bb77156b563356bbc6185da18fd881405) through [C349](pass-349.md): nine ahead, none behind; nine sole direct approved additions totaling 59,669 UTF-8 bytes and 501 LF lines, each identical at own pin, C349 pin and live branch. The starting handoff is unchanged. Remote checks only. C350's own receipt follows publication. Stop after readbacks pending separate council authorization. No 351.
 
 | Pass | Commit | Git blob | Bytes | LF |
 | --- | --- | --- | ---: | ---: |

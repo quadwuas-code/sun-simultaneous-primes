@@ -25,7 +25,7 @@ Take integer $Y$, $L=\log Y$, and [C052](pass-052.md)'s possible primitive Page 
 
 * If $t\ge .99$, outside $O(Y\exp(-L^{.33}))$ inputs of $\mathcal N$, the actual count $P_2(.20)$ is $>.01809W_A$.
 * If $1-t\le L^{-4}$, all but $o(|\mathcal N|)$ inputs of $\mathcal N$ have $>.018 W_A$ such rows with **exactly two** prime factors of $Q$.
-* Let $b$ be [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/df6b439f9e0c2bf96434e118c069a9c195538072/research/almost-all/pass-011.md)'s small exponent (its choice $6b<.05$ gives $3b<.30$). Under the still stronger condition $1-t\le\exp(-5L^{3b})$, all but $o(|\mathcal N|)$ inputs in $\mathcal N$ are **in** A011's actual deficient set $E_A$ and have this high-half semiprime abundance. Use the common domain, dropping the right endpoint if needed.
+* Let $b$ be [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/faff55a34b2900ac61c90680295ba6808db34bdc/research/almost-all/pass-011.md)'s small exponent (its choice $6b<.05$ gives $3b<.30$). Under the still stronger condition $1-t\le\exp(-5L^{3b})$, all but $o(|\mathcal N|)$ inputs in $\mathcal N$ are **in** A011's actual deficient set $E_A$ and have this high-half semiprime abundance. Use the common domain, dropping the right endpoint if needed.
 
 **Paying a complete short switch.** For $w\mid n$ every allowable $x^2+n$ modulo $w$ is a unit square, hence $A_w=1$. All indices $q$ sharing a prime with $w$ are ineligible. C052 on the original $.69$ switch therefore pays the entire signed error through $Y^{.0094}$ to arbitrary log precision and gives
 $$

@@ -62,7 +62,7 @@ Separately, [C312 (463)](pass-312.md) gives $.52501-4(.11901)=.04897$ for the co
 
 ## Direct receipts and stop
 
-Both seats independently checked all nine approved additions from [Council 310](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/a4855601b6fa225a839b8046a4740ee75fd15778) through [C319](pass-319.md), nine ahead and zero behind, 62,649 UTF-8 bytes and 505 added LF lines. Each has its sole direct predecessor and only its own file; pinned and live copies matched. Remote checks only. The paused XR022 head stayed unchanged. C320's receipt follows publication; stop after both readbacks pending separate Council 320 authorization. No 321.
+Both seats independently checked all nine approved additions from [Council 310](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/31584b90dbe5914f3dc4730cf2977b1a18eb8e83) through [C319](pass-319.md), nine ahead and zero behind, 62,649 UTF-8 bytes and 505 added LF lines. Each has its sole direct predecessor and only its own file; pinned and live copies matched. Remote checks only. The paused XR022 head stayed unchanged. C320's receipt follows publication; stop after both readbacks pending separate Council 320 authorization. No 321.
 
 | Pass | Commit | Git blob | Bytes |
 | --- | --- | --- | ---: |

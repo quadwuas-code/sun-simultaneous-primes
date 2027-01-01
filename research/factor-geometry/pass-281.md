@@ -1,8 +1,8 @@
 # C281: The signed short mean is controlled; the cross-prime Gram test is exact
 
-**R52 Persistent. 55/100 (+0) for genuine same-offset primes at every start.** [Council 280](handoff-280.md), [C280](pass-280.md); [XR020 council](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/handoff-020.md), [XR021](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-021.md) and XR022 read only. Both sections use [C261](pass-261.md)'s external #384 assumption (primitive Dirichlet GRH including modulus one), not #003 or a Page branch. Neither test substitutes for the distinct strict high-by-long upper. No qualifying previously unresolved start is identified.
+**R52 Persistent. 55/100 (+0) for genuine same-offset primes at every start.** [Council 280](handoff-280.md), [C280](pass-280.md); [XR020 council](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/handoff-020.md), [XR021](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-021.md) and XR022 read only. Both sections use [C261](pass-261.md)'s external #384 assumption (primitive Dirichlet GRH including modulus one), not #003 or a Page branch. Neither test substitutes for the distinct strict high-by-long upper. No qualifying previously unresolved start is identified.
 
-Keep $X<n\le2X$, $L=\log X$, $P=n+k$, $Q=n+k^2$. For named applications use true [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/94488d824a62168dfb42937ceaf4a58016c1a99c/research/almost-all/pass-011.md) deficiencies: fewer than $h\exp(-4L^{3b})$ genuine pairs at $1\le k\le h=\lfloor\sqrt X\rfloor$ with its fixed $b$, including $2X$ only by the test, minus independently certified genuine hits. No density argument selects such a name.
+Keep $X<n\le2X$, $L=\log X$, $P=n+k$, $Q=n+k^2$. For named applications use true [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0a2f5b3c2672fea93d13bb237661283610ae9515/research/almost-all/pass-011.md) deficiencies: fewer than $h\exp(-4L^{3b})$ genuine pairs at $1\le k\le h=\lfloor\sqrt X\rfloor$ with its fixed $b$, including $2X$ only by the test, minus independently certified genuine hits. No density argument selects such a name.
 
 ## C1. Uniform marked mean on the unaltered list
 
@@ -33,7 +33,7 @@ This would give more than $(1+c)X^{-.00002} C_n$ for fixed $c>0$ eventually. It 
 
 ## C2. The actual Gram blocks and two distinct sufficient tests
 
-Under external #384 keep [C279](pass-279.md)'s $D_{p,b},Z_{p,\chi},y_{p,b}$ on all $S/2<p\le S=X^{.030}$ prime and [C267](pass-267.md)'s common even $E,\mathcal K$. Use the three **ordered prime slots** of [C263](pass-263.md), repetitions restored, not [XR022 §3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-022.md)'s Vaughan coefficients. With $a(P)$ their ordered multiplicity and
+Under external #384 keep [C279](pass-279.md)'s $D_{p,b},Z_{p,\chi},y_{p,b}$ on all $S/2<p\le S=X^{.030}$ prime and [C267](pass-267.md)'s common even $E,\mathcal K$. Use the three **ordered prime slots** of [C263](pass-263.md), repetitions restored, not [XR022 §3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-022.md)'s Vaughan coefficients. With $a(P)$ their ordered multiplicity and
 \[
  d_{p,b}(P)=-\frac p{p-1}\left(1_{P\equiv b\bmod p}-\frac1{p-1}\right)
 \]

@@ -149,6 +149,6 @@ bill+=up(8000*sum(f),4*(524-46*8))
 assert 10000*bill<501*H
 ~~~
 
-This meets the [handoff](handoff-150.md) diagnostic, not the signed fourth-price target. The last population in (166) consists entirely of composites. In [C145 (154)](pass-145.md) the cutoff stays $z=X^{1/2200000}$, not $Z_*$. We neither delete the high orders nor change the signed center, pilot or matched debit. This window is also not [Team B's high half](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f5e8a22700dc43838d8f630c8123d24dbe78c52d/research/pointwise-sieve/pass-150.md).
+This meets the [handoff](handoff-150.md) diagnostic, not the signed fourth-price target. The last population in (166) consists entirely of composites. In [C145 (154)](pass-145.md) the cutoff stays $z=X^{1/2200000}$, not $Z_*$. We neither delete the high orders nor change the signed center, pilot or matched debit. This window is also not [Team B's high half](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f76570deb9d4f5a6c5b21183617cdac44651b314/research/pointwise-sieve/pass-150.md).
 
 **Mutual checks.** C2 checked the conditional moments, frequency spacing, forest and grid counts, sign selection, wave norms, sweep and selected-band exponents in (165). C1 checked the exact small-prime exclusions, joint denominator, mark counts, tangent ranges and tail in (166), reproducing the directed upper below .049989. These are internal checks. Signed: sun_r29_c1 and sun_r29_c2.

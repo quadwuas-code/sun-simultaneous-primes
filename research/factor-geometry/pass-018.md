@@ -1,8 +1,8 @@
 # C018: Gross adverse prime-side losses outweigh the size of the unmarked sample
 
-**55/100 (+0).** C2 gives a lower bound for the adverse prime-side contribution; C1 localizes both sides of the compensation in the same range of products. Jointly checked. We now see costs on the actual [B015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e352c3dc4f7ee4ed80057ff6fc8fd4ec3f5b3496/research/pointwise-sieve/pass-015.md) rows that are invisible one dyadic interval at a time. This is **not** a positive simultaneous-prime lower bound.
+**55/100 (+0).** C2 gives a lower bound for the adverse prime-side contribution; C1 localizes both sides of the compensation in the same range of products. Jointly checked. We now see costs on the actual [B015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/60bde9069fc6150b0e43cef957e3d965f5be724e/research/pointwise-sieve/pass-015.md) rows that are invisible one dyadic interval at a time. This is **not** a positive simultaneous-prime lower bound.
 
-Keep [C017](pass-017.md) notation, $D=z^{1.3}$, $W=X'V$. Let $\mathcal U\subset\mathcal S$ be the **unmarked** rows (no prime factor $\le D$), $U=|\mathcal U|$, $P$ the high-half prime-pair count. These claims hold for every sufficiently large square, and for all $n\in[Y,2Y]$ outside $O(\log Y)$ exceptional squarefree kernels as in [B017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/60e44503a5ad2762b14db6ac9a78f60fc8a6b90c/research/pointwise-sieve/pass-017.md). We do not make these numerical claims on arbitrary exceptional kernels.
+Keep [C017](pass-017.md) notation, $D=z^{1.3}$, $W=X'V$. Let $\mathcal U\subset\mathcal S$ be the **unmarked** rows (no prime factor $\le D$), $U=|\mathcal U|$, $P$ the high-half prime-pair count. These claims hold for every sufficiently large square, and for all $n\in[Y,2Y]$ outside $O(\log Y)$ exceptional squarefree kernels as in [B017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/84ab9250704be83b140ebd689d7c8cd7ba07b0f2/research/pointwise-sieve/pass-017.md). We do not make these numerical claims on arbitrary exceptional kernels.
 
 For $k\in\mathcal U$ pair each $1<d<m$, $dm=Q$. By B015,
 $$c_Q(d)=w_Q(d)+w_Q(m)=\mu(d)\left(1-(1-\mu(Q))\frac{\log d}{\log Q}\right).$$
@@ -22,7 +22,7 @@ For completeness use B015's block upper and lower sieve through $D$, blocks $(D^
 $$1.3\left(h+1+\sum_j h_j b^{-j}\right).$$
 The correction sum relative to the upper main term has limsup at most
 $$\sum_j b\,\frac{(\log b)^{h_j+1}}{(h_j+1)!},$$
-by the same finite-block limits and uniform factorial tail as B017. Each modulus has a unique marked prime above $D$ and distinct block support below it. Thus the weighted Bombieri–Vinogradov estimate of [B013](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/60e44503a5ad2762b14db6ac9a78f60fc8a6b90c/research/pointwise-sieve/pass-013.md) pays the errors, since every exponent below is less than $13.82<.495\cdot28$. Removing nonsquarefree rows costs $o(W)$ by B015 and the bounded factor count. This tracks incidences, not distinct $k$.
+by the same finite-block limits and uniform factorial tail as B017. Each modulus has a unique marked prime above $D$ and distinct block support below it. Thus the weighted Bombieri–Vinogradov estimate of [B013](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/84ab9250704be83b140ebd689d7c8cd7ba07b0f2/research/pointwise-sieve/pass-013.md) pays the errors, since every exponent below is less than $13.82<.495\cdot28$. Removing nonsquarefree rows costs $o(W)$ by B015 and the bounded factor count. This tracks incidences, not distinct $k$.
 
 For $d=t$, $-c_Q(t)\ge1-2\log t/\log Q=1-(2.6/56)\log_D t+o(1)$ uniformly. Thus for any upper bound $\Delta$ on the indicated correction sum,
 $$

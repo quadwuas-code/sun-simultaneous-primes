@@ -8,7 +8,7 @@ have $>.0005 X'V(n^{.19})$ genuine forward P2 rows: $n/2<k\le n$, $p=n+k$ prime,
 
 ## The two prices and where a real zero can enter
 
-Keep [B036](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ebfbb2eb96c463b08d9b9e4420e2f9e4e58e87b3/research/pointwise-sieve/pass-036.md)'s two bins and thresholds $c=.19$, $y=.697$. Use C039's $J_b,U_b$ and
+Keep [B036](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e8154286c5ce4f96a253f765000d980693fedb55/research/pointwise-sieve/pass-036.md)'s two bins and thresholds $c=.19$, $y=.697$. Use C039's $J_b,U_b$ and
 $$
  Z_b=\frac{3Y^2}{4b\log Y}\bar V(Y^c)\frac{J_b}{U_b}.
 $$
@@ -59,7 +59,7 @@ where $\chi_s$ denotes the Legendre symbol. For the second line count $(v-k)(v+k
 
 ### An exact small-prime filter
 
-In each bin pre-sieve $p$ by the primes $2<s\le z_0=(\log Y)^{.30}$ not dividing $b$, using exact inclusion-exclusion. Let $W$ be their product. On the remaining positive-density primes outside $b$ use [B004](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ebfbb2eb96c463b08d9b9e4420e2f9e4e58e87b3/research/pointwise-sieve/pass-004.md)'s Selberg square with radius and cutoff $R_i=(Y^{D_i}/W)^{1/2}$. The combined coefficients $\xi_d$ have $(d,b)=1$, $d\le Y^{D_i}$ and are divisor-bounded; the weight is nonnegative and one on the required prime rows. Since $\log W=o(\log Y)$ and omitting the primes of $bW$ changes the expected scaled log by $o(1)$, the B036 normalizer bound still gives
+In each bin pre-sieve $p$ by the primes $2<s\le z_0=(\log Y)^{.30}$ not dividing $b$, using exact inclusion-exclusion. Let $W$ be their product. On the remaining positive-density primes outside $b$ use [B004](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e8154286c5ce4f96a253f765000d980693fedb55/research/pointwise-sieve/pass-004.md)'s Selberg square with radius and cutoff $R_i=(Y^{D_i}/W)^{1/2}$. The combined coefficients $\xi_d$ have $(d,b)=1$, $d\le Y^{D_i}$ and are divisor-bounded; the weight is nonnegative and one on the required prime rows. Since $\log W=o(\log Y)$ and omitting the primes of $bW$ changes the expected scaled log by $o(1)$, the B036 normalizer bound still gives
 $$
  \mathcal M_i=\sum_d \xi_d\bar g(d)
  \le (1/.56145+o(1))\bar V(Y^{D_i/2})/U_b .

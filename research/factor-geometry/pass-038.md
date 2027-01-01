@@ -4,7 +4,7 @@
 $$Y<n\le Y+Y^{.97}$$
 have $\gg X'V(n^{.19})$ rows with $n/2<k\le n$, $p=n+k$ **prime**, and $Q=k^2+n$ **squarefree with at most two prime factors**, each at least $n^{.19}$. Constants are absolute; no effective starting point is claimed. This does not say **every** $n$ works, or that $Q$ is prime.
 
-Use [C037](pass-037.md)'s notation and [B036](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ebfbb2eb96c463b08d9b9e4420e2f9e4e58e87b3/research/pointwise-sieve/pass-036.md)'s matched price. We keep the integer-triple switching and the actual prime-$p$ lower separate until the end.
+Use [C037](pass-037.md)'s notation and [B036](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e8154286c5ce4f96a253f765000d980693fedb55/research/pointwise-sieve/pass-036.md)'s matched price. We keep the integer-triple switching and the actual prime-$p$ lower separate until the end.
 
 ## C1. A complete conic average after binning
 
@@ -81,7 +81,7 @@ Write $Z=YN\bar V(Y^c)/(2\log Y)$, and let $P$ be the B036 count of genuine prim
 
 For the actual-prime side replace level $.998$ by $\theta=.984$. In [C033](pass-033.md) take $\theta'=.9845$, $\epsilon=.0005$; the exceptional count is $O(Y^{.9695})$, not the weaker bound from C031. The ordinary-test exceptional kernels cost $O(\sqrt Y\log Y)$ integers globally. Either cost times the trivial per-input bound $O(Y)$ is $o(Z)$. Thus B036's credit with the same $n$-dependent cuts is available after summation. The enlarged switched population uses $Y$-cuts, valid for the **upper** debit.
 
-For reproduction with [B032](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ebfbb2eb96c463b08d9b9e4420e2f9e4e58e87b3/research/pointwise-sieve/pass-032.md)'s 32-round arrays and 10,000 equal cells $[l,r]$ on $[c,y]$:
+For reproduction with [B032](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e8154286c5ce4f96a253f765000d980693fedb55/research/pointwise-sieve/pass-032.md)'s 32-round arrays and 10,000 equal cells $[l,r]$ on $[c,y]$:
 $$
  1-H_{5178}=.99890325916\ldots,\qquad
  \sum\frac{r-l}{2l}(1+U_{\lfloor1000(.984-r)/c\rfloor})=.82796468182\ldots .
