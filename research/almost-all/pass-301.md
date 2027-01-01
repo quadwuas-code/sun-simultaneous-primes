@@ -1,6 +1,6 @@
 # A301: A paid small-factor composite return and legal centering on true native edges
 
-**R54 Persistent. A 50/100 (+0) on genuine same-offset primes at every start.** [Council 300](handoff-300.md), [A300](pass-300.md). Two distinct classical tests. The strict high-by-long masks, reverse tests and other carriers of [XR020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-020.md)–[XR022](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-022.md) do not supply either comparison. No newly certified start.
+**R54 Persistent. A 50/100 (+0) on genuine same-offset primes at every start.** [Council 300](handoff-300.md), [A300](pass-300.md). Two distinct classical tests. The strict high-by-long masks, reverse tests and other carriers of [XR020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-020.md)–[XR022](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-022.md) do not supply either comparison. No newly certified start.
 
 ## A1. The small-factor part of the genuine composite return is negligible, with both signs
 

@@ -42,16 +42,16 @@ This is a positive short-interval bound on the **actual** linear-prime-weighted 
 
 ### Take the absolute envelope before restricting the offset interval
 
-In [B121](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve/pass-121.md) retain the completed polynomial $V_{\rm mod}$ and its nonnegative gap $E_0\ge|V_{\rm mod}-J_{\rm full}|$, where $J_{\rm full}=1_{P^-(Q)>z}/v_z$. On any pattern $Y_{\rm mod}=V_{\rm mod}+2E_0$ is nonnegative and dominates **both** $|V_{\rm mod}|$ and $J_{\rm full}$. The second copy of $E_0$ matters when $V_{\rm mod}<0$. Its complete mean on linear units is at most $(1+3\cdot10^{-90})S_z(n)$ by B121's relative error. Here $G_z(n)=v_zS_z(n)$.
+In [B121](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve/pass-121.md) retain the completed polynomial $V_{\rm mod}$ and its nonnegative gap $E_0\ge|V_{\rm mod}-J_{\rm full}|$, where $J_{\rm full}=1_{P^-(Q)>z}/v_z$. On any pattern $Y_{\rm mod}=V_{\rm mod}+2E_0$ is nonnegative and dominates **both** $|V_{\rm mod}|$ and $J_{\rm full}$. The second copy of $E_0$ matters when $V_{\rm mod}<0$. Its complete mean on linear units is at most $(1+3\cdot10^{-90})S_z(n)$ by B121's relative error. Here $G_z(n)=v_zS_z(n)$.
 
-As in B121 substitute the pattern $p\mid Q,\ p\nmid P$ in place of $p\mid Q$ in the whole polynomial, not just its error. On actual prime $P$ there is no change. Multiply by the nonnegative [C080 (17)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry/pass-080.md) even block upper for the events $p\mid P$ at $z$. Call the product $F_n(k)$. It is nonnegative on all integer offsets. The B121 conditional pattern bound gives $\mathbb E_{\rm CRT}F_n\le 2(1+3\cdot10^{-90})G_z(n)$: conditioned on each full pattern the linear upper mean is at most twice its exact survival, and the simultaneous survival has probability $v_z$ before the average over linear units. The cutoff exponent and the exact $w$-unit factor are those of B121; no full primorial is used in an interval count.
+As in B121 substitute the pattern $p\mid Q,\ p\nmid P$ in place of $p\mid Q$ in the whole polynomial, not just its error. On actual prime $P$ there is no change. Multiply by the nonnegative [C080 (17)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry/pass-080.md) even block upper for the events $p\mid P$ at $z$. Call the product $F_n(k)$. It is nonnegative on all integer offsets. The B121 conditional pattern bound gives $\mathbb E_{\rm CRT}F_n\le 2(1+3\cdot10^{-90})G_z(n)$: conditioned on each full pattern the linear upper mean is at most twice its exact survival, and the simultaneous survival has probability $v_z$ before the average over linear units. The cutoff exponent and the exact $w$-unit factor are those of B121; no full primorial is used in an interval count.
 
 On the physical support the multiplier of $V_{\rm mod}$ in $P^*$ is bounded by an absolute constant, including severe suppression. On the $w$ units pair the real factor with $D$ first to get one; the other waves cost at most $10^{-12}\eta_zD\le10^{-12}$. The model is zero on the nonunits in this branch, and in the ordinary branch the unpaired absolute wave budget is bounded. Thus $|m_k|\ll 1_V(k)F_n(k)$. B121's product expansion for $F_n$ has index supports $z^{449}$ and $z^{210}$ with subpower coefficient loss. On **any** integer interval $J$ each term's sum differs from $|J|$ times its complete mean by at most one period, at most the product of its two indices. Summing gives $O(z^{1318+o(1)})$. Apply this to $J=I\cap V$:
 $$
  \sum_{k\in I}|m_k|\ll |J|G_z(n)+z^{1318+o(1)}
                   \ll H G_z(n)\ll H A_n/N .
 $$
-The second inequality uses $1318/2200000<.000600$ and the original $G_z(n)\gg L^{-2}$. For the last, [C085](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry/pass-085.md) in B121 gives $A_n\gg N G_z(n)/(Lv_z)$, and $Lv_z$ is bounded by a fixed constant. This proves (252.2). The ambient $n$ is never averaged or shifted.
+The second inequality uses $1318/2200000<.000600$ and the original $G_z(n)\gg L^{-2}$. For the last, [C085](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry/pass-085.md) in B121 gives $A_n\gg N G_z(n)/(Lv_z)$, and $Lv_z$ is bounded by a fixed constant. This proves (252.2). The ambient $n$ is never averaged or shifted.
 
 ### Isolate the actual sign obligations
 
@@ -59,7 +59,7 @@ In the $T_{uv}$ notation of A251, hold the actual prime-weighted site fixed. The
 $$
  |T_{mb}|+|T_{bm}|\ll \frac{A_n}{N}\sum_k b_k.                        \tag{252.3}
 $$
-For an actual smaller strict row of [XR022 section 4](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-022.md),
+For an actual smaller strict row of [XR022 section 4](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-022.md),
 $$
  \sum_k b_k\le c_0\log L\,C_n\le c_0 v_z\log L\,A_n .
 $$

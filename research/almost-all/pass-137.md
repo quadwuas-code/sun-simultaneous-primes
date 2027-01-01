@@ -65,7 +65,7 @@ for z,k in ((9000,7),(8400,8)):
 
 ## A2. Transfer the two hard brackets through the twisted square model
 
-In the exact last block of [A136](pass-136.md), use either of its $b_\Lambda$, $R_*=Y^{\eta/100}$, $e(t)=\exp(2\pi i t)$ and $\xi$ rational of reduced denominator $w=X^{o(1)}$. Let $\phi(k^2/Y)$ be supported on that block for $k>0$, smooth with fixed-power logarithmic derivative costs as in [B135](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/1ff4ebd7f03f03274587599a11cb7cefe9cf3603/research/pointwise-sieve/pass-135.md). For $|\gamma_n|\le1$ on $X<n\le2X$ we get B135 (A1):
+In the exact last block of [A136](pass-136.md), use either of its $b_\Lambda$, $R_*=Y^{\eta/100}$, $e(t)=\exp(2\pi i t)$ and $\xi$ rational of reduced denominator $w=X^{o(1)}$. Let $\phi(k^2/Y)$ be supported on that block for $k>0$, smooth with fixed-power logarithmic derivative costs as in [B135](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2e9175b483a6b4842f6e8b26d5fa5563f782279d/research/pointwise-sieve/pass-135.md). For $|\gamma_n|\le1$ on $X<n\le2X$ we get B135 (A1):
 $$
  \sum_{n,k\ge1}\gamma_n\phi(k^2/Y)e(\xi k)b_\Lambda(n+k^2)
  =\sum_{n,s}\gamma_n W(s)b_\Lambda(s)

@@ -30,8 +30,8 @@ Sufficient: $\limsup \mathcal E_3/U\le .167$, or $\limsup A_3/U\le1.14\mathcal V
 
 B1 chaired. Order **C, B, A**. Every proposed estimate must say whether it has signal on [A011](pass-011.md)'s actual short-offset deficient set $E$, or only on a pooled or fixed-kernel family. A's current results are fixed-kernel only, with no guaranteed control on $E$.
 
-1. [C050](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a0d19d6d515fe7a8572936903377314df5f74bdf/research/factor-geometry/pass-050.md): C1 seek the $.69$ cut's $.010 W_A$ signed-tail ceiling from $Y^{.0094}$ to $n^{.4}$. C2 test the distinct necessary $>9.53\zeta$ failure enrichment, matching admissible classes if useful.
-2. [B050](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/de515c35b5847996b234070aaaf3fdc15d84bb64/research/pointwise-sieve/pass-050.md): B1 test signed $\mu(p)$ cancellation against actual reverse two-factor mass with $Q$ prime; separate the strict $>-1$ gate. B2 pursue weighted additive projection in $n$ including $E$, with errors scaled to the target, not only periodic tests.
+1. [C050](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/5edcf2a220c95d10fd710f2ed7c3fca3806077f8/research/factor-geometry/pass-050.md): C1 seek the $.69$ cut's $.010 W_A$ signed-tail ceiling from $Y^{.0094}$ to $n^{.4}$. C2 test the distinct necessary $>9.53\zeta$ failure enrichment, matching admissible classes if useful.
+2. [B050](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/01de5c86ee733868872b18c27b1ce96c353399d7/research/pointwise-sieve/pass-050.md): B1 test signed $\mu(p)$ cancellation against actual reverse two-factor mass with $Q$ prime; separate the strict $>-1$ gate. B2 pursue weighted additive projection in $n$ including $E$, with errors scaled to the target, not only periodic tests.
 3. A1 and A2 as above. Do not infer B/C overlap, a common offset or a result for every input.
 
 Both A seats approved this handoff and stopped at 050 without starting another research pass.

@@ -96,7 +96,7 @@ assert q-F('.006')*8>F('5.388')
 
 ## A2. A larger Type II range by crossing the *same* lattice
 
-Keep $L=\log X$, $P=n+k$, $Q=n+k^2$, $X<n\le2X$, any interval $J\subset[X/3,3X]$, any one-bounded start mask $f$, and any odd $c\bmod8$. Use the genuine prime minus wheel $g(P)=1_{P\equiv c\bmod8}(\Theta(P)-C_z(P))$ of [B134](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/1ff4ebd7f03f03274587599a11cb7cefe9cf3603/research/pointwise-sieve/pass-134.md). For any fixed $\epsilon>0$, fixed divisor-power bounds on both coefficient sequences, and every fixed $A>0$ we obtain
+Keep $L=\log X$, $P=n+k$, $Q=n+k^2$, $X<n\le2X$, any interval $J\subset[X/3,3X]$, any one-bounded start mask $f$, and any odd $c\bmod8$. Use the genuine prime minus wheel $g(P)=1_{P\equiv c\bmod8}(\Theta(P)-C_z(P))$ of [B134](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2e9175b483a6b4842f6e8b26d5fa5563f782279d/research/pointwise-sieve/pass-134.md). For any fixed $\epsilon>0$, fixed divisor-power bounds on both coefficient sequences, and every fixed $A>0$ we obtain
 $$
  \boxed{\quad
  \left|\sum_n f(n)\sum_{k\in J} g(P)
@@ -109,7 +109,7 @@ The constant can also depend on the coefficient bounds. This extends B134's $X^{
 
 ### Use all allowable second shifts
 
-We give the changes to [B132](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/1ff4ebd7f03f03274587599a11cb7cefe9cf3603/research/pointwise-sieve/pass-132.md) and [B133](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/1ff4ebd7f03f03274587599a11cb7cefe9cf3603/research/pointwise-sieve/pass-133.md). As in B132 assume a large correlation (normalized size at least $L^{-O(1)}$), truncating divisor powers and normalizing $g$ to be one-bounded. Cauchy on the cofactor gives a large normalized correlation on many pairs of divisor indices $p,q\sim D$ (not necessarily primes), with
+We give the changes to [B132](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2e9175b483a6b4842f6e8b26d5fa5563f782279d/research/pointwise-sieve/pass-132.md) and [B133](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2e9175b483a6b4842f6e8b26d5fa5563f782279d/research/pointwise-sieve/pass-133.md). As in B132 assume a large correlation (normalized size at least $L^{-O(1)}$), truncating divisor powers and normalizing $g$ to be one-bounded. Cauchy on the cofactor gives a large normalized correlation on many pairs of divisor indices $p,q\sim D$ (not necessarily primes), with
 $$
  M=X/D,\quad n_1=pm-k^2,\quad n_2=qm-l^2,\quad
  \theta=\sqrt{q/p},\qquad t=\sqrt{pq}.

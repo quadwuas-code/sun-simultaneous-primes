@@ -57,7 +57,7 @@ $$
  \sum_{t,a}|A_i(a/t)|^2
  \ll N_i^{-1}\sum_{l\in i}W(l)^2\le X^{o(1)}\delta_i .
 $$
-The small amplitudes cost at most $2X^{-\gamma}\sum_t1/t$ after dividing out $N_i$. The large ones cost $\le 2X^{-\gamma}\sum_{t,a}|A_i(a/t)|^2/\delta_i$; omit empty groups. Since $\sum_iN_i\ll \#E\,HM X^{o(1)}$, both are $o(D)$. As in [B310](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/fcf433a6888a2bf18cc9a600efabad54d911b98f/research/pointwise-sieve/pass-310.md), the actual coefficient size matters; no bound or physical population is transferred.
+The small amplitudes cost at most $2X^{-\gamma}\sum_t1/t$ after dividing out $N_i$. The large ones cost $\le 2X^{-\gamma}\sum_{t,a}|A_i(a/t)|^2/\delta_i$; omit empty groups. Since $\sum_iN_i\ll \#E\,HM X^{o(1)}$, both are $o(D)$. As in [B310](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a708e0de3981ec5b83850fb88ce933184995e445/research/pointwise-sieve/pass-310.md), the actual coefficient size matters; no bound or physical population is transferred.
 
 If the second term is $\gg D$ positively, the number $m_i$ of **positive real contributions** retained in each group must satisfy
 $$

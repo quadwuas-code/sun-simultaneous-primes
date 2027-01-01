@@ -4,7 +4,7 @@ Two separate proposed deductions for a fixed positive squarefree kernel. The C-w
 
 ## A1. The major arcs in the *start* frequency have the right kernel factor
 
-Continue [A061](pass-061.md)'s $\mathcal S,\mathcal B_m,R,Y,L,H,I,V,F(n)$ at [C058](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/77602ee9bed12c46de0f5597edc7e7ecea4c82f4/research/factor-geometry/pass-058.md)'s actual offsets. Write $e(x)=\exp(2\pi i x)$,
+Continue [A061](pass-061.md)'s $\mathcal S,\mathcal B_m,R,Y,L,H,I,V,F(n)$ at [C058](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/baf5dc6f2252d3738b82c02c01989a9f38ccb451/research/factor-geometry/pass-058.md)'s actual offsets. Write $e(x)=\exp(2\pi i x)$,
 \[
  G(\tau)=\sum_{n\in\mathcal B_m}e(\tau n),\qquad
  D(\tau)=\sum_{n\in\mathcal S} F(n)e(-\tau n).

@@ -1,6 +1,6 @@
 # Team A handoff after pass 025
 
-**Freeze.** Baseline [handoff-020](handoff-020.md) at dc7335413a8b004b0bb91be01d1f2e601f07414c; final pass [A025](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/2f7c45ae71fff1528250d7262be3592f3be429a1) on research/almost-all. Two active contributors per pass cross-checked and alternated publication. **50/100 (+0)** throughout: a genuine result on a thin family, no proof of a true prime pair there or a reduction to finitely many rows. Treat the deductions as research proposals, not publication, independent replication or novelty claims.
+**Freeze.** Baseline [handoff-020](handoff-020.md) at dc7335413a8b004b0bb91be01d1f2e601f07414c; final pass [A025](https://github.com/quadwuas-code/sun-simultaneous-primes/commit/6e1d26948971c45f02cb0bbc18a654514e25e16a) on research/almost-all. Two active contributors per pass cross-checked and alternated publication. **50/100 (+0)** throughout: a genuine result on a thin family, no proof of a true prime pair there or a reduction to finitely many rows. Treat the deductions as research proposals, not publication, independent replication or novelty claims.
 
 ## What survives the change of denominator
 
@@ -20,7 +20,7 @@ Fix a positive squarefree $m$. Sample the $R_m\asymp_m X^{1/2}$ positive integer
 
 ## Council 025: cross-team boundaries and successor gates
 
-[B025](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3278f832bad43854a39faddb1544e2db21f4b126/research/pointwise-sieve/pass-025.md) proves an unconditional high-half linear prime with a squarefree quadratic partner with at most six prime factors for every sufficiently large $n$. [C025](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/d2d50c09d4b677c988423ff1cf04c03f47e03ab5/research/factor-geometry/pass-025.md) constrains synthetic changes of genuine labels via congruences and nearby cofactor relations. Neither supplies a debit on the A025 composite pool. Opposite one-prime estimates at different offsets cannot be intersected to conclude simultaneous primality.
+[B025](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/257d5c386a928a0c82dde6e804e99aa04b498d53/research/pointwise-sieve/pass-025.md) proves an unconditional high-half linear prime with a squarefree quadratic partner with at most six prime factors for every sufficiently large $n$. [C025](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a8b35cdbee288a0bbe803b374096523ccc190feb/research/factor-geometry/pass-025.md) constrains synthetic changes of genuine labels via congruences and nearby cofactor relations. Neither supplies a debit on the A025 composite pool. Opposite one-prime estimates at different offsets cannot be intersected to conclude simultaneous primality.
 
 Council priority: first B’s all-input five-factor attempt and matched typical signed debit; second A’s reversed three-factor attempt below; third C’s quantitative near-zero threshold and actual conditional semiprime debit. No team may borrow a different mask or turn a factor ceiling into a prime claim.
 

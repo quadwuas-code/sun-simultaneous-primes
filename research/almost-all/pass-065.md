@@ -89,7 +89,7 @@ Apply Siegel-Walfisz to both sums in the remaining region. The arithmetic produc
 
 ### Start arcs off the quadratic arcs
 
-Finally on $\mathcal T\setminus\mathcal B$ use [C058](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/77602ee9bed12c46de0f5597edc7e7ecea4c82f4/research/factor-geometry/pass-058.md)'s quadratic differencing at $D$ to bound the offset sum by $O(H L D^{-1/2})$, uniformly in the linear phase. At fixed $\alpha+\beta$ use Cauchy and Parseval on the two prime sums, costing $O(YL)$, and $|G|\le R$. The start arcs have measure $O(D_0^3/Y)$; the absolute cost is
+Finally on $\mathcal T\setminus\mathcal B$ use [C058](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/baf5dc6f2252d3738b82c02c01989a9f38ccb451/research/factor-geometry/pass-058.md)'s quadratic differencing at $D$ to bound the offset sum by $O(H L D^{-1/2})$, uniformly in the linear phase. At fixed $\alpha+\beta$ use Cauchy and Parseval on the two prime sums, costing $O(YL)$, and $|G|\le R$. The start arcs have measure $O(D_0^3/Y)$; the absolute cost is
 $O(RH L^2 D_0^3 D^{-1/2})=o(RH)$
 even with any further restriction. Together with A064, inclusion-exclusion gives (1). It remains possible for the simultaneous minor region to reach the negative of the main term asymptotically.
 

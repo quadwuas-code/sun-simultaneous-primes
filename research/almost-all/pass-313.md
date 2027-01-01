@@ -26,7 +26,7 @@ The first sum retains the actual centered product on each site, **including miss
 
 The signed complete main is negligible by [A308](pass-308.md)'s uniform harmonic bound at both ends of each nonempty $d$ interval, also after the eight prefix cuts from $A_{Z/d}(E)$. The complete mass of the other labels including all $v$ and the roughness labels is $\ell^{O(1)}$. The absolute first omitted term costs any log saving by the factorial with prime mass $O(\log\ell)$, even against the crude $L^{O(1)}$ divisor mass. To restore squarefreeness, the absolute physical multiplicity is $\ll\ell^{O(1)}(1+\omega(x))^7 2^{\omega(x)}$ since $v$ and $d$ use disjoint slots. The [A280](pass-280.md) smallest-third moment with an enlarged fixed divisor power and its rough square count therefore suffice by Cauchy. This proves (313.1).
 
-As in [B310](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/fcf433a6888a2bf18cc9a600efabad54d911b98f/research/pointwise-sieve/pass-310.md), paying lower modes does not give the remaining signed price. No B modulus depth or sector expenditure transfers. The joint $.0208M_n$ test, other caps and every-start conclusion remain open.
+As in [B310](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a708e0de3981ec5b83850fb88ce933184995e445/research/pointwise-sieve/pass-310.md), paying lower modes does not give the remaining signed price. No B modulus depth or sector expenditure transfers. The joint $.0208M_n$ test, other caps and every-start conclusion remain open.
 
 ## A2. A favorable moving-prime terminal center even on old exceptional kernels
 

@@ -45,7 +45,7 @@ Only boundedly many terms occur per site, since $N(z)\ll Y$ and $\tau$ is fixed.
 
 ## A2. A localized linear-prime estimate beyond the old square-length constraint
 
-**Cross-reference to A147.** The two long differences, stationary slot, eight-index concatenation and reversed gcd conditioning already occur in [C122 (108)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c9aacee47a4424f7d1157f97e130568bf595f405/research/factor-geometry/pass-122.md) at the fixed $.52501$ window. [A147](pass-147.md) generalizes that argument to independent $H,K,N$, including $K^2<N$, and a stretched error retaining the exceptional model. It is not a claim that the differencing order is new.
+**Cross-reference to A147.** The two long differences, stationary slot, eight-index concatenation and reversed gcd conditioning already occur in [C122 (108)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ceef1c6958b7ce662462717a598eba1a3debd7ce/research/factor-geometry/pass-122.md) at the fixed $.52501$ window. [A147](pass-147.md) generalizes that argument to independent $H,K,N$, including $K^2<N$, and a stretched error retaining the exceptional model. It is not a claim that the differencing order is new.
 
 Write $L=\log X$, $\mathcal N\subset(X,2X]$ an interval of $N$ integers, $h\le X$ a positive integer, $b\in[0,2X]$ integral. We establish the two inputs below under either condition:
 $$

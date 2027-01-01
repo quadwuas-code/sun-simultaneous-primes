@@ -1,6 +1,6 @@
 # A384: The capped all-P model is paid; the full candidate core has an exact divisor return
 
-**R62 Persistent. 50/100 (+0).** The actual same-offset signed C134 fee at each original admitted start is still open, as are the strict high-by-long comparison and every-start conjecture. Both analytic translations below use external #384, not #003. Keep the all-$P$ and candidate supports separate. See [A381](pass-381.md), [A383](pass-383.md), [XR018 §3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-018.md), and [C152's fixed-margin bounds](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b6c9fcef069a6019651c05d2ca835fa4988e3933/research/factor-geometry/pass-152.md).
+**R62 Persistent. 50/100 (+0).** The actual same-offset signed C134 fee at each original admitted start is still open, as are the strict high-by-long comparison and every-start conjecture. Both analytic translations below use external #384, not #003. Keep the all-$P$ and candidate supports separate. See [A381](pass-381.md), [A383](pass-383.md), [XR018 §3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-018.md), and [C152's fixed-margin bounds](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/bd4fd782911ccfa468e74612ff169dc243ed1065/research/factor-geometry/pass-152.md).
 
 ## A1. Pay the sharp finite smooth Euler model, leaving the actual high discrepancy
 

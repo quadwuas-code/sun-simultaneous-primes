@@ -6,13 +6,13 @@
 
 Keep the **true** C071 short carrier $R_{\{n\}}$, its nonnegative $W$, $V_s=(H_s/2,H_s]$, $I=\int W\asymp H_s$, and output plateau $v\Theta$. There is no squarefree-kernel predicate. Let
 $$ D=D_+,\qquad R=\exp(L/(\log L)^2),\qquad \sigma=1/\log R. $$
-Use the [B063](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve/pass-063.md) denominator weights $\lambda_R(q)=q^{-\sigma}B(R/q)/B(R)$ at **every** reduced center $q\le R$, with the original smooth common width $D/X$. Here $B(x)=\sum_{u\le x}b(u)$ and $b$ is B063's completely multiplicative positive majorant. Call the resulting multiplier $\Pi_{\lambda,R;D}$. Eventually $R<X^{.00001}$, but $R$ exceeds every fixed stretched-exponential cutoff $\exp(L^\alpha)$ with $\alpha<1$. This is a downward-weighted short taper, not the full projection of A253 or either alternative in A254/A255.
+Use the [B063](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve/pass-063.md) denominator weights $\lambda_R(q)=q^{-\sigma}B(R/q)/B(R)$ at **every** reduced center $q\le R$, with the original smooth common width $D/X$. Here $B(x)=\sum_{u\le x}b(u)$ and $b$ is B063's completely multiplicative positive majorant. Call the resulting multiplier $\Pi_{\lambda,R;D}$. Eventually $R<X^{.00001}$, but $R$ exceeds every fixed stretched-exponential cutoff $\exp(L^\alpha)$ with $\alpha<1$. This is a downward-weighted short taper, not the full projection of A253 or either alternative in A254/A255.
 
 Use the actual primitive discarded condition
 $$ \frac1{|V_s|}\int_{V_s}
      \sum_{\substack{\xi\ {\rm primitive}\\\operatorname{cond}\xi\le R}}
            |Z_\xi(n,t)|^2\,dt\ \le X^{-.00004}, $$
-with the [C074](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry/pass-074.md) height $X^{.51}$ and distance cutoff $.00016$. As in A255's primitive mean proof, the joint Montgomery--Huxley density costs $X^{-.000124+o(1)}$ after the two-height calculation, since $R=X^{o(1)}$ and the same $(2.401)(.51+o(1))$ exponent applies. Apply Markov on the full shell with $t$ fixed before integration. At most $O(X^{1-.000084+o(1)})$ starts fail this sufficient predicate, with no additional phase, kernel or exceptional-zero deletion. On every actual row satisfying it,
+with the [C074](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry/pass-074.md) height $X^{.51}$ and distance cutoff $.00016$. As in A255's primitive mean proof, the joint Montgomery--Huxley density costs $X^{-.000124+o(1)}$ after the two-height calculation, since $R=X^{o(1)}$ and the same $(2.401)(.51+o(1))$ exponent applies. Apply Markov on the full shell with $t$ fixed before integration. At most $O(X^{1-.000084+o(1)})$ starts fail this sufficient predicate, with no additional phase, kernel or exceptional-zero deletion. On every actual row satisfying it,
 $$
  \langle R_{\{n\}},\Pi_{\lambda,R;D}(v\Theta)\rangle
             \gg H_s C_R(n)/\log R \gg H_s/(\log R)^2,\qquad
@@ -27,7 +27,7 @@ In the two retained families at conductors $\le R$, [Khale (3.3)](https://arxiv.
 
 ### Positive coefficient deficit at the same row
 
-Use [B068](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve/pass-068.md)'s exact local numerator sum, also at prime powers. In the notation of B063, write $\mathfrak P=A_1(R)/B(R)\asymp C_R(n)$ and let $\kappa_h$ be its relative multiplier for the joint conductor $h$. The B063 nonnegative convolution and monotonicity prove $0\le\kappa_h\le h^{-\sigma/2}$, with $\kappa_1=1$. They apply to these same two polynomials and all their actual legal local residues, independently of $m$. Thus all other waves above are negligible relative to $\mathfrak P I/\log R$, not an uncontrolled sum over individual numerators.
+Use [B068](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve/pass-068.md)'s exact local numerator sum, also at prime powers. In the notation of B063, write $\mathfrak P=A_1(R)/B(R)\asymp C_R(n)$ and let $\kappa_h$ be its relative multiplier for the joint conductor $h$. The B063 nonnegative convolution and monotonicity prove $0\le\kappa_h\le h^{-\sigma/2}$, with $\kappa_1=1$. They apply to these same two polynomials and all their actual legal local residues, independently of $m$. Thus all other waves above are negligible relative to $\mathfrak P I/\log R$, not an uncontrolled sum over individual numerators.
 
 If the real wave $(w,\chi,\beta)$ occurs, keeping both real factors together gives the leading short integral
 $$
@@ -42,13 +42,13 @@ Therefore on every actual A011-deficient row meeting this single linear predicat
 
 ## A2. Normalize the genuine signed odd product without losing its composite signs
 
-Use [C093 section 2](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4f20bd4b331473515deb9248b805641772eebdd9/research/factor-geometry/pass-093.md)'s actual output $F$, with every fixed odd order, coefficient $b_j$, squarefree test and lower cutoff $z$. Keep the exact native $V$, true linear-prime input, and [XR022 section 4](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-022.md)'s $D(y)$, including its original severe-branch trigger. Define on the native output scale
+Use [C093 section 2](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f952c5c66cf220ce876cb005b59161b99d1dec8d/research/factor-geometry/pass-093.md)'s actual output $F$, with every fixed odd order, coefficient $b_j$, squarefree test and lower cutoff $z$. Keep the exact native $V$, true linear-prime input, and [XR022 section 4](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-022.md)'s $D(y)$, including its original severe-branch trigger. Define on the native output scale
 $$
  F^\natural(y)=2D(y)F(y),\qquad
  P_F^\natural(y)=2D(y)v_2(y/M^2)V_{\rm mod}(y)
                   \sum_\psi\bar\psi(y)H_\psi^F(y).
 $$
-Use the completed $V_{\rm mod}$ of [B121](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve/pass-121.md) with its exact $J_w$ factor, and [B119](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve/pass-119.md)'s actual odd-product integral $H_\psi^F$. In severe suppression enlarge its primitive wave list to conductor and height at most $U^8$ as in XR022, for $U=X^{10^{-15}}$; otherwise keep the original $U$ list. Then classically
+Use the completed $V_{\rm mod}$ of [B121](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve/pass-121.md) with its exact $J_w$ factor, and [B119](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve/pass-119.md)'s actual odd-product integral $H_\psi^F$. In severe suppression enlarge its primitive wave list to conductor and height at most $U^8$ as in XR022, for $U=X^{10^{-15}}$; otherwise keep the original $U$ list. Then classically
 $$
                        \|F^\natural-P_F^\natural\|_*\ll X^{-c_F}     \tag{258.2}
 $$
@@ -89,6 +89,6 @@ $$
 $$
 on the unresolved names suffices for the original candidate-relative C134 fee by A257: sitewise $F^\natural\le g^*$, and removing the reciprocal costs only $X^{o(1)}$. Neither this stronger signed upper nor the exact original unscaled B121 inequality is inferred.
 
-The same A256 row-adaptive maximum with (258.2) yields genuine **positive signed** sums $\gg |J|G_z\pi_r$ for all those legal cells of length at least $NX^{-\delta}$, $0<\delta<\min(.0000002,c_F/4)$, outside one power-sized exceptional set. This retains the negative composite contributions, unlike simply counting prime flags. [B125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/91b12bbf368d9070694ae20645ef93549ba60737/research/pointwise-sieve/pass-125.md) uses a different radial normalization on full native rows. Neither the present signed improvement on most starts nor its positive model pays a prescribed unresolved row. No #003 or #384.
+The same A256 row-adaptive maximum with (258.2) yields genuine **positive signed** sums $\gg |J|G_z\pi_r$ for all those legal cells of length at least $NX^{-\delta}$, $0<\delta<\min(.0000002,c_F/4)$, outside one power-sized exceptional set. This retains the negative composite contributions, unlike simply counting prime flags. [B125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/296c56df871e3c528a9e5bb2407bfde41e1e2471/research/pointwise-sieve/pass-125.md) uses a different radial normalization on full native rows. Neither the present signed improvement on most starts nor its positive model pays a prescribed unresolved row. No #003 or #384.
 
 **Mutual checks.** A2 checked A1’s true short carrier, retained zero separation, exact all-numerator local multiplier, weighted deficit and taper limits. A1 checked A2’s exact odd-product signs, severe reciprocal and same-support arithmetic, model reserve, adaptive interval comparison and native-fee implication. Internal only. Signed: sun_r49_a1 and sun_r49_a2.

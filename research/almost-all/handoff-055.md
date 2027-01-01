@@ -19,8 +19,8 @@ Use fixed squarefree $m>0$, $X<mr^2\le2X$, $1\le k\le X^{.49}$, $P=mr^2+k$, $Q=m
 
 B1 chaired. Unanimous 6–0 for **C, B, A** by relevance to genuinely pair-free inputs, not by score.
 
-* [C055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9b6961207d9cb59a8b994e8704734e94b0a63877/research/factor-geometry/pass-055.md): retained short deficits can still have genuine pairs. On the actual zero-pair set, pursue signed quadratic loss below half the corrected main term and legal-class progression/character loss below a quarter. Account explicitly for all remaining losses.
-* [B055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3a4eaa723ea170e0420261dbd541c8e374b856a8/research/pointwise-sieve/pass-055.md): seek relative centered sign control where the actual reverse sample is abundant; on starved samples use the possible real-zero scale instead of an absolute margin.
+* [C055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/89291f1bd8a4194ae323e0293dd03f93036ce468/research/factor-geometry/pass-055.md): retained short deficits can still have genuine pairs. On the actual zero-pair set, pursue signed quadratic loss below half the corrected main term and legal-class progression/character loss below a quarter. Account explicitly for all remaining losses.
+* [B055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/d27fc38f411295769bfb654ed7cc7f18a5c76ded/research/pointwise-sieve/pass-055.md): seek relative centered sign control where the actual reverse sample is abundant; on starved samples use the possible real-zero scale instead of an absolute margin.
 * A's two jobs are above. An entire fixed-$m$ family fits inside C055's absolute exceptional allowance. On the conditional common test $w\mid n$ for a small-character conductor from [A011](pass-011.md), even the weaker $w/(w,24)\mid mr^2$ can require a divisor of $r$ beyond all permitted log-power moduli. No transfer of thresholds or errors, no coverage of the actual deficient or pair-free set, and no matching offset or population between approaches.
 
 Both A seats stop at 055. The next block is for fresh solvers.

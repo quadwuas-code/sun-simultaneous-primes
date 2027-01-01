@@ -4,7 +4,7 @@
 
 ## A1. Price the exact conductor quotient, including partial ramification
 
-For the original [XR019 §4](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-019.md) complete means $E_l$ let $\psi$ be the quadratic-**output** character of conductor $d$ (not necessarily order two), $\chi$ the linear-input character, $l$ their conductor lcm. Characters may be conjugated freely in this bound. Then
+For the original [XR019 §4](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-019.md) complete means $E_l$ let $\psi$ be the quadratic-**output** character of conductor $d$ (not necessarily order two), $\chi$ the linear-input character, $l$ their conductor lcm. Characters may be conjugated freely in this bound. Then
 $$
  |E_l|\ll \big(d/(d,n)\big)^{-1/6+o(1)}.                      \tag{269.1}
 $$
@@ -42,7 +42,7 @@ There is a sharper duplicate check than [A268](pass-268.md)'s independent full-h
 $$
                     200 I'_\eta(n)>.080 \qquad(0<\eta<.01).        \tag{269.A2}
 $$
-This is already twice the allowed $.04$ **before** any central cost. We keep the same numerical gate; the point is to reject this research direction on the actual unresolved population, not create a more permissive certificate. The proof uses [B098](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/02748fc2907bdd43c929bc3ae454c4393f5f60fc/research/pointwise-sieve/pass-098.md)'s input-specific $\lambda_n=L(1,\chi_m)\log n/M_\chi(n)$ with $M_\chi(x)=\sum_{d\le x}(1*\chi_m)(d)/d$. This is **not** the C134 fee.
+This is already twice the allowed $.04$ **before** any central cost. We keep the same numerical gate; the point is to reject this research direction on the actual unresolved population, not create a more permissive certificate. The proof uses [B098](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/22447c19ae7a8289effff7c81b57844319994757/research/pointwise-sieve/pass-098.md)'s input-specific $\lambda_n=L(1,\chi_m)\log n/M_\chi(n)$ with $M_\chi(x)=\sum_{d\le x}(1*\chi_m)(d)/d$. This is **not** the C134 fee.
 
 Write $a=1*\chi_m$, $P_z$, $\delta$, $\mathcal L$ as in [A265](pass-265.md). Suppose $I'_\eta\le .0004$. Then by the actual omitted-prime accounting of [A261](pass-261.md), $H(\chi_m)\le .000211$ eventually. Keep the **weight** $w(t)=1/(s-t)$, $s=.52501$, this time. B023's uniform Burgess hyperbola estimate in A265 and partial summation give
 $$
@@ -56,6 +56,6 @@ Factor $d=uv$ uniquely into its $z$-smooth and $z$-rough parts. In the smooth ha
 
 On the remainder $v=1$ cannot occur. For $v$ composite its total normalized unweighted Euler cost is at most $e^{.000211}-1-.000211+o(1)$ by subtracting the unit and prime terms exactly. Multiplying by 67 gives $<.00000150$ eventually. For $v=p$ a prime, $w(\log_X d)\le(1+.0001/(s-.51))w(\log_X p)<1.007w(\log_X p)$. The weighted single-prime sum is bounded by $I'_\eta+o(1)$: $p\le X^{.51}$ lies in its actual range, the survival correction is at least one, and the bounded weights keep $p\mid2n(n+1)$ and denominator changes negligible.
 
-Consequently $L\mathcal L/P_z\le(1.007 I'_\eta+.00000151+o(1))/2.70$. The smooth lower gives $M_\chi(n)\ge(1-e^{-216})P_z$, and $\log n/L=1+o(1)$. Therefore $\lambda_n<.000150$, strictly under [B100's previously used threshold](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/02748fc2907bdd43c929bc3ae454c4393f5f60fc/research/pointwise-sieve/pass-100.md) $.00016$ **for any squarefree kernel**. On the council's actual $I'_\eta<.0002$ the same bound gives $\lambda_n<.000076$. This proves (269.A2) by contraposition. The exclusion concerns B100's genuine high pairs, not a pointwise native debit derived from those high pairs. This is a failure of the proposed sufficient budget on remaining names, not an impossibility of the original native comparison or of Sun's conjecture. No #003, #384 or Banks premise.
+Consequently $L\mathcal L/P_z\le(1.007 I'_\eta+.00000151+o(1))/2.70$. The smooth lower gives $M_\chi(n)\ge(1-e^{-216})P_z$, and $\log n/L=1+o(1)$. Therefore $\lambda_n<.000150$, strictly under [B100's previously used threshold](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/22447c19ae7a8289effff7c81b57844319994757/research/pointwise-sieve/pass-100.md) $.00016$ **for any squarefree kernel**. On the council's actual $I'_\eta<.0002$ the same bound gives $\lambda_n<.000076$. This proves (269.A2) by contraposition. The exclusion concerns B100's genuine high pairs, not a pointwise native debit derived from those high pairs. This is a failure of the proposed sufficient budget on remaining names, not an impossibility of the original native comparison or of Sun's conjecture. No #003, #384 or Banks premise.
 
 **Mutual checks.** A2 checked A1's reduced local period, prime-power stationary test, full-scale gcd-restricted projection and assumptions. A1 checked A2's smooth and multiple-mark tails, weighted harmonic constants and exact B100 exclusion threshold. Internal only. Signed: sun_r50_a1 and sun_r50_a2.

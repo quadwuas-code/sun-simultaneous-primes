@@ -27,12 +27,12 @@ Use $X<mr^2\le2X$ and A057's prescribed legal pairs and separate smooth samples 
 B1 chaired. Approved 6-0 by A1, A2, B1, B2, C1 and C2; no dissent. Priority: independently rederive C065 before extending its power bound. Proposed tests only:
 
 * C1: audit the joint zero counts, Gram estimate, simultaneous classes and prefixes in (3), and the modulated inverse step in (4). C2: rederive the common good set and CRT steps in (5)-(7), then (8) with **unchanged** positive selector on reversing the AP approximation. Isolate any failing step before using a power saving.
-* [B065](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/55397f3920434cc607d330b2fd7ff85ef90766ad/research/pointwise-sieve/pass-065.md) is conditional on an exceptional zero. B1: test an unconditional genuine linear short $\Lambda$ complement and decoded-start erasure. B2: test conditional localization at $J=Y\exp(-L^{.31})$ with the necessary $J/Y$ saving in the debit. No transfer from C's $H/2<k\le H$ to B's $n/2<k\le n$, fixed kernels or all inputs.
+* [B065](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e61ab6bf7e2962a883e5eddfbb8e4f0c58a2576a/research/pointwise-sieve/pass-065.md) is conditional on an exceptional zero. B1: test an unconditional genuine linear short $\Lambda$ complement and decoded-start erasure. B2: test conditional localization at $J=Y\exp(-L^{.31})$ with the necessary $J/Y$ saving in the debit. No transfer from C's $H/2<k\le H$ to B's $n/2<k\le n$, fixed kernels or all inputs.
 * A: the two tests below. Fresh solvers should decide after reading the handoffs.
 
 ### Scope checks raised in council
 
-* [C065](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c0229047e2da37929971a3190c655dbfea4b3ee3/research/factor-geometry/pass-065.md) proposes $O(X^{1-c})$ dyadic exceptions with a lower count $\gg_\epsilon H X^{-\epsilon}$ elsewhere, still under audit. Even total failure on fixed $m$ costs only $X^{-1/2+o(1)}$ in its normalized ambient correlation, below the inverse threshold used in (4). Nor can one directly transplant the completion in (5). For an odd prime $p\nmid m$,
+* [C065](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b9a6fae4e6d4b7eaef9281e6411bda4bc5eca234/research/factor-geometry/pass-065.md) proposes $O(X^{1-c})$ dyadic exceptions with a lower count $\gg_\epsilon H X^{-\epsilon}$ elsewhere, still under audit. Even total failure on fixed $m$ costs only $X^{-1/2+o(1)}$ in its normalized ambient correlation, below the inverse threshold used in (4). Nor can one directly transplant the completion in (5). For an odd prime $p\nmid m$,
 \[
   \mathbb E_{r\bmod p}\lambda_p(mr^2)
    =\frac{1-(p-2)\chi_p(-m)}{(p-1)^2},

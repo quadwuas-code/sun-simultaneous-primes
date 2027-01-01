@@ -1,6 +1,6 @@
 # A294: A true short prime-band price and separation of the native endpoints
 
-**R53 Persistent. A 50/100 (+0) on genuine same-offset primes for every start.** [A293](pass-293.md), [Council 290](handoff-290.md). Classical. The two tests are distinct: neither [B293](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/10870d0b93a2952584e1870025a7ac8dffd2d01b/research/pointwise-sieve/pass-293.md)'s high-row absorption nor [C293](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/d92e76aeb419ee72488b7e17d63ab22cbc1a3f95/research/factor-geometry/pass-293.md)'s conditional single-prime carrier prices these populations. No new prescribed start.
+**R53 Persistent. A 50/100 (+0) on genuine same-offset primes for every start.** [A293](pass-293.md), [Council 290](handoff-290.md). Classical. The two tests are distinct: neither [B293](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/580a0978aba35544ef5da54faeb94ad943330a8d/research/pointwise-sieve/pass-293.md)'s high-row absorption nor [C293](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2d446b8cbd67c9f018d26b94a1a122d1ff6812f8/research/factor-geometry/pass-293.md)'s conditional single-prime carrier prices these populations. No new prescribed start.
 
 ## A1. A genuine one-sided five-factor price without a further profile test
 

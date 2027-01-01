@@ -2,7 +2,7 @@
 
 ## A1. A square-root exceptional budget on every interval, on every start
 
-Write $P=n+k$, $Q=n+k^2$, $C(n,k)=1_{\{P,Q\ \mathrm{both\ composite}\}}$, $N(n,k)=1_{\{P,Q\ \mathrm{both\ prime}\}}$. Instead of [A118](pass-118.md)'s marginal estimates keep either $P$ or $Q$ **identical** by moving the start. The linear move uses the coordinate $Q=P+k(k-1)$ as in the [B117 linear dual](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b08ee0d8ffd2b5dc93d6079219af3063a433fa21/research/pointwise-sieve/pass-117.md). No distribution of primes is needed.
+Write $P=n+k$, $Q=n+k^2$, $C(n,k)=1_{\{P,Q\ \mathrm{both\ composite}\}}$, $N(n,k)=1_{\{P,Q\ \mathrm{both\ prime}\}}$. Instead of [A118](pass-118.md)'s marginal estimates keep either $P$ or $Q$ **identical** by moving the start. The linear move uses the coordinate $Q=P+k(k-1)$ as in the [B117 linear dual](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/bf041097cac40ab881db8edd8db9cc5065e26b75/research/pointwise-sieve/pass-117.md). No distribution of primes is needed.
 
 For every $n>1$, every interval of $H$ consecutive integers in $[0,n)$ and $2\le Z\le\sqrt H/8$, one can mark all but $O(H/Z)$ positions, with an absolute constant, using just congruences. For each marked $k$ choose positive integers $u\le Z$, $v\le Z^2$ as below. Put $t=v(2k-v)$. **All four corners are legitimate positive offsets smaller than their starts**, and
 $$
@@ -13,7 +13,7 @@ In particular:
 * At $Z=\sqrt H/8$ this misses $O(\sqrt H)$ positions, **not** exceptional rows. The error is absolute, even after any further selection of the original offsets. On $k\asymp X^{.499}$, $H\asymp X^{.45}$, the auxiliary starts differ by $O(X^{.949})$ and the missing count is $O(X^{.225})$ on every block.
 * Alternatively for fixed $A>0$ one can lose $O_A(H/\log^A H)$ positions with $u+v=O_A((\log\log H)^4)$ as $H\to\infty$. No long sector estimate is used.
 
-These are one-sided readouts: summing (1) only where marked gives a lower bound on the actual count, with the stated error also bounding the gap. **This is not a lower bound above zero.** In fact each off-diagonal corner reads one original compositeness bit exactly. The auxiliary starts need not be squares or in the same kernel. It would be circular to treat the four counts as independent or to import an almost-all conclusion such as [C117](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f5fced62430775580f1fa02b89f0374d0130dc2b/research/factor-geometry/pass-117.md) on the changed starts.
+These are one-sided readouts: summing (1) only where marked gives a lower bound on the actual count, with the stated error also bounding the gap. **This is not a lower bound above zero.** In fact each off-diagonal corner reads one original compositeness bit exactly. The auxiliary starts need not be squares or in the same kernel. It would be circular to treat the four counts as independent or to import an almost-all conclusion such as [C117](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f54d18a95a3364b836fc0040b01ae58e9c6b6e8e/research/factor-geometry/pass-117.md) on the changed starts.
 
 ### Build an actual parallelogram
 

@@ -71,16 +71,16 @@ $$
 $$
 As before $d(k)=C(-k)-C(k)$ reads just double-composite bits here. On every column $n-k>p$ and $p\mid n-k$.
 
-* **Short.** Fix $.0475<\eta\le.053$, $H=\lfloor X^\eta\rfloor$. Off the $O_\eta(X\exp(-c_\eta L^u))$ exceptional scale in [B122 (B)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ab4b0994f75a357741a2187ba00b78438505bebe/research/pointwise-sieve/pass-122.md), simultaneously on all the above $r$ and all legal $j$ (both outputs units), for $J\subset(0,H]$, $|J|\ge H\exp(-L^{.110})$,
+* **Short.** Fix $.0475<\eta\le.053$, $H=\lfloor X^\eta\rfloor$. Off the $O_\eta(X\exp(-c_\eta L^u))$ exceptional scale in [B122 (B)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/60b8033ac9704a17230ac51d3b129d0cd99ecfc2/research/pointwise-sieve/pass-122.md), simultaneously on all the above $r$ and all legal $j$ (both outputs units), for $J\subset(0,H]$, $|J|\ge H\exp(-L^{.110})$,
 $$
  \boxed{\mathcal T_{r,j}(J)\ \ge\ .005\,(\log L)\, U_*(J,r,j).}          \tag{2}
 $$
-Here $U_*$ is the **joint** corrected scale in [B118 (B)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ab4b0994f75a357741a2187ba00b78438505bebe/research/pointwise-sieve/pass-118.md), even on a doubly suppressed class.
+Here $U_*$ is the **joint** corrected scale in [B118 (B)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/60b8033ac9704a17230ac51d3b129d0cd99ecfc2/research/pointwise-sieve/pass-118.md), even on a doubly suppressed class.
 * **Long.** For $H=\lceil X^{.52501}\rceil$, $J=(2H,2.1H]$, every fixed $A>0$ and every interval of $D\ge X^{.65627}$ consecutive starts in the shell, outside $O_A(DL^{-A})$ of its starts,
 $$
  \boxed{\mathcal T_{1,0}(J)\gg_A H/L^2.}                               \tag{3}
 $$
-The $\log L$ amplification here pays for the $\log L$ in the denominator of the genuine-pair lower of [C121–122](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c9aacee47a4424f7d1157f97e130568bf595f405/research/factor-geometry/pass-122.md).
+The $\log L$ amplification here pays for the $\log L$ in the denominator of the genuine-pair lower of [C121–122](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ceef1c6958b7ce662462717a598eba1a3debd7ce/research/factor-geometry/pass-122.md).
 
 ### An inverse-fiber estimate that needs no prime distribution
 

@@ -48,7 +48,7 @@ $$
  N_j(P)=\frac{\log X}{I}\sum_k\psi((k-K)/U)
                1_{\{P^-(Q)>Y^{.0464},\ \Omega(Q)=j\}} .
 $$
-With [B089's simplex constants](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/34d895c3ffd2e117f4c21353f54cbe7f022b977c/research/pointwise-sieve/pass-089.md) $H_j=H_j(1250/29)$,
+With [B089's simplex constants](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/6e8a7e45602737ead5a51b1915ca57d1cb040bf1/research/pointwise-sieve/pass-089.md) $H_j=H_j(1250/29)$,
 $$
  \boxed{\qquad
  \mathbb E_P\sum_{j=1}^{43}|N_j(P)-G(P)H_j|=o(\mathfrak C_{m,c}).
@@ -71,7 +71,7 @@ $$
     -G(P)\frac{4\log X}{I}\sum_{v\ {\rm odd}}W(4v)T(4v)
  \right|=o_\eta(\mathfrak C_{m,c}).                                  \tag{4}
 $$
-Indeed put arbitrary signs on $h=4P-1$ in the comparisons. All Type I/II errors of A131–132 apply verbatim. For the last two tests use [B129](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3ebefebb146c66f0ef071b64fe4f726a2c8e803e/research/pointwise-sieve/pass-129.md)'s total rough transfer and its least-prime transfer: in the last test take the prime $p=P^-(v)$ as Type II factor, $\Omega(v/p)=j-1$ on the complementary odd part and separate $p\le P^-(v/p)$ as there. The count of orders is fixed. Every prime in the recombined tests on $v$ is of power size. The two-large-sieve tail at $q>L^D$, $D=30(A+2)$, is unaffected by the signs.
+Indeed put arbitrary signs on $h=4P-1$ in the comparisons. All Type I/II errors of A131–132 apply verbatim. For the last two tests use [B129](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3425689a89df111ed30521cf25b2047731e4c39a/research/pointwise-sieve/pass-129.md)'s total rough transfer and its least-prime transfer: in the last test take the prime $p=P^-(v)$ as Type II factor, $\Omega(v/p)=j-1$ on the complementary odd part and separate $p\le P^-(v/p)$ as there. The count of orders is fixed. Every prime in the recombined tests on $v$ is of power size. The two-large-sieve tail at $q>L^D$, $D=30(A+2)$, is unaffected by the signs.
 
 At smaller denominators average **only** $v$ over units as in A132. The sums of $W(2^av)|T(2^av)|$ over $v$ are $O(U/(2^a\log X))$ for $2^a\le L^{10D}$, by the final-prime bound there; larger $2^a$ cost negligibly even before unit averaging. At odd primes the fixed-$P$ primitive level is precisely $g_\ell(P)$ by the square-root count and higher levels vanish. At two only $2^b$, $0\le b\le3$, survive, with bounded coefficients independent of the particular odd $P,v$ for each $a$: the counts through levels $1,2,3$ depend only on $a$ since $4P-1\equiv3\bmod8$. Their increments including level zero sum to $4\,1_{a=2}$.
 
@@ -90,7 +90,7 @@ For every fixed $t>0$ both $\mathbb E_P(G/\mathfrak C_{m,c})^{\pm t}\ll_t1$: the
 
 Apply (4) to the two nonnegative order brackets. Their scalar gap after normalization is $O(1/L)$ by A132, so the hard triple transfers in the same norm by positivity of $G$. For order three add the least-prime test and the remaining near-quarter bill. For order four use that test plus the four-factor bill. For orders above four the least-prime test is exact. For the prime itself use $D$ plus twice the hard triple as in A131. The actual bills cost $O((\eta+1/L)\mathfrak C_{m,c})$ in this norm by A132; the model bills cost the same by the positive moment bound. The final order two follows by subtracting all the others from the total rough count. No order exceeds $43$ eventually. The recombined scalar at order $j$ equals $H_j+o(1)$ by B129's final-prime integral, with $\log_X(Y^{.0464})=.0232+O(1/L)$ and arbitrary log precision absorbing the short box. Let $Y$ grow, then $\eta\downarrow0$. This gives (3).
 
-In particular $N_j/G\to H_j$ in probability simultaneously in $j$ by the inverse moment bound. For [B095's raw functions](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/97252e14d6077b7b53cb6a92531c4a4561951d56/research/pointwise-sieve/pass-095.md), on all but $o(|\mathcal P_{m,c}|)$ of these $P$ the denominator is positive and
+In particular $N_j/G\to H_j$ in probability simultaneously in $j$ by the inverse moment bound. For [B095's raw functions](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ca54cc29650a87b39cec1c4b12aaab3834da2a66/research/pointwise-sieve/pass-095.md), on all but $o(|\mathcal P_{m,c}|)$ of these $P$ the denominator is positive and
 $$
  \frac{\sum_k\psi((k-K)/U)F_0(Q)}{\sum_k\psi((k-K)/U)R_0(Q)}>.0302 .
 $$

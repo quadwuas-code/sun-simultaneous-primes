@@ -77,7 +77,7 @@ $$
 $$
 The spacing is $\gg U^{-2}$ even after translation. There are $O(L)$ pieces, so $F>J_2+10$ suffices. This pays for different intervals inside the residue square sum without requiring distribution in every individual large modulus.
 
-Use [B131](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/08175ecc27d7f51e1408881984695afcbe5a2234/research/pointwise-sieve/pass-131.md)'s reversal. Each $u$ permits $O(K/d)$ starts per tile and gives $a=\ell_d-u^2+u\bmod d$. Its multiplicity $m_d(a)$ has $\sum_a m_d(a)^2\le2d\tau(d)$ by the two-factor collision and the at-most-two fibers of $(u,v)\mapsto(u-v,u+v-1)$ even at even $d$. The tile cost is therefore
+Use [B131](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2ccdff95a736a1e670f7603f975f0e994cbf5459/research/pointwise-sieve/pass-131.md)'s reversal. Each $u$ permits $O(K/d)$ starts per tile and gives $a=\ell_d-u^2+u\bmod d$. Its multiplicity $m_d(a)$ has $\sum_a m_d(a)^2\le2d\tau(d)$ by the two-factor collision and the at-most-two fibers of $(u,v)\mapsto(u-v,u+v-1)$ even at even $d$. The tile cost is therefore
 $$
  \ll K\left(\sum_{d\le D}\frac{\tau(d)^{2A+1}}d\right)^{1/2}
         \left(\sum_{d\le D}\sum_a E(d,a)^2\right)^{1/2}.

@@ -1,6 +1,6 @@
 # A383: Both all-P cap signs are occupied; a separate paired narrow-core price
 
-**R62 Persistent. 50/100 (+0).** The open obligation remains the exact signed C134 fee on the true same-offset candidate list, not the sign of a part or occupancy of noncandidates. The original strict high-by-long test and every-start conjecture remain open. #384 is external primitive Dirichlet GRH, distinct from #003. See [A381](pass-381.md), [A382](pass-382.md), and [XR018 §3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-018.md).
+**R62 Persistent. 50/100 (+0).** The open obligation remains the exact signed C134 fee on the true same-offset candidate list, not the sign of a part or occupancy of noncandidates. The original strict high-by-long test and every-start conjecture remain open. #384 is external primitive Dirichlet GRH, distinct from #003. See [A381](pass-381.md), [A382](pass-382.md), and [XR018 §3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-018.md).
 
 ## A1. There are actual opposite-sign cap masses above the fee scale
 

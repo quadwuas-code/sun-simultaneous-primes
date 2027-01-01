@@ -49,7 +49,7 @@ The exact A125 goal is that the liminf on the left be at least $-.146\sqrt{ef(g-
 
 ## A2. A lower on the actual middle-third plateau, less one narrow semiprime bill
 
-Transpose as in [B064](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f269be7fd4f6369e7c3f45e548a2538839a39ee3/research/pointwise-sieve/pass-064.md), but with **all** linear primes and no Page hypothesis. Choose $2.20Y<P\le2.22Y$ prime (set $\mathcal P$), $h=4P-1$, $X=(1.6Y)^2$, $H=9Y$. Take fixed nonzero smooth $0\le f\le1$ supported where $1.46<1.6\sqrt u<1.49$. Use the weight $f((2k-1)^2/X)$: thus $.73Y<k<.75Y$ eventually, $n=P-k\in(Y,2Y]$ and $k/n$ is inside **Council 125's fixed plateau**. Here
+Transpose as in [B064](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/483fc09e7b7521197e08ddd9c9ce0a6879b89ef7/research/pointwise-sieve/pass-064.md), but with **all** linear primes and no Page hypothesis. Choose $2.20Y<P\le2.22Y$ prime (set $\mathcal P$), $h=4P-1$, $X=(1.6Y)^2$, $H=9Y$. Take fixed nonzero smooth $0\le f\le1$ supported where $1.46<1.6\sqrt u<1.49$. Use the weight $f((2k-1)^2/X)$: thus $.73Y<k<.75Y$ eventually, $n=P-k\in(Y,2Y]$ and $k/n$ is inside **Council 125's fixed plateau**. Here
 $$
                    s=(2k-1)^2+h=4Q,\qquad Q=k(k-1)+P .
 $$
@@ -78,7 +78,7 @@ With $w_s=\sum_{P\in\mathcal P}(\sigma_1-\sigma_0)(s-h)$ we have $\sum_s D(s)w_s
 $$
           \mu(v)1_{\text{least odd prime of }s/(2ev)\ \ge P^-(v)}
 $$
-with infinity allowed. For each dyadic $m=s/v\asymp M$ the coefficient on $m$ sums over $2e\mid m$; the comparison separates by the finite Fourier expansion of a half-interval on a cyclic group longer than four times the largest relevant integer (replace infinity by a larger finite sentinel). The normalized coefficients cost $O(\log X)$ in total by geometric summation. Use Proposition 2.4 with squarefree $v$, $N=X/M$, $H=X^{.5-\nu}$, $\nu=O(1/\log X)$, and $\gamma_h=1_{h=4P-1,\ P\in\mathcal P}$. As in [C043](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/feff42550b8980491e49de2f56d79f23d0d41550/research/factor-geometry/pass-043.md) use GMMP section 8.1's $[N/4,2N]$ support. The Type II inequalities $X^{\nu+\eta}<N<X^{.25-\nu/2-\eta}$ have power slack. This pays the comparison.
+with infinity allowed. For each dyadic $m=s/v\asymp M$ the coefficient on $m$ sums over $2e\mid m$; the comparison separates by the finite Fourier expansion of a half-interval on a cyclic group longer than four times the largest relevant integer (replace infinity by a larger finite sentinel). The normalized coefficients cost $O(\log X)$ in total by geometric summation. Use Proposition 2.4 with squarefree $v$, $N=X/M$, $H=X^{.5-\nu}$, $\nu=O(1/\log X)$, and $\gamma_h=1_{h=4P-1,\ P\in\mathcal P}$. As in [C043](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/46c33808d967e32d87818dea0d474deef6772dc4/research/factor-geometry/pass-043.md) use GMMP section 8.1's $[N/4,2N]$ support. The Type II inequalities $X^{\nu+\eta}<N<X^{.25-\nu/2-\eta}$ have power slack. This pays the comparison.
 
 ### Evaluate the recombined model
 

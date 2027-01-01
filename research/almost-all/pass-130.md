@@ -126,7 +126,7 @@ $$
 $$
 In both this and the following rectangle calculation, CRT on the combined modulus $m=de$ in $b=2,3$ variables has error $O(mY^{b-1})$ by residue rounding, including all classes in an intersection.
 
-For the actual incidence mean we use the conditional-centering idea from [C125's handoff](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4707dba6346b5133b2d5f9f38940ff1717042807/research/factor-geometry/handoff-125.md) and [the joint check](handoff-125.md). In the two-variable rectangle use A128's upper square for $PQ$ on primes $11<p\le Y^{10^{-16}}$ not dividing $d$. Put
+For the actual incidence mean we use the conditional-centering idea from [C125's handoff](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/db0a2579a33e87d6d9982c002cee1257c6e13ecb/research/factor-geometry/handoff-125.md) and [the joint check](handoff-125.md). In the two-variable rectangle use A128's upper square for $PQ$ on primes $11<p\le Y^{10^{-16}}$ not dividing $d$. Put
 $$
  I_p=1_{p\mid PQ},\qquad
  r_p=\Pr_{n,k\bmod p}(n=k\mid I_p=0)=\frac{p-2}{p^2-2p+2},

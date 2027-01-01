@@ -4,7 +4,7 @@ Internal deductions. The two estimates concern different samples: the first uses
 
 ## A1. The proposed uniform one-percent sparse transfer can be false
 
-Use [C058](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/77602ee9bed12c46de0f5597edc7e7ecea4c82f4/research/factor-geometry/pass-058.md)'s unconditioned ($d=1$) genuine log-weighted count $F(n)$ with $p=n+k\in I=(1.1Y,1.8Y]$, $H/2<k\le H=\lfloor\sqrt Y\rfloor$, $Q=n+k^2$ prime and $p$ prime. Put $\mathcal S=[Y,2Y)\cap\mathbb Z$, $\mathcal B_m=\{mr^2\in\mathcal S:r>0\}$ for fixed positive squarefree $m$, $R=|\mathcal B_m|$, $\lambda=R/|\mathcal S|$, $L=\log Y$. The [060 handoff](handoff-060.md)'s signed test asks for the ratio
+Use [C058](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/baf5dc6f2252d3738b82c02c01989a9f38ccb451/research/factor-geometry/pass-058.md)'s unconditioned ($d=1$) genuine log-weighted count $F(n)$ with $p=n+k\in I=(1.1Y,1.8Y]$, $H/2<k\le H=\lfloor\sqrt Y\rfloor$, $Q=n+k^2$ prime and $p$ prime. Put $\mathcal S=[Y,2Y)\cap\mathbb Z$, $\mathcal B_m=\{mr^2\in\mathcal S:r>0\}$ for fixed positive squarefree $m$, $R=|\mathcal B_m|$, $\lambda=R/|\mathcal S|$, $L=\log Y$. The [060 handoff](handoff-060.md)'s signed test asks for the ratio
 \[
  \mathscr R_m(Y)=\frac{\sum_{n\in\mathcal B_m}F(n)}
                          {\lambda\sum_{n\in\mathcal S}F(n)}

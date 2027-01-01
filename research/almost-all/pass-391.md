@@ -19,7 +19,7 @@ This is failure of the tested bound, **not** a lower on the true signed return o
 
 ## A2. Raw fixed-start semiprime guard transfer and a real quotient-prime upper test
 
-Use [C389–390](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ab3db723b8286f218d739faf31886a71a1fdeca2/research/factor-geometry/pass-390.md)'s distinct split-discriminant $b_{\rm sm}$ and original cap $R=X^{.349}$. Let $N=X^{.35001}$ and retain its literal high guard $\mathcal C_*=\{k\in\mathcal C_n:P^-(Q)>N\}$. For true $P$ in the window a nonzero **raw** $b_{\rm sm}(Q)$ forces distinct actual primes $Q=pr$ with $p,r>N$, automatically giving the squarefree and rough flags. The only missing guard is $(Q,n+1)=1$. If either large prime divides $n+1$, A388's true-$P$ gcd identity forces $k\equiv-1$ modulo that prime. There are $O(1)$ such possible factors and $O(M/N+1)$ corresponding sites. With their actual $O(L)$ weights,
+Use [C389–390](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/89ab577ef82e1d40bc221e9d8e1a9900a4617546/research/factor-geometry/pass-390.md)'s distinct split-discriminant $b_{\rm sm}$ and original cap $R=X^{.349}$. Let $N=X^{.35001}$ and retain its literal high guard $\mathcal C_*=\{k\in\mathcal C_n:P^-(Q)>N\}$. For true $P$ in the window a nonzero **raw** $b_{\rm sm}(Q)$ forces distinct actual primes $Q=pr$ with $p,r>N$, automatically giving the squarefree and rough flags. The only missing guard is $(Q,n+1)=1$. If either large prime divides $n+1$, A388's true-$P$ gcd identity forces $k\equiv-1$ modulo that prime. There are $O(1)$ such possible factors and $O(M/N+1)$ corresponding sites. With their actual $O(L)$ weights,
 \[
   \sum_{k\in\mathcal C_*} b_{\rm sm}(Q_k)
     =\sum_{k\in V,\ P\ {\rm prime}} b_{\rm sm}(Q_k)+o(\lambda C_n).

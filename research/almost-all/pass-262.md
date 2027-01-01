@@ -47,7 +47,7 @@ In particular the necessary gate in [A261](pass-261.md) has this restriction: $.
 
 Suppose there are two such different kernels and let $\psi$ be the primitive character inducing their product. It is nonprincipal since the two primitive quadratic characters are different. Its conductor is at most $64X^2$, with squarefree odd part and 2-part at most 8. For $z<p\le X^{.51}$ the **bad primes** where either original character is not $-1$ have reciprocal sum $\le .000212$. All other primes in that band have $\psi(p)=1$, with no issue from dropping imprimitive factors.
 
-Put $Y=X^{.505}$, $Z=X^{.51}$, $R_0(d)=1_{P^-(d)>z}$ and $V_0=\prod_{p\le z}(1-1/p)$. In the following sums on $Y<d\le Z$, write $J=.005 L V_0$. Use [C083](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cd023138af90d2cabe5130dbecb1e6d5613d885/research/factor-geometry/pass-083.md)'s **one-variable** upper block product $U(d)$, with primes $z^{2^{-i-1}}<p\le z^{2^{-i}}$ and even truncations $4+2i$ for divisibility of $d$. Then
+Put $Y=X^{.505}$, $Z=X^{.51}$, $R_0(d)=1_{P^-(d)>z}$ and $V_0=\prod_{p\le z}(1-1/p)$. In the following sums on $Y<d\le Z$, write $J=.005 L V_0$. Use [C083](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/bd912512d8f511fb5b8ce0247f2337f78fbe624b/research/factor-geometry/pass-083.md)'s **one-variable** upper block product $U(d)$, with primes $z^{2^{-i-1}}<p\le z^{2^{-i}}$ and even truncations $4+2i$ for divisibility of $d$. Then
 $$
  \sum_d\frac{U(d)}d\ge J-o(1),\qquad
  0\le\sum_d\frac{U(d)-R_0(d)}d<.01J .

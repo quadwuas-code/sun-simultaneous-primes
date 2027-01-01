@@ -18,7 +18,7 @@ $$
 $$
 In particular $\nu=11/2,\ a=1$ makes [A286](pass-286.md)'s $F$ at most $O(I G(z)/\log\ell)+o(M_n)=o(M_n)$. Thus [A282](pass-282.md)'s **entire** small-least-prime signed part of $B_n$ is negligible on the guarded rows outside that list, without assuming an unproved estimate on its members.
 
-**Growing-moment proof.** Adapt [B038 §B1](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/52e5cb53d7a3f0df33273f1119b2cbcb6175694e/research/pointwise-sieve/pass-038.md)'s dual idea, not its fixed-band conclusion. Write $s$ for the number of exceptional kernels. Raise the prime sum to the integer power
+**Growing-moment proof.** Adapt [B038 §B1](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b91555637f30cbca857af5c1850204ba02fc72eb/research/pointwise-sieve/pass-038.md)'s dual idea, not its fixed-band conclusion. Write $s$ for the number of exceptional kernels. Raise the prime sum to the integer power
 $j=\lceil(1+\ell^{-1/2})L/\log Y\rceil$.
 The resulting coefficients $c_d$ of $\chi_m(d)$ on $Y^j<d\le z^j$ satisfy $0\le c_d\le j!/d$ and $\sum c_d\le(\ell+O(1))^j$. Hence
 $$

@@ -45,7 +45,7 @@ $$
 $$
 a nonzero polynomial because the ratio is a unit other than one. Each edge meets the norm zero in boundedly many points too, giving exclusion $(1+\chi_4(p)+2)/p+O(1/p^2)$. This bounds the absolute count, not the sign.
 
-Unlike [C140 (143)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/555ce31abf2d0330100c87fef42d7887797da1d2/research/factor-geometry/pass-140.md)'s short-minus-long comparison, no translates of different windows were subtracted. [B140 (A)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b57b3074e0d91f02ae7d5929c71eb6ebf3f0c3c8/research/pointwise-sieve/pass-140.md)'s arbitrary logarithmic deletion cannot be used on these square starts.
+Unlike [C140 (143)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f554289cdbaff65f2dd2f2d697eb189229521467/research/factor-geometry/pass-140.md)'s short-minus-long comparison, no translates of different windows were subtracted. [B140 (A)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/65cbd329f491d2c002e6b8b5902ce69793a1590e/research/pointwise-sieve/pass-140.md)'s arbitrary logarithmic deletion cannot be used on these square starts.
 
 ## A2. A mixed-length Type II estimate without an $X/K$ loss
 
@@ -59,7 +59,7 @@ Here $\Theta$ is the genuine log-prime weight, $|f|\le1$, both coefficient seque
 
 ### Widen one lattice coordinate, shorten the other
 
-Use [B132](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/5945a57a07d43c82fdfa811052f58ec763d48e7c/research/pointwise-sieve/pass-132.md) and [A136](pass-136.md) with “large” meaning $\ge L^{-O(1)}$, on assuming the left of (2) exceeds $XK L^{-J}$. All exponents in this implication are independent of $B$: the wheel costs $\ll L$ eventually. Normalize $g=1_{X<P\le3X}(\Theta-C_z)/(4L)$. Divisor truncation works on scale $XK$ since each $Q\asymp K^2$ occurs $O(R)$ times. Cauchy on $m\ll K^2/D$ gives a large correlation on a large proportion of $p,q\sim D$, now normalized by
+Use [B132](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/dc61465b9b24f16d9a8b88a0ccbec75bb4e825eb/research/pointwise-sieve/pass-132.md) and [A136](pass-136.md) with “large” meaning $\ge L^{-O(1)}$, on assuming the left of (2) exceeds $XK L^{-J}$. All exponents in this implication are independent of $B$: the wheel costs $\ll L$ eventually. Normalize $g=1_{X<P\le3X}(\Theta-C_z)/(4L)$. Divisor truncation works on scale $XK$ since each $Q\asymp K^2$ occurs $O(R)$ times. Cauchy on $m\ll K^2/D$ gives a large correlation on a large proportion of $p,q\sim D$, now normalized by
 $$
   XM=X^2/D,\qquad M=X/D,\qquad N=K/D.
 $$
@@ -92,7 +92,7 @@ $$
 $$
 The measure is $\ll H^2/T$. Consequently $\int_0^1 A_S(\xi)^{2^t}d\xi\ll L^{O(1)}/T$ for fixed sufficiently large $t$ by dyadic summation.
 
-Apply [Kravitz-Kuca-Leng, Proposition 6.2](https://arxiv.org/pdf/2407.08636v3#page=43) $t$ times **on the integers** with ambient support $[1,3X]$ of bounded tripling. As in [B134](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/08175ecc27d7f51e1408881984695afcbe5a2234/research/pointwise-sieve/pass-134.md) each final direction is a signed sum of $2^t$ independent draws of one original type. The integral bounds the expected maximum atom of its difference law by Fourier inversion. By Markov and a union bound retain a large box with all atoms $\ll L^{O(1)}/T$, each law supported on $[-O_t(T),O_t(T)]$. For this tuple dominate the laws by uniform intervals after taking the absolute value of the base sum.
+Apply [Kravitz-Kuca-Leng, Proposition 6.2](https://arxiv.org/pdf/2407.08636v3#page=43) $t$ times **on the integers** with ambient support $[1,3X]$ of bounded tripling. As in [B134](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2ccdff95a736a1e670f7603f975f0e994cbf5459/research/pointwise-sieve/pass-134.md) each final direction is a signed sum of $2^t$ independent draws of one original type. The integral bounds the expected maximum atom of its difference law by Fourier inversion. By Markov and a union bound retain a large box with all atoms $\ll L^{O(1)}/T$, each law supported on $[-O_t(T),O_t(T)]$. For this tuple dominate the laws by uniform intervals after taking the absolute value of the base sum.
 
 ### Localize the resulting ordinary cubes
 

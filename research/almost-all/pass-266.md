@@ -8,7 +8,7 @@ This is a classical branch calculation, **not** an application of any fixed exte
 $$
  T=\log R,\qquad J=\sqrt T+\log(1/\eta),\qquad \delta_*=2048J/T .
 $$
-By the classical ineffective Siegel bound as in [C067](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4524ec239ff1c8d74f5083b4b7b3b2d07b4b62a0/research/factor-geometry/pass-067.md), $1-\beta\gg_\epsilon w^{-\epsilon}$ for each fixed $\epsilon>0$, so $J=o(T)$. Use the **stronger kernel test** of no zero with $\Re s>1-\delta_*$ through height $e^{64J}$. It omits at most $\exp(O(\delta_* L))=X^{o(1)}$ kernel labels by A261's Thorner–Zaman count with $Q=8X$; this is not a bound on the remaining deficient names. In particular a kernel matching $\psi$ is excluded, not paid.
+By the classical ineffective Siegel bound as in [C067](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/87b4cab68984011194ebff623e01fa324cb9d055/research/factor-geometry/pass-067.md), $1-\beta\gg_\epsilon w^{-\epsilon}$ for each fixed $\epsilon>0$, so $J=o(T)$. Use the **stronger kernel test** of no zero with $\Re s>1-\delta_*$ through height $e^{64J}$. It omits at most $\exp(O(\delta_* L))=X^{o(1)}$ kernel labels by A261's Thorner–Zaman count with $Q=8X$; this is not a bound on the remaining deficient names. In particular a kernel matching $\psi$ is excluded, not paid.
 
 **Relative harmonic comparison.** For $1\le f\le X^{O(1)}$ and $R^{1/4}\le y\le R$ one then has
 $$
@@ -24,7 +24,7 @@ The retained linear waves go to $X^{.51}$, **not** $D^6$. This does not give the
 
 ## A2. Check for duplicate coverage: all noncentral high marks on the screened name
 
-No atypical unresolved row has passed the native test. We now try to falsify its **novelty** without expanding the acceptance bar: would such a row already have to carry genuine pairs in a different physical window? Keep the necessary [A262](pass-262.md) premise $H(\chi_m)\le.000106$, at the same $X<n\le2X$, without restricting $m$. In this section only use [B015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/02748fc2907bdd43c929bc3ae454c4393f5f60fc/research/pointwise-sieve/pass-015.md)'s genuine high half $n/2<k\le n$. Set $l=\log n$, $X'=\#\{k:P=n+k\ {\rm prime}\}\sim n/(2l)$, $Z_h=(X')^{1/28}$, $f_p$ the ordinary reduced-root fraction there, $V(t)=\prod_{p<t}(1-f_p)$ and $W_h=X'V(Z_h)$. The high parent consists of those linear-prime sites with $Q=n+k^2$ squarefree and free of prime factors below $Z_h$. It is **not** the native candidate list. We claim
+No atypical unresolved row has passed the native test. We now try to falsify its **novelty** without expanding the acceptance bar: would such a row already have to carry genuine pairs in a different physical window? Keep the necessary [A262](pass-262.md) premise $H(\chi_m)\le.000106$, at the same $X<n\le2X$, without restricting $m$. In this section only use [B015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/22447c19ae7a8289effff7c81b57844319994757/research/pointwise-sieve/pass-015.md)'s genuine high half $n/2<k\le n$. Set $l=\log n$, $X'=\#\{k:P=n+k\ {\rm prime}\}\sim n/(2l)$, $Z_h=(X')^{1/28}$, $f_p$ the ordinary reduced-root fraction there, $V(t)=\prod_{p<t}(1-f_p)$ and $W_h=X'V(Z_h)$. The high parent consists of those linear-prime sites with $Q=n+k^2$ squarefree and free of prime factors below $Z_h$. It is **not** the native candidate list. We claim
 $$
  \#\{k\text{ in the high parent}: Q\text{ composite},\quad
                           P^-(Q)\le n^{.9999}\}<.053 W_h.          \tag{266.A2}

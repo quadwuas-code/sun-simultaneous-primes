@@ -78,7 +78,7 @@ Fix $\eta$ sufficiently small **before** letting $Y$ grow. By A127 the actual pl
 
 ### The starts and the actual reflected columns
 
-First, outside $O(Y^{.70})$ rows we have $\lambda_n>.18$. Use [B023's exact convolution](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f269be7fd4f6369e7c3f45e548a2538839a39ee3/research/pointwise-sieve/pass-023.md) $t\mu_n=\mu_n*\nu_n$ and its interval estimate above $.25$. For primes $(2Y)^{.30}<p\le Y^{.35}$, the mean square over starts of
+First, outside $O(Y^{.70})$ rows we have $\lambda_n>.18$. Use [B023's exact convolution](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/483fc09e7b7521197e08ddd9c9ce0a6879b89ef7/research/pointwise-sieve/pass-023.md) $t\mu_n=\mu_n*\nu_n$ and its interval estimate above $.25$. For primes $(2Y)^{.30}<p\le Y^{.35}$, the mean square over starts of
 $$
        \sum_p \left(\frac{-n}p\right)\frac{\log p}{p\log Y}
 $$

@@ -1,6 +1,6 @@
 # A291: A separated short prime edge and exact opposite least-prime marks
 
-**R53 Persistent. A 50/100 (+0) on genuine same-offset primes for every start.** [Council 290](handoff-290.md), [A290](pass-290.md). Classical on two separate populations. The strict high cells, one-margin restorations and reverse samples of [XR020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/handoff-020.md)–[XR022](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-022.md) do not replace either comparison here. No newly resolved start.
+**R53 Persistent. A 50/100 (+0) on genuine same-offset primes for every start.** [Council 290](handoff-290.md), [A290](pass-290.md). Classical on two separate populations. The strict high cells, one-margin restorations and reverse samples of [XR020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/handoff-020.md)–[XR022](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-022.md) do not replace either comparison here. No newly resolved start.
 
 ## A1. Separate the signed bands on the actual five-factor edge
 
@@ -42,6 +42,6 @@ On $c(k)<0$, $z<q\le z^2$, take $S_1$ to be this actual part of $S_{\rm marks}$,
 $$
  y=qabv,\qquad q<a<b,\quad Y/q<ab\le Y,\quad v\ \text{prime},\quad v\gg X^{.94602}/q .
 $$
-Here $a,b$ are primes, $v>Y$, and the sole mark is $ab$: neither $a$ nor $b$ alone reaches the open lower cutoff. Its coefficient is exactly $-1$ in odd-minus-even units. No existence on $E$ is asserted. The joint bound $S_1\ge-.00025D$ is open; if paid it leaves the sufficient $S_{\rm marks}-S_1\ge K\lambda F-S_0-.00225D$. No transfer from [XR020–022](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-022.md)'s different strict or projected populations, and no C134 conclusion.
+Here $a,b$ are primes, $v>Y$, and the sole mark is $ab$: neither $a$ nor $b$ alone reaches the open lower cutoff. Its coefficient is exactly $-1$ in odd-minus-even units. No existence on $E$ is asserted. The joint bound $S_1\ge-.00025D$ is open; if paid it leaves the sufficient $S_{\rm marks}-S_1\ge K\lambda F-S_0-.00225D$. No transfer from [XR020–022](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-022.md)'s different strict or projected populations, and no C134 conclusion.
 
 **Mutual checks.** A2 checked A1's edge cutoff equalities, disjoint placements and two prime-ratio bounds. A1 checked A2's antichains, four-factor obstruction, flag restoration and signed margins. Both approve the exact reductions, not the open estimates. Internal checks only. Signed: sun_r53_a1 and sun_r53_a2.

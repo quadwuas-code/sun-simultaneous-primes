@@ -58,7 +58,7 @@ $$
  \sum_n\left|\sum_{j=1}^h 1_{k\equiv t\bmod m}
              \Theta(P)(\Theta(Q)-C_z(Q))\right|\ll_J Xh L^{-J}.        \tag{2a}
 $$
-Here are the details verifying the use of [C117 (98a)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f5fced62430775580f1fa02b89f0374d0130dc2b/research/factor-geometry/pass-117.md) beyond its stated offset interval.
+Here are the details verifying the use of [C117 (98a)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f54d18a95a3364b836fc0040b01ae58e9c6b6e8e/research/factor-geometry/pass-117.md) beyond its stated offset interval.
 
 * Its proof controls each such slab before summation. Translating by $b^2$ leaves $n+j^2+2bj\in[X,3X]$ because $Kh=o(X)$. The two differences have slopes $2u,2v,2(u+v)$, independent of $b$; the constants are $O(Kh)$ and translate the supports. With $\delta=L^{-J-10}$ and $R=\lfloor h\delta^{100}\rfloor$, [KKL v3, Lemma 4.4 and Theorem 1.10](https://arxiv.org/pdf/2407.08636v3#page=7) still apply: $R$ fits the three-slope small-box condition at density $\gg\delta^4$, $2R^3\le X$, and the concatenated shift scale is $R^2$.
 * The **untranslated** output blocks start at $Y\asymp X^{1.05002}$ and $Y^{5/8+.002}<R^2\le Y$. Thus [Teräväinen v2, Theorem 1.1](https://arxiv.org/pdf/2610.03707v2#page=2) pays the same fixed-order block norms in C117 after choosing $B$ large. Its possible exceptional character term is negligible by Siegel at logarithmic level as there. The C117 Fourier comparison for the difference laws costs $O(1/R^2)$ per direction, cancelling the corresponding block length; there is no power loss from the number of blocks.
@@ -80,7 +80,7 @@ For each class sum **absolute slab errors** before Markov. The resulting bound i
 
 Finally repeat just the **tail** in [A140 (3)](pass-140.md) starting at $T=z$, not at $\sqrt L$. With $M=X^{3/4}$ its nonsmooth Dirichlet sum has second moment $\ll X/z+ML$, and both truncation tails beat every fixed inverse log for fixed $B$. Hence off $O(X/L^C)$ rows the difference between $L(1,\chi_n)$ and its product through $z$ is $O(L^{-D-4})$ by taking $B>C+2D+12$. The latter product is $\gg1/\log z$; the remaining Euler-factor correction is $1+O(L/z)$. Thus $\mathfrak S_z=\mathfrak S+O(L^{-D-1})$, proving (2). On these rows $\mathfrak S\gg1/\log z$ by [A001](pass-001.md)'s local lower. Taking $D>A+3$ and using $\log P=L+O(1)$ and $\log Q=2\log K+O(1)$ gives the stated count.
 
-This does not give [B125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f269be7fd4f6369e7c3f45e548a2538839a39ee3/research/pointwise-sieve/pass-125.md)'s stretched error, reflected parity, or uniformity on every short interval of **starts**. Even all squares could be exceptions.
+This does not give [B125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/483fc09e7b7521197e08ddd9c9ce0a6879b89ef7/research/pointwise-sieve/pass-125.md)'s stretched error, reflected parity, or uniformity on every short interval of **starts**. Even all squares could be exceptions.
 
 **Mutual checks.** A2 checked rational primitives and Bessel, the two-coordinate lcm spacing, sinc-square periodization, fixed extra-part compression and the one-sided cluster exponent. A1 checked the KKL slab scales, quantitative prime preprint threshold, translated short-prime progressions, class and Bonferroni factors, absolute-slab Markov step and infinite-product error. Signed: sun_r28_a1 and sun_r28_a2.
 

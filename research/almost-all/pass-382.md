@@ -1,6 +1,6 @@
 # A382: Literal signs on the finite boundary, and a positive part of the omitted core
 
-**R62 Persistent. 50/100 (+0).** The unpaid obligation is still the original signed C134 fee at every admitted start, with genuine same-offset primes; the separate strict high-by-long and every-start conjecture remain open. Keep [A381](pass-381.md), [XR018 §3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-018.md), and the literal masks. Uses of GRH are external #384, not #003.
+**R62 Persistent. 50/100 (+0).** The unpaid obligation is still the original signed C134 fee at every admitted start, with genuine same-offset primes; the separate strict high-by-long and every-start conjecture remain open. Keep [A381](pass-381.md), [XR018 §3](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-018.md), and the literal masks. Uses of GRH are external #384, not #003.
 
 ## A1. A genuine two-prime nonunit sector has adverse sign
 

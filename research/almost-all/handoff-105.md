@@ -50,7 +50,7 @@ Both groups occur in **every** such block for large $X$; the normalized local un
 
 ## Council 105: six OPEN tests
 
-**Common verified snapshots:** [A105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e30e523b7de3151e11bb5c3b8404704ccc911ef1/research/almost-all/pass-105.md) | [B105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8e9cdf500b11c6cddd9ff2152658529dd9281b4e/research/pointwise-sieve/pass-105.md) | [C105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7eb8191baca98e5ba4aea03ce5569facbde777be/research/factor-geometry/pass-105.md).
+**Common verified snapshots:** [A105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3f80ee5d3191725e9b85f42ae15a7d19e978ffe5/research/almost-all/pass-105.md) | [B105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/cafc9abd24ac1d9b2c0dd96056b5e7988368c211/research/pointwise-sieve/pass-105.md) | [C105](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/06f382e99ccdde596965ab3149e23e7c45befea0/research/factor-geometry/pass-105.md).
 
 The ballot is on assigning these tests, not on their truth or external validation. Keep the different populations, orientations, normalizations and exceptional sets separate.
 

@@ -4,7 +4,7 @@
 * $Q$ is prime;
 * $P$ is squarefree, $P^-(P)\ge X^{.08}$, $\Omega(P)\le4$.
 
-This is a proposed deduction, not a novelty claim. The prime is on the **quadratic** side. In particular this is not the same statement as [B019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/bfc6b2372196e9915d49161776695ce829f98a79/research/pointwise-sieve/pass-019.md), where the linear value is prime at much larger offsets. We adapt its least-factor subtraction and weighted sieve to [A024](pass-024.md)'s norm-prime sequence; here no switch to a second incidence sieve is needed.
+This is a proposed deduction, not a novelty claim. The prime is on the **quadratic** side. In particular this is not the same statement as [B019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/14fa40c02f836b16e7182a893670294f8b22eba8/research/pointwise-sieve/pass-019.md), where the linear value is prime at much larger offsets. We adapt its least-factor subtraction and weighted sieve to [A024](pass-024.md)'s norm-prime sequence; here no switch to a second incidence sieve is needed.
 
 Use any fixed nonnegative nonzero compact smooth weight from A024, $a_{r,k}=W_X(\alpha)\Theta(Q)$, $T=\sum a_{r,k}\asymp_{m,W}R_m H$, $L=\log X$. Write
 \[

@@ -38,7 +38,7 @@ $$
 $$
 The odd-prime Selberg square at radius $n^{.007}$ has mean no more than **twice** this product.
 
-**Relative orbit price.** In [C142](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cd023138af90d2cabe5130dbecb1e6d5613d885/research/factor-geometry/pass-142.md)'s residue argument take one reduced representative $F$ per class. Completing each primitive vector $v$ with $F[v]=u$ to determinant one gives a root of $-n$ modulo $u$ by the transformed off-diagonal. The same root gives the same matrix after a shear. The only multiplicity is the automorphism group, of order at most six by the shortest-vector argument. If $p\parallel u$ and $p^2\mid n$, the transformed matrix would be imprimitive, so the deleted first power in [A264](pass-264.md)'s $R(u)$ applies. Consequently
+**Relative orbit price.** In [C142](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/bd912512d8f511fb5b8ce0247f2337f78fbe624b/research/factor-geometry/pass-142.md)'s residue argument take one reduced representative $F$ per class. Completing each primitive vector $v$ with $F[v]=u$ to determinant one gives a root of $-n$ modulo $u$ by the transformed off-diagonal. The same root gives the same matrix after a shear. The only multiplicity is the automorphism group, of order at most six by the shortest-vector argument. If $p\parallel u$ and $p^2\mid n$, the transformed matrix would be imprimitive, so the deleted first power in [A264](pass-264.md)'s $R(u)$ applies. Consequently
 $$
  \sum_F\sum_{v\ \rm primitive} F[v]^{-\sigma}
        \le6\sum_{u\ge1}R(u)u^{-\sigma},\qquad \sigma>1 .
@@ -49,7 +49,7 @@ $$
 $$
 since $6\zeta(2)^2\cdot4.5/\pi<24$. Dividing by $D(y)$ reconstructs the full product through $y$ (including 2), with the primes of $n$ above $y$ costing $1+o(1)$. Above $z$ the extra product is at most $(1+o(1))\log y/\log z$ by Mertens. By [A265](pass-265.md), $24(4.22\cdot10^{-10})(.003/\delta)<.00007$, proving the first estimate.
 
-**Relative local square.** By [B137](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/02748fc2907bdd43c929bc3ae454c4393f5f60fc/research/pointwise-sieve/pass-137.md), at odd $p$ the probability of a nonunit first entry is $(1+\xi_p)/(p+1)$, while on units the shear makes the off-diagonal uniform. Therefore
+**Relative local square.** By [B137](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/22447c19ae7a8289effff7c81b57844319994757/research/pointwise-sieve/pass-137.md), at odd $p$ the probability of a nonunit first entry is $(1+\xi_p)/(p+1)$, while on units the shear makes the off-diagonal uniform. Therefore
 $$
  \kappa_p=(1-1/p)^2(1-f_p)(1-\xi_p/p)/(1-p^{-2}),\qquad
  1-\kappa_p\le [1+2(1+\xi_p)]/p .

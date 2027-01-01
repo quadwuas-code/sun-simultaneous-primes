@@ -54,7 +54,7 @@ assert 94*(659827*S//100000-a-up(20000*b,2499))-6*548830*S//100000>2757*S//100
 
 ## A2. An asymptotic on logarithmically short boxes in every linear-prime class
 
-Take [B129's transposed box](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3ebefebb146c66f0ef071b64fe4f726a2c8e803e/research/pointwise-sieve/pass-129.md), now with large parameter $Y$, $L=\log Y$, $X=(2.2K)^2$. Fix $A>0$ and a nonzero smooth $0\le\psi\le1$ compactly supported in $(0,1)$. Use $Y/L^A\le U\le Y/100$, $(K,K+U]\subset(Y/3,3Y]$, $(P_0,P_0+U]\subset(Y,5Y]$ with $Y/2<P-k<3Y$ throughout. Take **any** $m\le L^A,\ (c,m)=1$, even moduli included. Put
+Take [B129's transposed box](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3425689a89df111ed30521cf25b2047731e4c39a/research/pointwise-sieve/pass-129.md), now with large parameter $Y$, $L=\log Y$, $X=(2.2K)^2$. Fix $A>0$ and a nonzero smooth $0\le\psi\le1$ compactly supported in $(0,1)$. Use $Y/L^A\le U\le Y/100$, $(K,K+U]\subset(Y/3,3Y]$, $(P_0,P_0+U]\subset(Y,5Y]$ with $Y/2<P-k<3Y$ throughout. Take **any** $m\le L^A,\ (c,m)=1$, even moduli included. Put
 $$
  \mathcal P_{m,c}=\{P\in(P_0,P_0+U]\ {\rm prime}: P\equiv c\bmod m\},
  \qquad \rho_\ell(c)=\#\{k\bmod\ell:c+k(k-1)\equiv0\bmod\ell\}.

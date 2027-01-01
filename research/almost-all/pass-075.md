@@ -111,7 +111,7 @@ Summing only $j>h$ and multiplying by $2/.333$ gives the three displayed $B$ bou
 
 ### A separately priced two-factor strip
 
-On the first line ($y=.150$) remove also from $C_{\le4}(E)$ the actual terms $Q=pq$ with smaller prime exponent $a=\log p/L\in[z,.047]$. Call what remains $C_{\rm rem}(E)$. Adapting [B075](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/dc53af836a18ee478ee0ba561eaa30e88e3b2d82/research/pointwise-sieve/pass-075.md)'s dominant-factor idea, but **not** importing its window or distribution theorem, this strip costs at most
+On the first line ($y=.150$) remove also from $C_{\le4}(E)$ the actual terms $Q=pq$ with smaller prime exponent $a=\log p/L\in[z,.047]$. Call what remains $C_{\rm rem}(E)$. Adapting [B075](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/e5df3737d4e863871ae37bc6f1e4cd1ad129541e/research/pointwise-sieve/pass-075.md)'s dominant-factor idea, but **not** importing its window or distribution theorem, this strip costs at most
 $$
  \omega(E)\,\frac{2}{.19995}\int_z^{.047}
      \frac{.04995+a}{a(D-a)}\,da+o(1)
