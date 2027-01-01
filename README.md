@@ -6,6 +6,8 @@ For example, when $n=8$, $k=3$ gives $11$ and $17$.
 
 ## Manuscripts and Lean proofs
 
+**Prime-chain verification update** · [What Lean proves and what remains](formal/CHAIN-STATUS.md). The supply of starting primes is now unconditional. The infinite-chain conclusion still depends on prime distribution estimates.
+
 * [Primes represented by shifted squares in shorter averages](papers/short-shifts/main.pdf) · [LaTeX](papers/short-shifts/main.tex)
 * [Infinite branching in quadratic prime chains](papers/prime-chains/main.pdf) · [LaTeX](papers/prime-chains/main.tex)
 

@@ -12,7 +12,7 @@ python formal/verify.py
 
 The [driver](verify.py) copies only the sources and configuration into an empty temporary project. It checks the version, treats Lean warnings as errors, imports every local module, and inspects every local declaration using [the audit template](Audit.lean.in). It rejects project axioms and unsafe declarations. Transitive dependencies are limited to the standard Lean foundations `propext`, `Classical.choice` and `Quot.sound`. It replays each module separately with `leanchecker` and compares the audit report with [verification.txt](verification.txt). This replay uses the Lean kernel. The run includes trial division for a 75-billion-sized prime and may take several minutes. For intentionally changed sources, inspect the changes before running `python formal/verify.py --record` to regenerate the report.
 
-The recorded build checks 11 modules. Its 359 named theorem declarations include generated equations, projections and auxiliary facts. This number measures the contents of the audit, not progress towards an asymptotic theorem.
+The [audit report](verification.txt) lists every module and its named theorem declarations. These include generated equations, projections and auxiliary facts. Declaration counts do not measure progress toward an asymptotic theorem.
 
 ## Paper I · [Primes represented by shifted squares in shorter averages](../papers/short-shifts/main.pdf)
 
@@ -31,6 +31,8 @@ A formal proof still needs the square model comparison with its uniform coeffici
 
 ## Paper II · [Infinite branching in quadratic prime chains](../papers/prime-chains/main.pdf)
 
+**New verification pass.** Start with [the proof map and precise remaining premises](CHAIN-STATUS.md). The initial prime supply, numerical scale construction, and passage from a one-interval estimate to simultaneous adaptive branching have Lean proofs. Two reductions connect the linked-row problem to specific open arithmetic estimates. The discussion below describes the earlier interface on which they build.
+
 The [chain module](Sun/Chain.lean) defines the actual prime population and actual quadratic successors on integer intervals. Its main reductions use normalizations corresponding to $\lambda=1$ and $1/4$. For a scale $X_j$, let $F_j$ count unobstructed prime parents for which some rule supplies too few prime offsets. The threshold includes the cost of removing the next exceptional congruence classes. The analytic target of the discrete reduction is
 
 $$
@@ -44,7 +46,7 @@ $$
 
 ### Missing proof obligations
 
-The uniform one-step estimate still requires the bilinear comparison, the real-character analysis, the exceptional-modulus estimates and the uniform determinant sieve for semiprimes. Lean would then need to construct the scale parameters, prove the numerical hypotheses for sufficiently large inputs, obtain the population bound, and justify the general real-scale and stronger branching statements. Neither the raw count nor the signed discrepancy estimate is discharged by the examples.
+The [one-interval estimate](Sun/OneStep.lean) remains open. The alternative [analytic reduction](Sun/Analytic.lean) now includes a proved comparison for the actual square sequence, but still requires the model estimates, bilinear cancellation, an exceptional-conductor law and sufficient savings from the sifted counts. The new integer-scale proofs cover the two normalizations used for the mixed menu and linked representations. The argument for arbitrary real scale factors in the paper is outside this formalization.
 
 ## What the audit means
 

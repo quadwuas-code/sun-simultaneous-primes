@@ -21,7 +21,25 @@ Sun.Chain.Plan.Data.reduce_to_counts Sun.Chain.Plan.Data.linked_from_counts
 Sun.Chain.Obstruction.divisor_bound Sun.Endpoint.weight_bound Sun.Endpoint.linked_from_discrepancy
 Sun.Short.all_four_pointwise Sun.Short.sieve_prime Sun.Short.mass_eq_divisorSum
 Sun.Short.roughness_exact Sun.Short.truncation_forces_square Sun.Short.Grid.cell_enclosure
-Sun.Support.frequency_window Sun.Support.omitted_term""".split())
+Sun.Support.frequency_window Sun.Support.omitted_term
+Sun.Chain.Population.dyadic_lower Sun.Chain.Plan.population_lower
+Sun.Chain.Plan.Data.population_bound_at Sun.Chain.Conductor.costs
+Sun.Chain.Scales.graph_scale Sun.Chain.Scales.missing_uniform Sun.Chain.Scales.retained
+Sun.Chain.Scales.tenth_root Sun.Chain.Scales.square_paths Sun.Chain.Scales.eventual_saving
+Sun.Chain.Bridge.shift_count Sun.Chain.Bridge.budget_one
+Sun.Chain.Bridge.single_to_infinite Sun.Chain.Bridge.linked_chains
+Sun.Chain.Bridge.interval_to_supply Sun.Chain.Bridge.mixed_from_intervals
+Sun.Chain.Bridge.linked_from_intervals Sun.Chain.Bridge.menu_from_intervals
+Sun.Compare.Cut.ordered Sun.Compare.weight_expand Sun.Compare.decompose
+Sun.Compare.comparison Sun.Compare.signed_identity Sun.Compare.linked_from_forms
+Sun.Compare.count_with_tail Sun.Compare.meanSquare_of_gram
+Sun.Compare.meanSquare_of_repetitions Sun.Compare.stageOfBlocks_estimates
+Sun.Determinant.reduction Sun.Determinant.representative Sun.Determinant.largePair_iff
+Sun.Determinant.local_density Sun.Determinant.local_bounds Sun.Determinant.semiprime_bound
+Sun.Determinant.linear_density Sun.Determinant.charge_bound
+Sun.Progression.root_mean Sun.Progression.weighted_bound Sun.Progression.average_bound
+Sun.Progression.progression_error Sun.Progression.linear Sun.Chain.Analytic.Comparisons.full
+Sun.Chain.Analytic.Tests.control Sun.Chain.Analytic.linked_from_local_tests""".split())
 
 def require(ok, reason):
     if not ok:
