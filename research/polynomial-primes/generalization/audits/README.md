@@ -2,7 +2,7 @@
 
 **1 January 2027 · Four independent AI proof checks and one literature search**
 
-The [original Sun draft](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/e0bffa47ac6edf7ed8ad25a3cf63dcf3a48dd4fa/research/polynomial-primes) asks how far a prime-counting average can be shortened and whether linked prime pairs can continue indefinitely. The four proof checks found no counterexample to either proposed conclusion **under the stated analytic inputs**. They did find two errors in intermediate steps of those inputs, one already recorded in the earlier review. Both have proposed repairs. Independent specialist review of the repairs is still needed. This is an internal assessment of research drafts, without a claim to priority or a proof for every Sun row.
+The [original Sun draft](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/6369f9bee2bb8f0a7b66a2ab98d9fd331c2b5d9b/research/polynomial-primes) asks how far a prime-counting average can be shortened and whether linked prime pairs can continue indefinitely. The four proof checks found no counterexample to either proposed conclusion **under the stated analytic inputs**. They did find two errors in intermediate steps of those inputs, one already recorded in the earlier review. Both have proposed repairs. Independent specialist review of the repairs is still needed. This is an internal assessment of research drafts, without a claim to priority or a proof for every Sun row.
 
 ## Which claim is worth pursuing first?
 

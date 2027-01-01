@@ -40,3 +40,7 @@ python research/polynomial-primes/generalization/linked_checks.py
 ```
 
 The [first numerical calculation](../research/polynomial-primes/generalization/scales_checks.txt) uses eleven moments. The [second calculation and finite test outputs](../research/polynomial-primes/generalization/audits/checks.txt) use a separate implementation for the mass. Neither program supplies a proof of the analytic estimates. The exact distinction between stored integer comparisons and the unformalized continuous integrals is documented in the [proof inventory](../formal/README.md).
+
+## Repository link update
+
+The repository was republished with sanitized Git author metadata. The mathematical content is unchanged. The original Lean supplement snapshot is preserved at [this exact clean revision](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/5aa7d7723c01adb291ef5592f1b5a1c67ebe927e/formal), and the research archive cited in Paper I is at [this exact clean revision](https://github.com/quadwuas-code/sun-simultaneous-primes/tree/5c3ba4ddee15481b23a57e33580648da82fc5a29/research/polynomial-primes/generalization). Previously published PDFs may still contain the original historical links.
