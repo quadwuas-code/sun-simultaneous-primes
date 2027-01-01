@@ -1,5 +1,7 @@
 # What to check before claiming a new theorem
 
+> [Updated review](audits/README.md) · The four proof checks, the second integral certificate and the public priority search supplement this initial guide.
+
 The four investigations and two follow-up arguments have undergone internal cross-checks. Their proof status varies. The computations below are reproducible. The external estimates have been read for scope and use, with only parts of their proofs checked. No independent human referee or formal proof checker has certified the arguments.
 
 ## 1. A comparison in the same units

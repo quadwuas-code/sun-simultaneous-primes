@@ -8,7 +8,7 @@ Sun asks for a successful offset at every prescribed integer. Writing $p=n+k$ gi
 
 ## Review status
 
-These AI-assisted drafts are unrefereed. Treat all claimed asymptotics and infinite statements as proposals. No priority claim is made. Independent proof checks are in progress.
+These AI-assisted drafts are unrefereed. Treat all claimed asymptotics and infinite statements as proposals. No priority claim is made. [Four AI proof checks and a public literature search](generalization/audits/README.md) found no counterexample to either main claim under the stated inputs. Two intermediate steps in the source literature require corrections. The [proposed repairs](generalization/audits/transfer.md) need independent expert review. The [second numerical calculation](generalization/audits/mass.md) confirms the integral margin.
 
 | Question | Scope and main checks |
 |---|---|

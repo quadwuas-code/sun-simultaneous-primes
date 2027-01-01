@@ -1,0 +1,32 @@
+python generalization/audits/mass_check.py 320000
+beta=385/1000   positive-volume profiles through t=1: 165   minimum transfer margin: 45/10^6
+11421130386051242320699875191/320000000000000000000000000000 <= mass <= 11458668512982953215184951213/320000000000000000000000000000
+3569103/10^8 <= mass <= 3580834/10^8
+beta=387/1000   positive-volume profiles through t=1: 165   minimum transfer margin: 45/10^6
+29770748051953619610436907443/320000000000000000000000000000 <= mass <= 29803743883653191930952659867/320000000000000000000000000000
+9303358/10^8 <= mass <= 9313670/10^8
+beta=390/1000   positive-volume profiles through t=1: 164   minimum transfer margin: 45/10^6
+52420797613243612097860992409/320000000000000000000000000000 <= mass <= 52448841303616673262475758814/320000000000000000000000000000
+16381499/10^8 <= mass <= 16390263/10^8
+beta=400/1000   positive-volume profiles through t=1: 164   minimum transfer margin: 45/10^6
+104619119003400703183886734678/320000000000000000000000000000 <= mass <= 104639903787310763661581495152/320000000000000000000000000000
+32693474/10^8 <= mass <= 32699970/10^8
+Continuation integral >= 1808655629/2792727504 > 16/25 before endpoint subtraction.
+
+python generalization/audits/structure_check.py
+Prime local tests 15900
+Joint complete-period tests 24
+Prime-power identities 416
+Quadratic obstruction tests 1152
+
+python generalization/audits/transfer_check.py
+GMPP transformed test argument and support ratio 2223081/4194304 96/503
+GM printed and corrected quartics 3 5
+Balanced branch terms 691245 across 18 categories
+Wrong answers if cross-gcd is omitted 10654
+
+python generalization/audits/uniformity_check.py
+157681 unit means including all real twists on the test moduli
+48960 odd progression kernel means
+306 complete period Jacobi cross terms
+200 odd Euler product coefficients

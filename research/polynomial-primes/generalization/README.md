@@ -1,6 +1,6 @@
 # Prime values beyond Sun’s pair
 
-> **Unverified research.** Check the [current review status](../README.md) before citing any claim. These drafts and computational checks were developed with AI assistance.
+> **Unverified research.** Check the [four AI proof checks and priority search](audits/README.md) before citing any claim. These drafts and computational checks were developed with AI assistance.
 
 **Six proposed extensions · 1 January 2027 · Research draft**
 

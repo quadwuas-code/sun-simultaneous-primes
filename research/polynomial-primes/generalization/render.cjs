@@ -11,9 +11,17 @@ Object.assign(symbols.fraktur,{p:"𝔭",a:"𝔞",b:"𝔟",f:"𝔣",D:"𝔇"})
 Object.assign(symbols.script,{F:"ℱ",T:"𝒯",R:"ℛ",C:"𝒞"})
 symbols.script.L="ℒ"
 Object.assign(symbols.script,{G:"𝒢",V:"𝒱",N:"𝒩",U:"𝒰"})
-symbols.bold={a:"𝐚",t:"𝐭",v:"𝐯"}
+symbols.bold={a:"𝐚",t:"𝐭",v:"𝐯",u:"𝐮"}
+const path=require("node:path").posix
+const number=i=>String(i).padStart(2,"0")
 const parts=[
- ["README","What changed"],
+ ["audits/README","Audit verdict"],
+ ["audits/transfer","Analytic transfer"],
+ ["audits/mass","Integral and weights"],
+ ["audits/uniformity","Exceptional sets"],
+ ["audits/structure","Chains and pruning"],
+ ["audits/priority","Priority search"],
+ ["README","Six proposals"],
  ["continuation","Infinite continuation"],
  ["scales","The 0.385 calculation"],
  ["higher","Cubes and higher powers"],
@@ -46,13 +54,13 @@ function section([key,label],index){
     if(/^(https?:|#)/.test(url))return all
     hrefs++
     url=url.replace(/\.md#.*$/, ".md")
-    if(url.startsWith("../"))return 'href="'+url.slice(3)+'"'
-    if(/\.md$/.test(url))return 'href="#'+url.split("/").at(-1).slice(0,-3)+'"'
-    const local=url.startsWith("../")?url.slice(3):"generalization/"+url
+    const local=path.join(path.dirname(file),url)
+    const dest=parts.find(([k])=>local==="generalization/"+k+".md")
+    if(dest)return 'href="#'+dest[0]+'"'
     if(!existsSync(local))throw Error("Missing local file "+local)
     return 'href="'+local+'"'
  }).replace(/<table>/g,'<div class="pan"><table>').replace(/<\/table>/g,"</table></div>")
- return '<section id="'+key+'"><div class="num">'+(index?'0'+index+' &nbsp;/&nbsp; '+label:'NUMBER THEORY &nbsp; / &nbsp; PRIME VALUES &nbsp; / &nbsp; RESEARCH DRAFT')+'</div>'+html+'<a class="back" href="#README">Return to summary ↑</a></section>'
+ return '<section id="'+key+'"><div class="num">'+(index?number(index)+' &nbsp;/&nbsp; '+label:'NUMBER THEORY &nbsp; / &nbsp; PRIME VALUES &nbsp; / &nbsp; RESEARCH DRAFT')+'</div>'+html+'<a class="back" href="#audits/README">Return to verdict ↑</a></section>'
 }
 const css=`
 :root{--ink:#162c37;--teal:#105b77;--rust:#9b4327;--rule:#c9d5d3}
@@ -83,9 +91,9 @@ li{padding-left:5px;margin-bottom:.55em}blockquote{border-left:3px solid var(--t
 @media(max-width:900px){.wrap{display:block}aside{position:static;padding:20px 0 0}nav{grid-template-columns:1fr 1fr}section{padding-top:34px}body{font-size:17px}}
 @media print{.wrap{display:block;max-width:none;padding:0}body{background:white;font-size:11pt}aside,.back{display:none}section{break-before:page;padding:10px 0;border:none}h1{font-size:24pt}h2{font-size:17pt}table{font-size:9pt}tr,.equation{break-inside:avoid}.equation{font-size:9pt}h1,h2,h3{break-after:avoid}a{color:inherit}th{color:#162c37;background:transparent}}
 `
-const nav=parts.map(([k,v],i)=>'<a href="#'+k+'"><span>0'+i+'</span>'+v+'</a>').join("")
+const nav=parts.map(([k,v],i)=>'<a href="#'+k+'"><span>'+number(i)+'</span>'+v+'</a>').join("")
 const content=parts.map(section).join("")
-const doc='<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prime values beyond the Sun pair · Research notes</title><style>'+css+'</style><body><div class="wrap"><aside><header>POLYNOMIAL PRIMES</header><nav>'+nav+'</nav></aside><main>'+content+'</main></div></body></html>'
+const doc='<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shifted squares and prime chains · Audit and research drafts</title><style>'+css+'</style><body><div class="wrap"><aside><header>PRIME VALUES</header><nav>'+nav+'</nav></aside><main>'+content+'</main></div></body></html>'
 console.log({count,hrefs,errors:bad.length})
 if(bad.length){console.error(bad.slice(0,12));process.exitCode=1}
 else writeFileSync("Polynomial-primes.html",doc)

@@ -1,5 +1,7 @@
 # Iterating the prime shifts
 
+> [Audit update](audits/README.md) · The proposed advance is the branching at offsets comparable to the current prime. [The structural review](audits/structure.md) gives weaker constructions for shorter offsets.
+
 **Research draft for independent checking.** The argument below takes [Grimmelt, Merikoski, Pandey and Pascadi (GMPP), Proposition 2.4, p. 6](https://arxiv.org/pdf/2610.41356v1#page=6) as an input, together with the explicitly detailed fixed-determinant estimate in §4. It does not use the factorable estimate Proposition 2.2 or Grand RH. This is a stronger error analysis than the original first moment. It needs independent review.
 
 ## 1. A proposed infinite continuation theorem
