@@ -10,7 +10,7 @@ $$
  \sum_k W(k/U)\Theta(n+k)e(\alpha(n+k^2))
  \sum_m V(m/U^2)\Theta(m)e(-\alpha m).
 $$
-The full circle integral counts genuine pairs with their logarithms and weight $W$. Take $R=L^{1700}$, $K=\exp(L^{.35})$, $J=\exp(L^{.25})$, $P_R=\prod_{\ell\le R}\ell$ over primes. Use [C040](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/023103b8d8f96c1b3b4030dbbce3e9781080f112/research/factor-geometry/pass-040.md)'s possible common Page character $\chi$ of conductor $w$ and zero $\beta$; call it active if present and $w\le J$.
+The full circle integral counts genuine pairs with their logarithms and weight $W$. Take $R=L^{1700}$, $K=\exp(L^{.35})$, $J=\exp(L^{.25})$, $P_R=\prod_{\ell\le R}\ell$ over primes. Use [C040](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f01fa75f623eda5624e753fd2e48c973ab6bdffe/research/factor-geometry/pass-040.md)'s possible common Page character $\chi$ of conductor $w$ and zero $\beta$; call it active if present and $w\le J$.
 
 Take $N=[P_R,w]$ (lcm) when active, $N=P_R$ otherwise. Let $\mathfrak M$ be the disjoint arcs of radius $K/U^2$ around reduced fractions with $q\mid N$, $q\le K$, **excluding** multiples of $w$ when a character is present but inactive. Then uniformly
 $$
@@ -50,7 +50,7 @@ $$
  C_R(n)(1+o(1))\,\mathbb E_{k\bmod N\ {\rm legal}}
  h_N(n+k,n+x)h_N(n+k^2,n+x^2).
 $$
-Here legal includes all primes of $N$ and the harmless relative factor is the Euler product for primes of $w$ above $R$. In the active case use [C059](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/023103b8d8f96c1b3b4030dbbce3e9781080f112/research/factor-geometry/pass-059.md)'s local sign count on this fixed start: either at least $1/8$ of legal offsets have both signs negative, or the quadratic sign is identically positive and the linear sign balances. In the latter case the mean is $1-(n+x^2)^{\beta-1}\asymp1-Y^{2(\beta-1)}$. This proves (2) with **one**, not two, suppression factors. The arcs are selected, not every rational denominator through $K$.
+Here legal includes all primes of $N$ and the harmless relative factor is the Euler product for primes of $w$ above $R$. In the active case use [C059](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f01fa75f623eda5624e753fd2e48c973ab6bdffe/research/factor-geometry/pass-059.md)'s local sign count on this fixed start: either at least $1/8$ of legal offsets have both signs negative, or the quadratic sign is identically positive and the linear sign balances. In the latter case the mean is $1-(n+x^2)^{\beta-1}\asymp1-Y^{2(\beta-1)}$. This proves (2) with **one**, not two, suppression factors. The arcs are selected, not every rational denominator through $K$.
 
 ## B2. A positive power of distribution for the aligned weight, on each nonmatching input
 

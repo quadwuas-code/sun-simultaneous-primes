@@ -28,7 +28,7 @@ At each $r$ independently partition the union in (236) into maximal dyadic grid 
  \ll X^{.01130+o(1)}(Q_0+\sqrt P X^{-.01260})
  \ll \sqrt P X^{-.00130+o(1)}
 \]
-per entry. More generally the packet count and relative width can be traded as $X^\alpha$ and $X^{-.00130-\alpha}$ for $0\le\alpha\le.01130$. This uses the packet argument of [C303 (445)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c413d5b28795da6b292e6c7aea5142d1f1723ac2/research/factor-geometry/pass-303.md) with a new true dual estimate, not its arithmetic hypotheses. Work from the uncut (234); any separate sparse deletion in B304 is made **after** this union. The far signed sum on these integer arguments, not a count of deleted packets, still has to be bounded.
+per entry. More generally the packet count and relative width can be traded as $X^\alpha$ and $X^{-.00130-\alpha}$ for $0\le\alpha\le.01130$. This uses the packet argument of [C303 (445)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/6b28543ca6e698f485c3146f9bb0ff3eee803fd7/research/factor-geometry/pass-303.md) with a new true dual estimate, not its arithmetic hypotheses. Work from the uncut (234); any separate sparse deletion in B304 is made **after** this union. The far signed sum on these integer arguments, not a count of deleted packets, still has to be bounded.
 
 ## B2. Pay the low modes of the whole physical prime detector, not only its short piece
 
@@ -66,6 +66,6 @@ Write $d=rt$, $r=(d,e)$ and $u=tj$. Summing $j$ gives $W_{et}(q_e/t)$, also for 
 \]
 where a prime belongs to $e/r$, $r$, $t$ or none (one can use $1+3f_\ell$ off $Q$ and $3-f_\ell$ on $Q$). This proves (237).
 
-The overlap with [A302](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/63e71b7fa01ace1bc833d09181a328bddec0fbb4/research/almost-all/pass-302.md) is algebraic only: the root masks, AP depth and physical carrier differ. Neither $W_1=J_e$ nor an upper on the high signed sum is assumed. The one-sided $.00000595$ target remains open.
+The overlap with [A302](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2c00f4ae8232f880172d8aa1010cfcea05f39ac7/research/almost-all/pass-302.md) is algebraic only: the root masks, AP depth and physical carrier differ. Neither $W_1=J_e$ nor an upper on the high signed sum is assumed. The one-sided $.00000595$ target remains open.
 
 **Mutual checks.** B2 checked the two integer arguments, adaptive packet bound, union decomposition and exponents. B1 checked the full detector reassembly, unit restoration, proper projections, frozen weights and absolute Euler-product bound. Internal checks only. Signed: sun_r54_b1 and sun_r54_b2.

@@ -21,7 +21,7 @@ $$
 $$
 per dyadic block including the truncated weights. This suffices by B056's class-number lower. No assumption on short character sums at the kernel of $n$ is needed.
 
-Apply the upper Selberg square at radius $Y^{.2495}$ sifting $Q$ below $Y^{.10}$ away from $w$. The normalizer times $V_n^{(w)}(Y^{.10})$ is $\ge F_2(2.495)-o(1)=.6948135379-o(1)$ by [B020](pass-020.md)'s two-copy grid (index 49); omitting primes can only raise that probability. Use $\Theta(Q)\le(2+o(1))L$ and $2\log9/.6948135379<6.325$. Finally the legal $b$ number $\varphi(w)\prod_{s\mid w}(1-f_s(n))$ over prime $s$; half up to $o(1)$ proportion have negative linear sign by [C055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9b6961207d9cb59a8b994e8704734e94b0a63877/research/factor-geometry/pass-055.md)'s largest conductor prime argument. This proves the second bound.
+Apply the upper Selberg square at radius $Y^{.2495}$ sifting $Q$ below $Y^{.10}$ away from $w$. The normalizer times $V_n^{(w)}(Y^{.10})$ is $\ge F_2(2.495)-o(1)=.6948135379-o(1)$ by [B020](pass-020.md)'s two-copy grid (index 49); omitting primes can only raise that probability. Use $\Theta(Q)\le(2+o(1))L$ and $2\log9/.6948135379<6.325$. Finally the legal $b$ number $\varphi(w)\prod_{s\mid w}(1-f_s(n))$ over prime $s$; half up to $o(1)$ proportion have negative linear sign by [C055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/89291f1bd8a4194ae323e0293dd03f93036ce468/research/factor-geometry/pass-055.md)'s largest conductor prime argument. This proves the second bound.
 
 ## B2. Actual high-half pairs on the two negative signs
 
@@ -43,6 +43,6 @@ $$
 $$
 with **B050**'s local $L_n$. Since $(.0092(1+.999^2)/2-.00001)(.4999-.10)>1/300$, the same cap, tail truncation and absolute lower step of B050 prove the assertion.
 
-By [C055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9b6961207d9cb59a8b994e8704734e94b0a63877/research/factor-geometry/pass-055.md), every class $a$ with $A_w\ne1$ admits such a $b$ eventually: if the largest odd conductor prime does not divide $a$, all four sign pairs occur locally and one can prescribe arbitrary legal lifts elsewhere. If it divides $a$, the quadratic sign is fixed there and the linear sign balances independently, while $B_w\ne1$ ensures an available negative quadratic sign. This does not treat $A_w=1$ or give a witness for a specified input.
+By [C055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/89291f1bd8a4194ae323e0293dd03f93036ce468/research/factor-geometry/pass-055.md), every class $a$ with $A_w\ne1$ admits such a $b$ eventually: if the largest odd conductor prime does not divide $a$, all four sign pairs occur locally and one can prescribe arbitrary legal lifts elsewhere. If it divides $a$, the quadratic sign is fixed there and the linear sign balances independently, while $B_w\ne1$ ensures an available negative quadratic sign. This does not treat $A_w=1$ or give a witness for a specified input.
 
 Joint B1/B2 signoff.

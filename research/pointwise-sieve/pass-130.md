@@ -33,7 +33,7 @@ $$
              \sum(A(Q)-.006R(Q))\gg HX/L^2.                             \tag{A1}
 $$
 
-To see this, first use [A128](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4c1f7cb11793a6265ebe7fe577f476e727898a01/research/almost-all/pass-128.md)'s integer upper square through $X^{.000001}$ on any rectangle in $P,k$ of sides $U_1,U_2\le5X$ in this range. The number of sites with $P$ prime, $Q$ rough above $X^{.0464}$ is
+To see this, first use [A128](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/214e9e87365489be0c4f73a7f74f56c0f127ae9d/research/almost-all/pass-128.md)'s integer upper square through $X^{.000001}$ on any rectangle in $P,k$ of sides $U_1,U_2\le5X$ in this range. The number of sites with $P$ prime, $Q$ rough above $X^{.0464}$ is
 $$
                  \ll U_1U_2/L^2+X^{1.01}
 $$
@@ -63,9 +63,9 @@ This is a margin for the original raw comparison, not merely many hits before th
 
 ### Intersect large sets only where the errors allow
 
-* [A128](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4c1f7cb11793a6265ebe7fe577f476e727898a01/research/almost-all/pass-128.md) gives $\lambda_n>.18$ off $O(X^{.70})$ starts. The other B100 alternative is confined to at most one squarefree kernel by the common zero-free strip of [B119](pass-119.md)'s McCurley argument through conductor $8X$: $.00016/\log n<1/(50\log(8X))$. Indeed the primitive character for $-n$ determines its squarefree kernel. This discards $O(\sqrt X)$ more starts.
+* [A128](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/214e9e87365489be0c4f73a7f74f56c0f127ae9d/research/almost-all/pass-128.md) gives $\lambda_n>.18$ off $O(X^{.70})$ starts. The other B100 alternative is confined to at most one squarefree kernel by the common zero-free strip of [B119](pass-119.md)'s McCurley argument through conductor $8X$: $.00016/\log n<1/(50\log(8X))$. Indeed the primitive character for $-n$ determines its squarefree kernel. This discards $O(\sqrt X)$ more starts.
 * In [B113](pass-113.md) the short $d_n\ge1/2$ unless the retained conductor $w$ divides $24n$. Such starts number $O(H/w+1)=o(H)$ when present, since any retained conductor tends to infinity. Also $S_{X^{.49}}(n)\gg1$ off an arbitrarily small fixed fraction in $I$, by [B126](pass-126.md)'s second moment with no progression and period rounding $O(X^{.003}/H)$. With $h=\lfloor X^{.07}\rfloor$, [B115](pass-115.md) gives $N(n)\ge.106d_n S_{X^{.49}}(n)h/L^2$ off $o(H)$ starts; B113's summed error and Markov give $|N(n)-T_n|\le.002d_n S_{X^{.49}}(n)h/L^2$ there after another $o(H)$ removal. Thus both counts clear $a_n$, forcing $\omega_n=0$, and $N(n)$ clears the threshold for $E$.
-* By [B125](pass-125.md)'s power comparison $Z_n\ge1/2$ except on $o(H)$ starts. By [C130 (124)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0169ea35e44711e72c132bfa5823fbcd753224e0/research/factor-geometry/pass-130.md) the genuine long count is $\gg M/L^2$ except on an arbitrarily small fixed fraction, since $H/(ML)\to\infty$. For any fixed slopes, accuracy and moment order in (124) one may keep its joint Gaussian conclusion too.
+* By [B125](pass-125.md)'s power comparison $Z_n\ge1/2$ except on $o(H)$ starts. By [C130 (124)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0e6237e05e57318685ad12ad33850d843d871448/research/factor-geometry/pass-130.md) the genuine long count is $\gg M/L^2$ except on an arbitrarily small fixed fraction, since $H/(ML)\to\infty$. For any fixed slopes, accuracy and moment order in (124) one may keep its joint Gaussian conclusion too.
 
 Choose the two small fractions to leave at least half the high-cell fraction. This proves (A). A separate positive fraction from the middle third does **not** automatically intersect these rows.
 
@@ -135,6 +135,6 @@ $$
 $$
 For the first formula the primes above $y$ excluded by the fixed integers have reciprocal sum $O(L/y)$. This proves (B1), taking a slowly increasing finite list of moment orders for a common exceptional set. Tightness and uniform integrability follow from the even bounds. Each limiting marginal has finite exponential moments of all orders by the $\cosh$ series, so the joint moments identify the independent product by Cauchy and power series.
 
-Finally $Z_k=(\sqrt{\mu_+}Z_++\sqrt{\mu_-}Z_-)/\sqrt\mu$. When $\log b_0=o(\log L)$, the second term tends to zero in mean square and the first has the standard Gaussian limit. This gives (B), uniformly by the subsequence argument. Neither conclusion supplies hits on a prescribed exceptional start. Compare [A125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c178d6a4e10a27ce5484998336b2ec3f41d87a09/research/almost-all/pass-125.md): this shorter-window result still concerns a **truncated** count.
+Finally $Z_k=(\sqrt{\mu_+}Z_++\sqrt{\mu_-}Z_-)/\sqrt\mu$. When $\log b_0=o(\log L)$, the second term tends to zero in mean square and the first has the standard Gaussian limit. This gives (B), uniformly by the subsequence argument. Neither conclusion supplies hits on a prescribed exceptional start. Compare [A125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/24e581dcba664ae8904fdb7a62fc51b188afac23/research/almost-all/pass-125.md): this shorter-window result still concerns a **truncated** count.
 
 **Mutual checks.** B2 checked the box and edge losses, high-cell normalization and constants, common exceptions, and same-start intersection. B1 checked the centered telescope, progression lift and suppression, absolute and maximal errors, high/low parameters, joint moments and scope. Signed: sun_r24_b1 and sun_r24_b2.

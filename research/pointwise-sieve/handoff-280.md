@@ -4,10 +4,10 @@
 
 | Lane | Pinned pass | Exact Git blob |
 | --- | --- | --- |
-| A Almost-all | [A280](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/94488d824a62168dfb42937ceaf4a58016c1a99c/research/almost-all/pass-280.md) | `213567d1c26bba806cf488d2424f6d91534e086a` |
-| B Pointwise Sieve | [B280](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/52e5cb53d7a3f0df33273f1119b2cbcb6175694e/research/pointwise-sieve/pass-280.md) | `0e437935ca33932961f428831b3b25e2a683b9d6` |
-| C Factor Geometry | [C280](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/3bab9ee82b75e5e193161cb08370e74215085ef9/research/factor-geometry/pass-280.md) | `405b683c3d2a9fc40660bba47867b7c83a07df08` |
-| Cross Reference (paused, read-only) | [XR022](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-022.md) | `ebf33e5f0190720e742600cc88e368084f54db48` |
+| A Almost-all | [A280](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0a2f5b3c2672fea93d13bb237661283610ae9515/research/almost-all/pass-280.md) | `213567d1c26bba806cf488d2424f6d91534e086a` |
+| B Pointwise Sieve | [B280](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b91555637f30cbca857af5c1850204ba02fc72eb/research/pointwise-sieve/pass-280.md) | `0e437935ca33932961f428831b3b25e2a683b9d6` |
+| C Factor Geometry | [C280](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/945fe79d249ca4a01c90eec9525837d38520070d/research/factor-geometry/pass-280.md) | `405b683c3d2a9fc40660bba47867b7c83a07df08` |
+| Cross Reference (paused, read-only) | [XR022](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-022.md) | `ebf33e5f0190720e742600cc88e368084f54db48` |
 
 Live and pinned pass bytes match. Each active lane is ten direct commits ahead and zero behind its signed Council 270 base, adding only the ten expected files. XR unchanged. These are remote checks, not a local-clean status or independent external mathematical validation.
 
@@ -21,7 +21,7 @@ Live and pinned pass bytes match. Each active lane is ten direct commits ahead a
 
 Write $X<n\le2X$, $P=n+k$, $Q=n+k^2$, $L=\log X$. For unresolved named rows retain the actual A011 short test, including $n=2X$ only by that test. Drop only independently certified genuine hits. An empty, unknown, previously resolved, or synthetically edited row set does not move the score.
 
-The [XR015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-015.md)–[XR016](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-016.md) strict one-high/one-long target is still the **one-sided** $O(L^{-3})$ upper on the literal strict soft sum against whole-failure lower scale $\gg\log L/L^3$. Retain actual signed atoms, physical cells, normalizer $Z_c$, exact cutoffs, valid restores and the original positive long $B_n$ where stated. One-margin restoration does not authorize simultaneous replacement. Product estimates, necessary sector signs and different offset witnesses are not substitute bounds.
+The [XR015](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-015.md)–[XR016](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-016.md) strict one-high/one-long target is still the **one-sided** $O(L^{-3})$ upper on the literal strict soft sum against whole-failure lower scale $\gg\log L/L^3$. Retain actual signed atoms, physical cells, normalizer $Z_c$, exact cutoffs, valid restores and the original positive long $B_n$ where stated. One-margin restoration does not authorize simultaneous replacement. Product estimates, necessary sector signs and different offset witnesses are not substitute bounds.
 
 Native C134 independently asks for $G_n\ge(1+c)\lambda C_n$ for fixed $c>0$ on each actual unresolved row, with $M=\lceil X^{.52501}\rceil$, $V=(2M,2.1M]$, $z=X^{1/2200000}$, $\lambda=X^{-.00002}$, real linear prime, squarefree $z$-rough $Q$ coprime to $n+1$, and the genuine log-prime debit $G_n$. The #384 external primitive Dirichlet GRH premise (including modulus one) is not #003, not an unconditional proof, and may not be mixed with a severe permitted Page-wave premise. No A2 numerical-screen revival or proxy: the old screen has no new case. No counting a capped positive fraction or prime+almost-prime as genuine prime+prime; no pooling these six distinct ledgers.
 

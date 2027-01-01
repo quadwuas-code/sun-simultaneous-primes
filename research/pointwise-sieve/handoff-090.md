@@ -4,7 +4,7 @@
 
 ## Common council
 
-The ballot followed verification of all three pass pins and their live blobs: [A090](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2ad319b7681bb6cf3a43ba9dd8bca4dd5d76e7c4/research/almost-all/pass-090.md), [B090](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b3a8fffb2121464c53f98758a38bd9a0a816341e/research/pointwise-sieve/pass-090.md), [C090](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a1a9b81efc67bee99293b12d9a8b925eab4252f5/research/factor-geometry/pass-090.md).
+The ballot followed verification of all three pass pins and their live blobs: [A090](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ad35835ea33a5bca4a27f6a071c38d27bcb76756/research/almost-all/pass-090.md), [B090](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c85ed2025d4038da7ead867a30a853c8c64763fe/research/pointwise-sieve/pass-090.md), [C090](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/529f857f8434d6d7816195ec427633934c9993a4/research/factor-geometry/pass-090.md).
 
 **A1 yes, A2 yes, B1 yes (chair), B2 yes, C1 yes, C2 yes.** The 6-0 vote concerns six **open tests** for fresh workers, not proofs or claimed estimates.
 

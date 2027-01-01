@@ -13,7 +13,7 @@ $$
  \frac{\mathcal L_c[G_c]}{L V_D}
  \ \ge\ 1.745-O_{J,W}\!\left(E_n^{1/4}+L^{-1/2}\right).                \tag{1}
 $$
-Hence on any sequence with $E_n\to0$ the signed sum is $>1.74 L V_D$ in **every** such cell. This pays the $-.059 Z_c$ test and makes its shifted negative tail identically zero **in that regime**, even on the matching kernel. It is not evidence that such a sequence exists. [C019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-019.md) and [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-020.md) already imply genuine pairs on the **whole high half** in this regime. What needs work here is the simultaneous **short-window, prescribed dyadic-residue** bound: the old global error need not beat even one log power. Typical weak-law inputs have $E_n\to\log(1/t)$ and are not settled.
+Hence on any sequence with $E_n\to0$ the signed sum is $>1.74 L V_D$ in **every** such cell. This pays the $-.059 Z_c$ test and makes its shifted negative tail identically zero **in that regime**, even on the matching kernel. It is not evidence that such a sequence exists. [C019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-019.md) and [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-020.md) already imply genuine pairs on the **whole high half** in this regime. What needs work here is the simultaneous **short-window, prescribed dyadic-residue** bound: the old global error need not beat even one log power. Typical weak-law inputs have $E_n\to\log(1/t)$ and are not settled.
 
 ### Localizing the determinant count, including the dyadic loss
 
@@ -22,7 +22,7 @@ $$
  \#\{(k,d): k\in I\text{ as above},\ d\mid m,\ U\le d<2U\}
        \ll \frac{H}{D}\frac{V_D}{L^2}.                               \tag{2}
 $$
-No squarefreeness is needed. Use [C017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-017.md)'s positive Gram matrix $(d,k;k,m/d)$ with determinant $n$. It is primitive since a common prime divisor would divide both $k$ and $p>k$. In the same reduced form $F=[A,2B,C]$ use $v=(x,y)$, $v'=(x',y')$, $\det(v,v')=\delta=\pm1$, $d=F(v)$, $m/d=F(v')$, $k=F(v,v')$. Write
+No squarefreeness is needed. Use [C017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-017.md)'s positive Gram matrix $(d,k;k,m/d)$ with determinant $n$. It is primitive since a common prime divisor would divide both $k$ and $p>k$. In the same reduced form $F=[A,2B,C]$ use $v=(x,y)$, $v'=(x',y')$, $\det(v,v')=\delta=\pm1$, $d=F(v)$, $m/d=F(v')$, $k=F(v,v')$. Write
 $$
  L_0=\sqrt{U/A},\quad H_0=\sqrt{UA/n},\quad T=n/U,\quad h=H/n.
 $$
@@ -38,7 +38,7 @@ Fix $x\bmod B_2=q_2D$ with $d$ odd, as required since $m$ is odd. Then
 $$
  d y'\equiv (r-n)y+\delta(Ax+By)\pmod{B_2}
 $$
-fixes **one** $y'\bmod B_2$. Keep also $xy'\equiv\delta\bmod q_2$, a check on those two residues; at most $B_2$ pairs survive. This step does not divide by an even $y$ modulo $D$. For the odd part impose $xy'\equiv\delta\bmod q'$. Fix also one pair of residues modulo an odd sieve index $b\le n^{.008}$ coprime to $Aq$. In progressions modulo $bB_2$ the incomplete Kloosterman calculation of [C016](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-016.md) gives the rectangle area times $\varphi(q')/(q'^2 b^2 B_2^2)$, with error
+fixes **one** $y'\bmod B_2$. Keep also $xy'\equiv\delta\bmod q_2$, a check on those two residues; at most $B_2$ pairs survive. This step does not divide by an even $y$ modulo $D$. For the odd part impose $xy'\equiv\delta\bmod q'$. Fix also one pair of residues modulo an odd sieve index $b\le n^{.008}$ coprime to $Aq$. In progressions modulo $bB_2$ the incomplete Kloosterman calculation of [C016](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-016.md) gives the rectangle area times $\varphi(q')/(q'^2 b^2 B_2^2)$, with error
 $$
  \ll n^{o(1)}\sqrt {q'}\left(1+\frac{L_0}{bB_2q'}\right)
            \left(1+\frac{Tq}{bB_2q'}\right)
@@ -58,7 +58,7 @@ The accumulated rounding $O(n^{1-\eta/2} L^2)$ still beats every log loss; the m
 
 ## B2. A relative asymptotic for all legal classes, with no zero hypothesis
 
-Here is an independent short-box count using the linear mean-square idea of [C065](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-065.md) rather than the divisor surrogate. [C070](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/264ba7d80edbcc3697303fda6cf89e84b6cb7313/research/factor-geometry/pass-070.md) already sought a lower bound with a **stronger exceptional exponent and shorter windows**. The point here is a direct **relative count**, including the actual possibly suppressed signs, at a subpower level. This does not upgrade [B096](pass-096.md)'s contamination estimate to an unconditional estimate for $\lambda_\chi$.
+Here is an independent short-box count using the linear mean-square idea of [C065](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-065.md) rather than the divisor surrogate. [C070](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/82ec6cbcd243c02af465ebc4eecca75ee3a875e6/research/factor-geometry/pass-070.md) already sought a lower bound with a **stronger exceptional exponent and shorter windows**. The point here is a direct **relative count**, including the actual possibly suppressed signs, at a subpower level. This does not upgrade [B096](pass-096.md)'s contamination estimate to an unconditional estimate for $\lambda_\chi$.
 
 Set $L=\log Y$, $K=\sqrt Y$, $P=n+k$, $Q=n+k^2$, $Y<n\le2Y$. Use the following deterministic choice of parameters. Among primitive characters of conductor $w\le\exp(L^{.315})$, retain a real zero $\beta>1-L^{-.55}$ if present, writing $\chi$ for its character. Use
 $$

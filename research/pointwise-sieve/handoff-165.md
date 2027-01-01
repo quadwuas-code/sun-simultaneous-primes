@@ -43,7 +43,7 @@ Keep [B155](pass-155.md)'s actual missing-hit cost and [B165 (B)](pass-165.md)'s
 
 ## Joint B–C proof: on the actual rough three-factor hits
 
-Use the exact [C165 (193)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f23ef571871e1d4f7fa06f7b040fbd5668f792bf/research/factor-geometry/pass-165.md) window and notation in the council below. For a hit put
+Use the exact [C165 (193)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4cf6baf44883bfc2cfbc2770ecf4fb25ce5cf9f6/research/factor-geometry/pass-165.md) window and notation in the council below. For a hit put
 $$
           H(n,k)=(-1)^{\#\{p\ {\rm prime}:p\mid n-k,\ p\nmid2n(n+1)\}}.
 $$
@@ -81,7 +81,7 @@ Finally if $p\mid(n,n-k)$ then $p\mid P$, impossible. If $p\mid(n+1,n-k)$ then $
 
 ## Council 165: matched windows and six next tests
 
-Joint pins: [A165](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/450c9ffaed5081c479575d5445bb0cd79d59f5d5/research/almost-all/pass-165.md), [B165](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/852e306ced0187a3de3cd03aeeda0e5be6c9724a/research/pointwise-sieve/pass-165.md), [C165](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f23ef571871e1d4f7fa06f7b040fbd5668f792bf/research/factor-geometry/pass-165.md). A 50/100, B 45/100, C 55/100, all +0 on the every-start prime-pair target. B1 met its Council 160 diagnostic internally. C1 obtained a different classical positive-fraction theorem, not its full maximal prime estimate. No all-start proof.
+Joint pins: [A165](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/847327deceb5ad37f95b54c216af81705c16bc9f/research/almost-all/pass-165.md), [B165](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2959f76ec3758c4ed40d08d324319b3a55f143a3/research/pointwise-sieve/pass-165.md), [C165](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4cf6baf44883bfc2cfbc2770ecf4fb25ce5cf9f6/research/factor-geometry/pass-165.md). A 50/100, B 45/100, C 55/100, all +0 on the every-start prime-pair target. B1 met its Council 160 diagnostic internally. C1 obtained a different classical positive-fraction theorem, not its full maximal prime estimate. No all-start proof.
 
 **Premises.** Keep classical results separate from the external [#003 strip](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/DirichletL/Nonvanishing.lean#L17-L28) and from the stronger external [#384 primitive Dirichlet GRH premise](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean#L179-L211), including modulus one. Neither was replayed here. The extra LPZ pair-correlation conjecture is **not** assumed. Internal checks are not independent certification.
 

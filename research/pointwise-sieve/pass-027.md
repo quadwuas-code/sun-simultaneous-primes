@@ -13,7 +13,7 @@ $$
 $$
 The first makes the exponent in [B023](pass-023.md) explicit at the cost of a smaller constant. The second pays for a five-factor ceiling (even at $A>D$) only in a restricted kernel range, not on arbitrary inputs.
 
-Let $m\le n^\eta$, $B=\eta/4$. Take B023's profile along any putative sequence of failures. If $\lambda=0$ [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a28012e68162ba5a2fdf4a56aee661165f331c7f/research/factor-geometry/pass-020.md) already gives actual prime pairs asymptotic to $X'V(z)\ge W_A$. Otherwise put $\rho=\mu|_{[0,B]}/\lambda$, $\beta=\rho([0,B])$. Define
+Let $m\le n^\eta$, $B=\eta/4$. Take B023's profile along any putative sequence of failures. If $\lambda=0$ [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9eb0c69ba54bc33fb711ddc5756a7d3b514db51a/research/factor-geometry/pass-020.md) already gives actual prime pairs asymptotic to $X'V(z)\ge W_A$. Otherwise put $\rho=\mu|_{[0,B]}/\lambda$, $\beta=\rho([0,B])$. Define
 $$
  F_0(t)=t+B-\int_0^t h(u)\,du .
 $$

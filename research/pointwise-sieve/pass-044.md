@@ -39,7 +39,7 @@ $$
  \mu(e)\mu(d)\log e\log d\right\rangle.
  \tag{1}
 $$
-This uses the two-prime normalization, not the one-prime counts. It adapts [A040](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/d7709c2990a9c86e3321a79195df0a440ec0263b/research/almost-all/pass-040.md)'s subtraction to a distinct, much larger-offset population.
+This uses the two-prime normalization, not the one-prime counts. It adapts [A040](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/45713792331321be1cf95ab431a19dba3bb25b4b/research/almost-all/pass-040.md)'s subtraction to a distinct, much larger-offset population.
 
 ### The genuine prime-Q margin
 

@@ -1,6 +1,6 @@
 # B012: Pay the large square part, keep the exact small-repeat signs
 
-**35/100 (+0).** A sharper absolute cutoff and a signed identity, not a bound for the remaining parity sum. Both workers derived results and cross-checked them. The moment argument independently overlaps [C011, §C2](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/54e34cf63f7f3a3672e4c7d7af08134304bcee92/research/factor-geometry/pass-011.md); we give the adjustable exponent needed for higher moments and the exact surviving masks.
+**35/100 (+0).** A sharper absolute cutoff and a signed identity, not a bound for the remaining parity sum. Both workers derived results and cross-checked them. The moment argument independently overlaps [C011, §C2](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2d05ad698a08d70aff1611bc4d24abecc64db667/research/factor-geometry/pass-011.md); we give the adjustable exponent needed for higher moments and the exact surviving masks.
 
 Use the raw [B010](pass-010.md) rows $n/2<k\le n$, $p=n+k$ prime, $Q=k^2+n$. For large $n$ we have $k\le n-1$, $Q<n^2$, $(Q,n)=1$, $Q$ odd and $k^2<Q<(k+1)^2$. Write $U=U(Q)=\prod_{\ell^j\parallel Q}\ell^{\lfloor j/2\rfloor}$.
 
@@ -17,7 +17,7 @@ as $2\sqrt c>a$. For each admissible odd squarefree $b$ with $(b,n)=1$, at most 
 Each row has absolute cost $\sum_{d\mid Q}|\mu(d)|\log d\le 2^{\omega(Q)}\log Q$. Thus for any set $E$ of these offsets, Cauchy–Schwarz at $a=4$ yields
 $$ \sum_{k\in E}\sum_{d\mid Q}|\mu(d)|\log d
    \ll_\epsilon \sqrt{n|E|}\,(\log n)^{5+\epsilon/2}. $$
-By [C006](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/780262eeb38e85c93c82a0408148f1f7023c64dd/research/factor-geometry/pass-006.md), $|E|\ll n\log(2Y)/Y+n^{2/3+o(1)}$ for $E=\{k:U\ge Y\}$, $2\le Y\le n^{2/3}$. Taking $\epsilon=1/2$ and $Y=(\log n)^{19}$ makes the entire cost
+By [C006](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7ce019407d71b4fcfcd55dee9390f237cfc6aa57/research/factor-geometry/pass-006.md), $|E|\ll n\log(2Y)/Y+n^{2/3+o(1)}$ for $E=\{k:U\ge Y\}$, $2\le Y\le n^{2/3}$. Taking $\epsilon=1/2$ and $Y=(\log n)^{19}$ makes the entire cost
 $$\ll n(\log n)^{-17/4}\sqrt{\log\log n}+n^{5/6+o(1)}
  =o(n/\log^4 n).$$
 More generally $Y=(\log n)^{2B+11}$ suffices for $o(n/\log^B n)$ with fixed $B>0$. Arbitrary restrictions of the divisor labels preserve this absolute bound.

@@ -47,7 +47,7 @@ $$
        \lambda_n\ll B_n+n^{-\delta},\qquad
        \sum_{n^{.297}<\ell\le n}f_\ell\ll\lambda_n+n^{-\delta}.          \tag{2}
 $$
-For the first repeat [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-020.md)'s log convolution on $n^{.2967}<j\le n^{.297}$, using B023's Burgess extension of the harmonic asymptotic down to any exponent $>1/4$. In detail, sum
+For the first repeat [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-020.md)'s log convolution on $n^{.2967}<j\le n^{.297}$, using B023's Burgess extension of the harmonic asymptotic down to any exponent $>1/4$. In detail, sum
 $a_\chi(j)\log j=\sum_{uv=j}a_\chi(u)(1+\chi(v))\Lambda(v)$
 after dividing by $j\log n$. The left side is at least $.2967\cdot.0003\,\lambda_n M(n)-O(n^{-\delta})$. The terms $v\le n^{.0464}$ cost at most $(.0928+o(1))\cdot.0003\,\lambda_n M(n)+O(n^{-\delta})$ since $.2967-.0464>.25$. Larger primes cost $\ll M(n)(B_n+n^{-\delta})$ by C020's local comparison, and larger proper powers have a power saving. This proves the first claim. For the second multiply $M(n)$ by the sum of $1/\ell$ on split primes in the upper range. Each resulting product lies between $n^{.297}$ and $n^2$, has at most seven such marked choices, and its $a_\chi$ coefficient dominates the original one. Apply B023 to $M(n^2)-M(n^{.297})$ and use $f_\ell\le3/\ell$ with no nonsplit hits. Decrease $\delta$ as necessary. For least factors $\le n^{.75}$ the fixed-power progression sieve in B097 (e.g. cutoff $n^{.005}$) now costs $\ll B_n+n^{-\delta}$ in the normalization of (1), with power-saving rounding.
 
@@ -55,14 +55,14 @@ after dividing by $j\log n$. The left side is at least $.2967\cdot.0003\,\lambda
 
 In B097 (2) for $U>n^{.75}$ we can multiply the upper by $\lambda_n+n^{-\delta}$. Here is the local correction needed to use a true class count rather than the unweighted root majorant. Keep B097's notation $A,B,C,q=|y|,L_0,H_0$ for the form and coordinates. Actual forms have $\gcd(A,2B,C)=1$: common odd primes are impossible by primitivity, and $A,C$ cannot both be even since $d$ is odd. Take a single reduced representative of each proper class. For $5\le\ell<n^{.001}$ put $r_\ell=1+(\frac{-n}{\ell})$. Keep primes dividing $A$ **in** the sieve when $\ell\nmid q$. The root count of $d=F(x,y)$ as $x$ varies drops from $r_\ell$ to $r_\ell-1$ there: it is linear with one root if $\ell\nmid B$, and a nonzero constant otherwise. On $d\ne0$ the map from $y'$ to $k$ is still bijective modulo $\ell$. Thus relative to B097's usual local factors the extra cost is $K_\ell=1+1/(\ell-r_\ell)$ per such prime. No Kloosterman step requires coprimality with $A$, only with $q$ and 2.
 
-Let $A_s$ be the product of those sieve primes dividing $A$. Necessarily $(q,A_s)=1$ since $d$ is rough. The cost of dropping primes dividing $q$ is still bounded by $J(q)=\prod_{\ell\mid q}(1+20/\ell)$ as in [C017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-017.md). But
+Let $A_s$ be the product of those sieve primes dividing $A$. Necessarily $(q,A_s)=1$ since $d$ is rough. The cost of dropping primes dividing $q$ is still bounded by $J(q)=\prod_{\ell\mid q}(1+20/\ell)$ as in [C017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-017.md). But
 $$
  \sum_{q\ll H_0,\ (q,A_s)=1}J(q)
     \ll H_0\varphi(A_s)/A_s+n^{o(1)}.
 $$
 Expand $J$ on squarefree divisors $e$ coprime to $A_s$, counting multiples by inclusion-exclusion. The main uses $\sum20^{\omega(e)}/e^2<\infty$, the rounding costs $\tau(A_s)\sum_{e\ll H_0}20^{\omega(e)}/e=n^{o(1)}$. Now $K_\ell(1-1/\ell)=1+O(1/\ell^2)$. Thus B097's per-form main bound holds **without** an $A$-dependent multiplier after summing $q$.
 
-By [C029](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-029.md)'s primitive-orbit formula the number of forms is
+By [C029](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-029.md)'s primitive-orbit formula the number of forms is
 $$
    \frac{2\sqrt n}{\pi} L(1,\chi)\prod_{\ell\mid2n}(1-\chi(\ell)/\ell)
         \ll\sqrt n\,\lambda_n\,\mathcal P,\qquad
@@ -74,7 +74,7 @@ Indeed the local root series at one for $\ell\mid2n$ in C029 telescopes to $1+1/
 
 [Pass 097](pass-097.md)'s relative formula can be localized to a shorter block of **starts**, not merely a shorter offset interval. Put $X$ large, $L=\log X$, $Y=\lfloor X^{7/8}\rfloor$, $K=\sqrt Y$ and take **any** integer $A$ with $(A,A+Y]\subset (X,2X]$. Use the same two bands, retention rule, and $(u,v,d,h),z_*$ as B097 at log scale $L$, now with $B(c)=1-\chi(c)X^{\beta-1}$ when active. Then B097 (B), with its stated relative $O(1/L)$, holds outside $O(Y\exp(-c L^{.304}))$ starts in this block, simultaneously over the same $r\le\exp(L^{.30})$, legal $b$, and $J\subset(0,2K]$ of length $\ge K\exp(-L^{.302})$. The arguments $P=n+k,\ Q=n+k^2$ are **not** translated in the primality tests.
 
-This is an internal derivation. Compared with [C080](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0f6596678301b00146bda15d014f32109e9be315/research/factor-geometry/pass-080.md), this shortens the block but uses subpower, not power, savings on its exceptional fraction. [C095](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-095.md)'s much shorter translated **positive proportions** are a different assertion. Even one exceptional start is not excluded here.
+This is an internal derivation. Compared with [C080](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/98544b382f3efcc81bd0822fd763075a936c1697/research/factor-geometry/pass-080.md), this shortens the block but uses subpower, not power, savings on its exceptional fraction. [C095](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-095.md)'s much shorter translated **positive proportions** are a different assertion. Even one exceptional start is not excluded here.
 
 ### Local clustering at the linear height
 

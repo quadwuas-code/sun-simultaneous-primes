@@ -10,7 +10,7 @@ $$
 $$
 Here $Q$ is squarefree, has least prime $>Y$, and has at most five factors. This reduces [B038](pass-038.md)'s exception exponent, at the cost of a smaller count. It does not eliminate the exceptional set.
 
-For $m>n^{.64}$ use B038: the ordinary four-factor bound suffices by the same product comparison as B035, and the $O(1)$ exceptional kernels each cost $O(X^{.18})$ inputs. For $m\le n^{.64}$ apply [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/5af8e51a3eebc267cde16639b64bca34460424c6/research/factor-geometry/pass-033.md) at $\theta=.5899$, $\epsilon=.0002$ for the fixed divisor and log weights needed below. Thus $L=.58985$ is available outside $O(X^{.18})$ inputs. On any sequence of remaining failures take [B023](pass-023.md)'s limiting profile with $B=.16$; $\lambda=0$ already gives prime pairs.
+For $m>n^{.64}$ use B038: the ordinary four-factor bound suffices by the same product comparison as B035, and the $O(1)$ exceptional kernels each cost $O(X^{.18})$ inputs. For $m\le n^{.64}$ apply [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8252c6816d744be14a0ab44fade63e0f1d82df22/research/factor-geometry/pass-033.md) at $\theta=.5899$, $\epsilon=.0002$ for the fixed divisor and log weights needed below. Thus $L=.58985$ is available outside $O(X^{.18})$ inputs. On any sequence of remaining failures take [B023](pass-023.md)'s limiting profile with $B=.16$; $\lambda=0$ already gives prime pairs.
 
 Use the [B035](pass-035.md) rough squarefree parent, $b=.56$, and the prime-marker weight
 $$
@@ -39,7 +39,7 @@ If $I\ge.59$ the gain is at least $.078(.30\cdot.59^3/6-2.56\cdot.605^4/96)>.000
 
 ## B2. Type II nonzero modes with unrestricted multiplicities
 
-Now $Y$ denotes the **input scale**, not the preceding floor. Take $Y<n\le2Y$ and retain $n/2<k\le n$. In [C037](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/36cc71cf7b8ff9ec1e6afc8001b038f7f2aa3d2b/research/factor-geometry/pass-037.md)'s oscillatory rectangle estimate replace the prime variable by arbitrary integers $m\asymp B$ and use $l\asymp L$, $BL\asymp Y^2$, $Y^{1/2}\ll B\ll Y$. Use separated coefficients bounded by fixed powers of divisor functions and logarithms, with $(ml,d)=1$ for odd squarefree $d$. Neither variable needs to be prime. The nonzero modes save a power at every fixed level $D<.4$.
+Now $Y$ denotes the **input scale**, not the preceding floor. Take $Y<n\le2Y$ and retain $n/2<k\le n$. In [C037](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/823256a06048651f236946670147eac88b61d1c0/research/factor-geometry/pass-037.md)'s oscillatory rectangle estimate replace the prime variable by arbitrary integers $m\asymp B$ and use $l\asymp L$, $BL\asymp Y^2$, $Y^{1/2}\ll B\ll Y$. Use separated coefficients bounded by fixed powers of divisor functions and logarithms, with $(ml,d)=1$ for odd squarefree $d$. Neither variable needs to be prime. The nonzero modes save a power at every fixed level $D<.4$.
 
 As in C037 take frequencies of one sign $1\le h,h'\le H$ with $H\asymp R\log^J Y$ for $d\asymp R$. Count pairs with
 $$
@@ -52,7 +52,7 @@ $$
 $$
 Thus the count, including exact resonances, is $\ll Y^{o(1)}(BH+B^2Hu)$.
 
-Use [C038](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/164fccdb648ca44c5ed999afefe48a2c3bad34ad/research/factor-geometry/pass-038.md)'s bins, Cauchy in $l$ and smooth completion. The unit restriction on $l$ disappears along with its coefficient when enlarging the sum of squares; $m,m'$ remain units in the complete conic. For $m\ne m'$ the gcd summation gives its $R^{-1/2}$ saving irrespective of primality. Dyadically summing the new spacing estimate against $\min(1,R/(Yx))$ costs $\ll Y^{o(1)}(BH+B^2HR/Y)$ before this saving. Keep $m=m'$ as in C038 without it. With the $O(1/d)$ Fourier coefficients the squared divisor-weighted absolute sum of nonzero modes over $d\asymp R$, normalized by $(BL)^2$, is therefore
+Use [C038](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7cd9d796500569bd5970f34279001371a7c0dafb/research/factor-geometry/pass-038.md)'s bins, Cauchy in $l$ and smooth completion. The unit restriction on $l$ disappears along with its coefficient when enlarging the sum of squares; $m,m'$ remain units in the complete conic. For $m\ne m'$ the gcd summation gives its $R^{-1/2}$ saving irrespective of primality. Dyadically summing the new spacing estimate against $\min(1,R/(Yx))$ costs $\ll Y^{o(1)}(BH+B^2HR/Y)$ before this saving. Keep $m=m'$ as in C038 without it. With the $O(1/d)$ Fourier coefficients the squared divisor-weighted absolute sum of nonzero modes over $d\asymp R$, normalized by $(BL)^2$, is therefore
 $$
  \ll Y^{o(1)}R^2(1+RB/Y)\left(\frac1{BR}+\frac{R^{-1/2}}Y\right).
 $$

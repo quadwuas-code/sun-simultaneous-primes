@@ -8,7 +8,7 @@ Keep [B042](pass-042.md)'s forward population: $X<n\le2X$, $n=mr_0^2$ with $m$ s
 $$
  |\mathcal U_5(Y_0)|>.0015W_{Y_0}
 $$
-with the same rough squarefree condition. Split at $m=n^{.66}$ using [B038](pass-038.md) above it and [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/5af8e51a3eebc267cde16639b64bca34460424c6/research/factor-geometry/pass-033.md) at $\theta=.5849,\ \epsilon=.0002$ below. Thus $L=.58485$ is available on the remaining small kernels, and [B023](pass-023.md) uses $B=.165$. As usual the zero tail-density case already gives pairs.
+with the same rough squarefree condition. Split at $m=n^{.66}$ using [B038](pass-038.md) above it and [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8252c6816d744be14a0ab44fade63e0f1d82df22/research/factor-geometry/pass-033.md) at $\theta=.5849,\ \epsilon=.0002$ below. Thus $L=.58485$ is available on the remaining small kernels, and [B023](pass-023.md) uses $B=.165$. As usual the zero tail-density case already gives pairs.
 
 Keep $b=.545$, $T=.79$, [B035](pass-035.md)'s weight $w$ and [B042](pass-042.md)'s mass cells; $R=1-H_{8600}=.99785684959624$. For coarse $0\le j\le24$ and $33\le j\le37$ use B042's integral correction unchanged, with the new $L,B$. The maximum upper minus baseline is $-.00472756819656$ at $j=24$. For the remaining cells the following new test uses the **same shift** across a whole signed weight. Maximizing the shifted integrand point by point is not the test.
 

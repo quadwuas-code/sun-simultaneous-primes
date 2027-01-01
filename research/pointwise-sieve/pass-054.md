@@ -16,11 +16,11 @@ Except on $Y^{\beta+o(1)}$ inputs in the shell, we obtain:
 * **B1:** if $n\notin E_B$ and $T_n=0$, then $\mathscr R_n(\lambda)<-.000625 H_n$.
 * **B2:** if $n\in E_B$, then $\mathscr R_n(U)<-.5674 H_n$.
 
-Choosing $\beta=.5$ leaves square-root-sized exceptions to these reductions; $\beta=.98$ buys a shorter tail at a higher cost. Neither assertion controls every input of [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0711b780bc336a5429640c0dade4f4ef55e5aed2/research/almost-all/pass-011.md)'s deficient set $E_A$. A genuine all-offset failure must satisfy $T_n=0$, but the converse need not hold.
+Choosing $\beta=.5$ leaves square-root-sized exceptions to these reductions; $\beta=.98$ buys a shorter tail at a higher cost. Neither assertion controls every input of [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c4fdf316517a7ddce56a7e4ec83bf3d73e77a957/research/almost-all/pass-011.md)'s deficient set $E_A$. A genuine all-offset failure must satisfy $T_n=0$, but the converse need not hold.
 
 ## B1. Exact high half and the centered $\mu(p)$ test
 
-[B053](pass-053.md)'s $\mathcal E(n)\le Y/\log^L Y$ outside $Y^{\beta+o(1)}$ inputs holds for every fixed $.5\le\beta<1$ on the **moving** interval $3n/2<p\le2n$, for all its shapes including prime $p$. Compare [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/95f0a4b349d8d39ccb4a67adf2484d0eb1ae89b6/research/factor-geometry/pass-033.md)'s sharper collision bound in the prime case.
+[B053](pass-053.md)'s $\mathcal E(n)\le Y/\log^L Y$ outside $Y^{\beta+o(1)}$ inputs holds for every fixed $.5\le\beta<1$ on the **moving** interval $3n/2<p\le2n$, for all its shapes including prime $p$. Compare [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a51f179089fea8f8386613ce2afd2374b74a1864/research/factor-geometry/pass-033.md)'s sharper collision bound in the prime case.
 
 Use fixed intervals on a log-power grid of mesh $Y/\log^R Y$. Rounding at either endpoint contributes $O(Y\log^{O_C(1)-R}Y+Y^{\beta+o(1)})$ per input since each squarefree $d$ has at most $\tau(d)$ roots and $f_d\le\tau(d)/\varphi(d)$. Take $R$ large and union-bound. For each grid test discard $d$ with $\tau(d)>\log^K Y$ first. Indeed the same trivial bound on the full interval and fixed divisor moments give $O(Y/\log^{L+2}Y)$ for $K$ sufficiently large. Thus all conductors $e\mid d$ now have $\tau(e)\le\log^K Y$. Actual nonunit cost is pointwise $Y^{.90+o(1)}$ as before.
 

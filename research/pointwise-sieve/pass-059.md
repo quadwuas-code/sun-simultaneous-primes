@@ -44,7 +44,7 @@ Indeed $h_q$ and $h_{q'}$ are orthogonal over complete periods on odd integers u
 
 ## B2. Actual low-count inputs shared by the three tests
 
-In [C055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9b6961207d9cb59a8b994e8704734e94b0a63877/research/factor-geometry/pass-055.md)'s **small-character** case, suppose $w\le\exp(L^{4b})$ and $1-t\le\exp(-5L^{3b})$ with C055's exponent $b$, $L=\log Y$. This is hypothetical; uniqueness matches that character to [B056](pass-056.md)'s Page term. Write $\Delta=1-t^2$, $\mathcal N=\{Y<n<2Y:w\mid n\}$. For $\gg |\mathcal N|\Delta/L$ distinct inputs in $\mathcal N$, all of the following hold at the **same input**:
+In [C055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/89291f1bd8a4194ae323e0293dd03f93036ce468/research/factor-geometry/pass-055.md)'s **small-character** case, suppose $w\le\exp(L^{4b})$ and $1-t\le\exp(-5L^{3b})$ with C055's exponent $b$, $L=\log Y$. This is hypothetical; uniqueness matches that character to [B056](pass-056.md)'s Page term. Write $\Delta=1-t^2$, $\mathcal N=\{Y<n<2Y:w\mid n\}$. For $\gg |\mathcal N|\Delta/L$ distinct inputs in $\mathcal N$, all of the following hold at the **same input**:
 
 * $H\exp(-.6L^{4b})\le R_n<H\exp(-4L^{3b})$ actual short pairs. Thus $n\in E_A$ but $n\notin F_H$, with $H=\lfloor\sqrt Y\rfloor$.
 * The genuine forward high-half count $P_2(.20)>.079W_A$ of C055 (prime $p$, quadratic $Q$ with at most two factors).

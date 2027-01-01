@@ -12,7 +12,7 @@ This is at the cheaper level $.999$ rather than $1.048$. Consequently every $E\s
 $$
  \sum_{n\in E}(.34510-R_n/H_n)\ge .00743|E|-O_A(Y/\log^A Y).
 $$
-The exceptions can cover all of [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0711b780bc336a5429640c0dade4f4ef55e5aed2/research/almost-all/pass-011.md)'s sparse deficient set $E_A$.
+The exceptions can cover all of [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c4fdf316517a7ddce56a7e4ec83bf3d73e77a957/research/almost-all/pass-011.md)'s sparse deficient set $E_A$.
 
 ### Actual inverse fibers, not a worst residue
 

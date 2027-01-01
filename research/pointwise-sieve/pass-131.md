@@ -47,7 +47,7 @@ The first sum is $O_C(L^{O_C(1)})$ by its Euler product, so increasing $B$ prove
 
 ### What remains
 
-This pays the small-prefix Type I component of the sieve behind B129 on actual $n$-rows ($d\ll X^{1-\epsilon}$ there for fixed slack, after the separate factor at two). It does **not** transfer the large-prefix Type II component: that coefficient also reads the cofactor $Q/d$, not only its divisibility. In particular the estimate does not imply that the [B096](pass-096.md) signed ratio clears $.006$ on almost every row. The distinction parallels [A127](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/275c441ad0dce6cfa3699bf6375d44517be36f28/research/almost-all/pass-127.md)'s nearby linear donor versus the actual product, but here the prime is unshifted and the root fibers range over the original full shell.
+This pays the small-prefix Type I component of the sieve behind B129 on actual $n$-rows ($d\ll X^{1-\epsilon}$ there for fixed slack, after the separate factor at two). It does **not** transfer the large-prefix Type II component: that coefficient also reads the cofactor $Q/d$, not only its divisibility. In particular the estimate does not imply that the [B096](pass-096.md) signed ratio clears $.006$ on almost every row. The distinction parallels [A127](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b5d0cb89b07628b5083166d874ab6b1767cfbe88/research/almost-all/pass-127.md)'s nearby linear donor versus the actual product, but here the prime is unshifted and the root fibers range over the original full shell.
 
 ## B2. Remove the entire linear-frequency term at the original simultaneous scope
 

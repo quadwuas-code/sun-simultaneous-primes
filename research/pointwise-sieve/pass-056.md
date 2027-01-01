@@ -17,7 +17,7 @@ One can also replace $U-P$ throughout (B) by its restriction to each of finitely
 
 ## B2. A genuine quadratic-prime lower on the suppressed scale, with up to three linear factors
 
-Assume [C054](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/6b9d6b8966fd47ac5a8309d544a39299400a8797/research/factor-geometry/pass-054.md)'s possible Page character $\chi$ of conductor $w\le\exp(L^{.30})$, $L=\log Y$, real zero $\beta$, $t=Y^{\beta-1}$. **No claim such a character occurs.** In [B050](pass-050.md) take $W=w$, any legal $(a,b)$, $Q_0=a+b^2$, $\Delta=1-\chi(Q_0)t^2$. Even when $\Delta$ is smaller than every fixed inverse log power, we obtain
+Assume [C054](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7e25a8cf2e4848ca8707fdadce820e4b527c6c62/research/factor-geometry/pass-054.md)'s possible Page character $\chi$ of conductor $w\le\exp(L^{.30})$, $L=\log Y$, real zero $\beta$, $t=Y^{\beta-1}$. **No claim such a character occurs.** In [B050](pass-050.md) take $W=w$, any legal $(a,b)$, $Q_0=a+b^2$, $\Delta=1-\chi(Q_0)t^2$. Even when $\Delta$ is smaller than every fixed inverse log power, we obtain
 $$
  \sum_{n\equiv a,\ k\equiv b\bmod w}\Theta(Q)\mathbf1_{p\ \mathrm{squarefree},\ P^-(p)\ge Y^{.10},\ \Omega(p)\le3}>.27350\,\Delta Z_{a,b}.
 $$
@@ -28,11 +28,11 @@ $$
  X=\frac1{w\varphi(w)}\int_Y^{2Y}\int_{x/2}^x (1-\chi(Q_0)v^{2(\beta-1)})\,dv\,dx
  =(1+O(1/L))\frac{3Y^2\Delta}{4w\varphi(w)}.
 $$
-This uses [C055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9b6961207d9cb59a8b994e8704734e94b0a63877/research/factor-geometry/pass-055.md)'s relative freezing and class-number bound $\Delta\gg\min(1,L/(\sqrt w\log^2(2w)))$.
+This uses [C055](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/89291f1bd8a4194ae323e0293dd03f93036ce468/research/factor-geometry/pass-055.md)'s relative freezing and class-number bound $\Delta\gg\min(1,L/(\sqrt w\log^2(2w)))$.
 
 In B050's geometric argument take mesh $\exp(-L^{.31})$, angular degree $\lceil dw\exp(L^{.32})\rceil$. All losses in the nonzero modes including phase, bin and progression changes are still $Y^{o(1)}$ against strict powers in B048/B050. The boundary costs $O(Y^2\exp(-L^{.31})L^{O_C(1)})$ in the main integral by the same change of variables ($v=\sqrt Q$); the Fourier constant errors cost $O(Y^2\exp(-L^{.32}+O(L^{.31})))$ even trivially by the $\tau(d)$ root bound per prime, degree reciprocal, and summing cells and moduli.
 
-For the exact constant replace B050's BV step. At odd $d$ expand the root count as $\sum_{e\mid d}\chi_e(1+4Q)$ by [B043](pass-043.md), $\chi_e$ Jacobi. Even $d$ give zero. For $e\le\exp(L^{.34})$, the same [C040](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/6b9d6b8966fd47ac5a8309d544a39299400a8797/research/factor-geometry/pass-040.md) Page estimate applies modulo $ew$ on each radial interval, since $ew\le\exp(L^{.35})$. The correction equals $\chi(Q_0)$ times the exceptional integral on every unit lift; the mean Jacobi multiplier is $\mu(e)/\varphi(e)$ independently. Summing these means over all $e\mid d$ gives $dg(d)$. The $Y^2\exp(-c\sqrt L)$ errors absorb all small classes, cells and harmonic divisor sums.
+For the exact constant replace B050's BV step. At odd $d$ expand the root count as $\sum_{e\mid d}\chi_e(1+4Q)$ by [B043](pass-043.md), $\chi_e$ Jacobi. Even $d$ give zero. For $e\le\exp(L^{.34})$, the same [C040](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7e25a8cf2e4848ca8707fdadce820e4b527c6c62/research/factor-geometry/pass-040.md) Page estimate applies modulo $ew$ on each radial interval, since $ew\le\exp(L^{.35})$. The correction equals $\chi(Q_0)$ times the exceptional integral on every unit lift; the mean Jacobi multiplier is $\mu(e)/\varphi(e)$ independently. Summing these means over all $e\mid d$ gives $dg(d)$. The $Y^2\exp(-c\sqrt L)$ errors absorb all small classes, cells and harmonic divisor sums.
 
 For larger $e\asymp E$ sum $1/d$ over multiples first. Up to fixed log powers the absolute cost on a cell is bounded by
 $$

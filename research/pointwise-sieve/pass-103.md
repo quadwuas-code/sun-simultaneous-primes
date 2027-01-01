@@ -4,7 +4,7 @@
 
 ## B1. Uniform additive twists at the longer offsets, with genuine linear primes
 
-We keep the two windows disjoint. Here is progress on the **short-side term of the mixed loss** at $M=\lceil X^{.52501}\rceil$, beyond the square-root scale at which a translation of the starts fits a box of length comparable to $M^2$. Unlike [C094 (52a)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cc5dc087f965a509d3a07f79d4ec81f695b6135/research/factor-geometry/pass-094.md), we twist the **start** $n$, not the linear value $p$. The result is uniform even when the twist shifts the stationary point of the quadratic sum. The linear coefficients are now genuine primes, not arbitrary.
+We keep the two windows disjoint. Here is progress on the **short-side term of the mixed loss** at $M=\lceil X^{.52501}\rceil$, beyond the square-root scale at which a translation of the starts fits a box of length comparable to $M^2$. Unlike [C094 (52a)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b067078542a4aea8d83817b2600780379a62ce83/research/factor-geometry/pass-094.md), we twist the **start** $n$, not the linear value $p$. The result is uniform even when the twist shifts the stationary point of the quadratic sum. The linear coefficients are now genuine primes, not arbitrary.
 
 Take $L=\log X$, $2M<k\le2.1M$, $p=n+k$, $m=n+k^2$, and the exact C093 phase $F$ and C094 principal density $f$ including their smooth cutoffs. For any fixed $A>0$ set
 $$
@@ -19,7 +19,7 @@ $$
  \sum_{k:\,p\ {\rm prime}}(F-W)(m)\right|
               \ll_A XM L^{-A}.}                                       \tag{A}
 $$
-Here $e(t)=e^{2\pi it}$. The same statement holds with $F$ restricted to [C096's uncut sample](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cc5dc087f965a509d3a07f79d4ec81f695b6135/research/factor-geometry/pass-096.md) while **not** restricting $W$: apart from the filters built into $F$, only $(m,n+1)=1$ needs enforcing. For fixed $n$ any prime spoiling this exceeds $z=X^{1/2200000}$ and requires $k\equiv\pm1$ at that prime. The $O(1)$ such divisors cost $O(L(M/z+1))$ per row, negligible here. This is a comparison for the physical term, **not** a replacement for the actual projected price in $S_n$.
+Here $e(t)=e^{2\pi it}$. The same statement holds with $F$ restricted to [C096's uncut sample](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b067078542a4aea8d83817b2600780379a62ce83/research/factor-geometry/pass-096.md) while **not** restricting $W$: apart from the filters built into $F$, only $(m,n+1)=1$ needs enforcing. For fixed $n$ any prime spoiling this exceeds $z=X^{1/2200000}$ and requires $k\equiv\pm1$ at that prime. The $O(1)$ such divisors cost $O(L(M/z+1))$ per row, negligible here. This is a comparison for the physical term, **not** a replacement for the actual projected price in $S_n$.
 
 ### Fourier setup
 
@@ -78,7 +78,7 @@ $$
 $$
 In particular the least successful offset is at most $X^\eta$ there. Keep the **same** two bands, product and joint correction at scale $X$, with no exceptional-zero hypothesis. Here the averaging range is the full shell, **not** each B102 block. The endpoint $2/15$ is not asserted.
 
-[A019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/cd2be40a916490964b7021a3e2a8cf53c14df1d3/research/almost-all/pass-019.md) already matched detector lengths as in B101 for $3/4$-blocks with the Chen-Gupta-Li preprint, and separated the linear and quadratic averaging lengths. Here we remove the preprint for the needed subpower conductors and allow *bad quadratic tiles* under a common exceptional budget. This is an internal derivation, not a priority claim.
+[A019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9818f989cc228212705457c5ecfc0bc4bc031b8b/research/almost-all/pass-019.md) already matched detector lengths as in B101 for $3/4$-blocks with the Chen-Gupta-Li preprint, and separated the linear and quadratic averaging lengths. Here we remove the preprint for the needed subpower conductors and allow *bad quadratic tiles* under a common exceptional budget. This is an internal derivation, not a priority claim.
 
 ### A subpower-conductor density check directly from large values
 

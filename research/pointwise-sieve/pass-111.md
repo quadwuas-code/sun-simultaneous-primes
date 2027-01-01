@@ -4,7 +4,7 @@
 
 ## B1. Price the true clipped mass on arbitrary sparse sets, even with the exceptional wave
 
-Keep all notation of the [110 handoff](handoff-110.md), in particular the **actual** high-half $D_n$ and the original [C096 (56)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cc5dc087f965a509d3a07f79d4ec81f695b6135/research/factor-geometry/pass-096.md) signed loss $S_n$. For **any** subset $A$ of $t\ge1$ starts of the shell and each fixed $K>0$,
+Keep all notation of the [110 handoff](handoff-110.md), in particular the **actual** high-half $D_n$ and the original [C096 (56)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b067078542a4aea8d83817b2600780379a62ce83/research/factor-geometry/pass-096.md) signed loss $S_n$. For **any** subset $A$ of $t\ge1$ starts of the shell and each fixed $K>0$,
 $$
  \boxed{\displaystyle
  \sum_{n\in A}D_n^2\,\frac{|S_n|}{M}

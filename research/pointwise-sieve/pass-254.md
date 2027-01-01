@@ -4,7 +4,7 @@
 
 ## B1. Increase the grouped level on almost all original subcells of every row
 
-Keep the literal high-cell partition of [XR020 section 1](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-020.md) and [B251](pass-251.md). Put $H_0=X^{.90}$ and keep the actual subcell lengths in $[H_0,2H_0]$, the original dyadic class and taper, true $\Theta(P)$ and through-$z_h=X^{.0464}$ roughness. For every actual row, all but $o(1)$ of the total original taper mass in this partition can use **grouped $.432$** without the $.6485$ AP-good predicate. On its retained significant-taper subcells one has
+Keep the literal high-cell partition of [XR020 section 1](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-020.md) and [B251](pass-251.md). Put $H_0=X^{.90}$ and keep the actual subcell lengths in $[H_0,2H_0]$, the original dyadic class and taper, true $\Theta(P)$ and through-$z_h=X^{.0464}$ roughness. For every actual row, all but $o(1)$ of the total original taper mass in this partition can use **grouped $.432$** without the $.6485$ AP-good predicate. On its retained significant-taper subcells one has
 \[
  \mathcal L_I[D_{.074}]>.071 L V_D \quad\text{on all profiles},\qquad
  \mathcal L_I[D_{.284}]>.025 L V_D \quad\text{on the B253 profiles}.      \tag{146}

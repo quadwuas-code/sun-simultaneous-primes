@@ -59,7 +59,7 @@ $$
 $$
 for starts in $[X,4X]$, lengths $X^{.96}\le H\le X$ and unit classes. Indeed take dyadic ranges for starts and lengths. At each scale the theorem includes maxima over starts and lengths up to the upper length $y$, with arbitrary log savings and modulus range through $yx^{-1/2}(\log x)^{-C}$ for $x\asymp X$. Its length condition $y\ge x^{3/5}(\log x)^{2C+1}$ holds for large $X$. Deleting prime powers costs $O(X^{.81+o(1)})$ before dividing by length. For the weights, use Cauchy with the trivial $O((\log X)^2/t)$ relative bound and $\sum_{t\le X}\tau(t)^{2C_1}/t\ll(\log X)^{O_{C_1}(1)}$.
 
-Put $\theta'=.70725$. For squarefree $d\le X^{\theta'}$ coprime to $M$, work modulo $Md$ and sum errors over the unit classes $b\equiv a_0\bmod M$ satisfying $(b-n)^2+n\equiv0\bmod d$. In the first result $M=1$. Treat the principal error $E_J(1,0)/\varphi(Md)$ separately. As in [C031](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/5af8e51a3eebc267cde16639b64bca34460424c6/research/factor-geometry/pass-031.md), primitive conductors $1<r\le X^{.31}$ dividing $Md$ contribute by inversion
+Put $\theta'=.70725$. For squarefree $d\le X^{\theta'}$ coprime to $M$, work modulo $Md$ and sum errors over the unit classes $b\equiv a_0\bmod M$ satisfying $(b-n)^2+n\equiv0\bmod d$. In the first result $M=1$. Treat the principal error $E_J(1,0)/\varphi(Md)$ separately. As in [C031](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8252c6816d744be14a0ab44fade63e0f1d82df22/research/factor-geometry/pass-031.md), primitive conductors $1<r\le X^{.31}$ dividing $Md$ contribute by inversion
 $$
  \frac1{\varphi(Md)}\sum_{t\mid r}\mu(r/t)\varphi(t)E_J(t,b)
 $$
@@ -80,7 +80,7 @@ $$
 $$
 with $h$ squarefree. Indeed C031 already takes a maximum by dyadic decomposition. Use aligned blocks in $[1,6X]$, primitive sums with weights $\log p$, Parseval, and the same large sieve. Each prime is in only $O(\log X)$ blocks over all scales; the largest dyadic-conductor cost $X(X+R^2)/R$ for $X^{.31}\ll R\le X^{\theta'+\alpha}$ is as claimed since $1-.31<\theta'$.
 
-As in [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/5af8e51a3eebc267cde16639b64bca34460424c6/research/factor-geometry/pass-033.md), select **one** witnessing $I,M,a_0$ for each bad $n$, where the divisor-weighted sum for the large part is above $H/(\varphi(M)(\log X)^{C_4})$. Let $S$ denote the bad set and $s=|S|$. For each $M,d,b$ count $N_{M,d,b}$ of these $n$ using that modulus, class restriction and root. Then
+As in [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8252c6816d744be14a0ab44fade63e0f1d82df22/research/factor-geometry/pass-033.md), select **one** witnessing $I,M,a_0$ for each bad $n$, where the divisor-weighted sum for the large part is above $H/(\varphi(M)(\log X)^{C_4})$. Let $S$ denote the bad set and $s=|S|$. For each $M,d,b$ count $N_{M,d,b}$ of these $n$ using that modulus, class restriction and root. Then
 $$
  \sum_{M,d,b} N_{M,d,b}^2\le X^{o(1)}(sX^{\theta'}+s^2).
 $$

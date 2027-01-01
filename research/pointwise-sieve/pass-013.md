@@ -24,7 +24,7 @@ For $r=\omega(Q)$, pair complementary divisors of $\operatorname{rad}(Q)$ in the
 $$16^r\ll\sum_{a\mid\operatorname{rad}(Q),\ a\le n}(64.5)^{\omega(a)},$$
 since $\binom r{\lfloor r/2\rfloor}\ge2^r/(r+1)$ and $2\sqrt{64.5}>16$. For actual offsets $a$ is odd and coprime to $n$, so there are at most $2^{\omega(a)}$ classes of $k$ modulo $a$. Summation over integers in those classes and Mertens give
 $$\sum_p16^{\omega(Q)}\ll n\prod_{\ell\le n}(1+129/\ell)\ll n\log^{129} n.$$
-Together with [C006](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/780262eeb38e85c93c82a0408148f1f7023c64dd/research/factor-geometry/pass-006.md), Cauchy–Schwarz bounds the total error by
+Together with [C006](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7ce019407d71b4fcfcd55dee9390f237cfc6aa57/research/factor-geometry/pass-006.md), Cauchy–Schwarz bounds the total error by
 $$\ll_A n\log^{65.5} n\sqrt{\log(2Y)/Y}=o(n/\log^A n).$$
 
 Each surviving condition is $[d,b^2]\mid Q$ with $[\, ,\,]$ denoting lcm. These moduli $q\le DY^2\le n^{.495}$ eventually need not be squarefree. At each endpoint $t=\lfloor3n/2\rfloor,2n$, put $E_t(q)=\max_{(a,q)=1}|\pi(t;q,a)-\pi(t)/\varphi(q)|$. The [classical Bombieri–Vinogradov theorem for all moduli](https://personal.science.psu.edu/rcv4/Bombieri.pdf#page=3), by partial summation and the $q=1$ estimate, gives $\sum_{q\le n^{.495}}E_t(q)\ll_B n/\log^B n$ for any fixed $B$. For fixed $q$, squarefree $b$ is determined by the primes with exponent 2, and squarefree $d$ has at most $2^{\omega(q)}$ choices. The root count is $\le2^{\omega(q)}$ by the lifting argument below. Thus the total AP error is bounded by the sum over endpoints of

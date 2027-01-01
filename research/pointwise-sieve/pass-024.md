@@ -8,7 +8,7 @@ Use [B023](pass-023.md)'s high half $n/2<k\le n$, $p=n+k$ prime, $Q=k^2+n$, $n=m
 
 **Claim.** For every sufficiently large $n$ with $m\le n^{.85}$, $|\mathcal U_6|>.006 W_D$.
 
-Work along a putative sequence of failures. Use the subsequential profile of B023 with $B=.85/4=.2125$, $0\le h\le2$. The case $\lambda=0$ is impossible by [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a28012e68162ba5a2fdf4a56aee661165f331c7f/research/factor-geometry/pass-020.md). Write $a=1.3/28$, $H=\int_0^a h(t)\,dt$. Select a cell
+Work along a putative sequence of failures. Use the subsequential profile of B023 with $B=.85/4=.2125$, $0\le h\le2$. The case $\lambda=0$ is impossible by [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9eb0c69ba54bc33fb711ddc5756a7d3b514db51a/research/factor-geometry/pass-020.md). Write $a=1.3/28$, $H=\int_0^a h(t)\,dt$. Select a cell
 $$
  L_j=j/400,\quad U_j=\min(L_j+.0025,2a),\qquad L_j\le H\le U_j,\quad 0\le j\le37.
 $$
@@ -77,9 +77,9 @@ $$
  \longrightarrow (1-\lambda)+\lambda\int_0^1 e^{xt}\,dt-\lambda e^x/x
  =1-\lambda-\lambda/x.
 $$
-Indeed [C019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a28012e68162ba5a2fdf4a56aee661165f331c7f/research/factor-geometry/pass-019.md)'s continuation at cutoff $n$ gives the initial sum and pole term, with power-saving error uniform for $x$ in any fixed compact subinterval of $(0,\infty)$. For the initial sum apply B023's measure limit; $1$ is not an atom. The limit is uniform on those compact intervals by equicontinuity of the initial integrals.
+Indeed [C019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9eb0c69ba54bc33fb711ddc5756a7d3b514db51a/research/factor-geometry/pass-019.md)'s continuation at cutoff $n$ gives the initial sum and pole term, with power-saving error uniform for $x$ in any fixed compact subinterval of $(0,\infty)$. For the initial sum apply B023's measure limit; $1$ is not an atom. The limit is uniform on those compact intervals by equicontinuity of the initial integrals.
 
-Consequently a sequence of real zeros with $(1-\beta_\chi)\log n\to x>0$ forces $\lambda=x/(1+x)$; convergence to zero forces $\lambda=0$ by [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a28012e68162ba5a2fdf4a56aee661165f331c7f/research/factor-geometry/pass-020.md). Conversely $0<\lambda<1$ gives real zeros with this scaled distance tending to $\kappa$, by bracketing $\kappa$ between two positive test points and using opposite signs (the real zeta function does not vanish there). The case $\lambda=0$ again uses C020. In particular under $\mathcal H_K$, after extraction one always has
+Consequently a sequence of real zeros with $(1-\beta_\chi)\log n\to x>0$ forces $\lambda=x/(1+x)$; convergence to zero forces $\lambda=0$ by [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9eb0c69ba54bc33fb711ddc5756a7d3b514db51a/research/factor-geometry/pass-020.md). Conversely $0<\lambda<1$ gives real zeros with this scaled distance tending to $\kappa$, by bracketing $\kappa$ between two positive test points and using opposite signs (the real zeta function does not vanish there). The case $\lambda=0$ again uses C020. In particular under $\mathcal H_K$, after extraction one always has
 $$
  h(u)\le 1-e^{-Ku}\le Ku .
 $$

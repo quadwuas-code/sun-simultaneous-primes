@@ -8,9 +8,9 @@ Use [B021](pass-021.md)'s high half $n/2<k\le n$, $p=n+k$ prime, $Q=k^2+n$, $X'=
 
 **Claim.** For all sufficiently large $n=m r_0^2$ with squarefree $m\le n^{.08}$, we have $|\mathcal U_6|>.010 W_D$. No exceptional kernels are discarded in this range. Outside it [B020](pass-020.md)'s seven-factor bound still applies.
 
-Use [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a28012e68162ba5a2fdf4a56aee661165f331c7f/research/factor-geometry/pass-020.md)'s primitive character $\chi$ with conductor $q\le4m$, $a_\chi=1*\chi\ge0$, $M(x)=\sum_{d\le x}a_\chi(d)/d$ and $L=L(1,\chi)$. If there is a sequence of failures on which $L\log n/M(n)\to0$, C020 gives the actual prime count $P\sim X'V(z)$ with $X'V(z)\ge W_D$, impossible. Thus along any putative sequence of failures we can assume $L\log n\gg M(n)\ge1$.
+Use [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9eb0c69ba54bc33fb711ddc5756a7d3b514db51a/research/factor-geometry/pass-020.md)'s primitive character $\chi$ with conductor $q\le4m$, $a_\chi=1*\chi\ge0$, $M(x)=\sum_{d\le x}a_\chi(d)/d$ and $L=L(1,\chi)$. If there is a sequence of failures on which $L\log n/M(n)\to0$, C020 gives the actual prime count $P\sim X'V(z)$ with $X'V(z)\ge W_D$, impossible. Thus along any putative sequence of failures we can assume $L\log n\gg M(n)\ge1$.
 
-For $y\ge x\ge n^{.041}$ we have $M(y)-M(x)=L\log(y/x)+O(n^{-\delta})$ for some $\delta>0$, since [C019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a28012e68162ba5a2fdf4a56aee661165f331c7f/research/factor-geometry/pass-019.md)'s hyperbola error is $O(\sqrt{K/x})$ with $K\ll\sqrt q\log(2q)\ll n^{.04}\log n$. Put $a=1.3/28$, $b=.47$. For fixed $a\le t\le b$, sum
+For $y\ge x\ge n^{.041}$ we have $M(y)-M(x)=L\log(y/x)+O(n^{-\delta})$ for some $\delta>0$, since [C019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9eb0c69ba54bc33fb711ddc5756a7d3b514db51a/research/factor-geometry/pass-019.md)'s hyperbola error is $O(\sqrt{K/x})$ with $K\ll\sqrt q\log(2q)\ll n^{.04}\log n$. Put $a=1.3/28$, $b=.47$. For fixed $a\le t\le b$, sum
 $$
  a_\chi(d)\log d=\sum_{vw=d}a_\chi(v)(1+\chi(w))\Lambda(w)
 $$

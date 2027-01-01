@@ -9,7 +9,7 @@ $$
  \sum_{f\le n^{.216}}\sum_\psi^* |A_\psi(v)|\ll n^{.994+o(1)},\qquad
  \sum_{f\asymp n^b}\sum_\psi^* |A_\psi(v)|^2\ll n^{1.75+.5b+.00375+o(1)}\quad(.216\le b\le.355). \tag{28}
 $$
-Put $T=n^{.003}$. The smooth explicit formula as in [A159](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c391e5ad083e80d0de52cf855d87f746b2b1ed19/research/almost-all/pass-159.md) gives
+Put $T=n^{.003}$. The smooth explicit formula as in [A159](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7aea04a94608acbda75ed79bdbee0cec96d1bdc2/research/almost-all/pass-159.md) gives
 $$
  |A_\psi(v)|\ll n^{o(1)}\left(n^{.5}+\sum_{\rho=\beta+i\gamma,\ |\gamma|\le T} n^\beta\right).
 $$

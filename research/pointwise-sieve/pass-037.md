@@ -1,6 +1,6 @@
 # B037: Sharp splitting rigidity and a density transfer for the switch
 
-**45/100 (+10).** B1 proves an extremal profile theorem. B2 combines [B036](pass-036.md)'s adaptive switch with [C037](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/36cc71cf7b8ff9ec1e6afc8001b038f7f2aa3d2b/research/factor-geometry/pass-037.md) and bounds concentration. This gives prime $p$ with squarefree $Q$ of at most two prime factors on a positive proportion of inputs. Both checked both arguments. No all-input or simultaneous-primality conclusion.
+**45/100 (+10).** B1 proves an extremal profile theorem. B2 combines [B036](pass-036.md)'s adaptive switch with [C037](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/823256a06048651f236946670147eac88b61d1c0/research/factor-geometry/pass-037.md) and bounds concentration. This gives prime $p$ with squarefree $Q$ of at most two prime factors on a positive proportion of inputs. Both checked both arguments. No all-input or simultaneous-primality conclusion.
 
 ## B1: Sharp split-prefix rigidity and a quantitative deficit
 
@@ -39,7 +39,7 @@ $$
 $$
 where $P_n$ counts rows at $n$ with $p$ prime, $Q$ squarefree, $P^-(Q)\ge n^c$ and $\Omega(Q)\le2$. This is **not** an almost-all statement. We do not restrict the switch average to good $n$.
 
-Indeed B036's signed switch sum is $o(Z_c)$ by [C037](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/36cc71cf7b8ff9ec1e6afc8001b038f7f2aa3d2b/research/factor-geometry/pass-037.md): the same integer triples use the allowed fixed $Y$ thresholds, $y=.697$, and bins at $.84$. The two choices $(D,\beta)=(.38,.84),(.36,.905)$ give $3D+\beta=1.98,1.985<2$ respectively. The grouped B004 square coefficients at squarefree $d$ are bounded by $12^{\omega(d)}\le\tau(d)^4$, and the main term in each bin is its own $T_i(1)g(d)$. Thus C037's absolute estimate with $C=4,A=4$ suffices since $Z_c\asymp Y^2/\log^2 Y$.
+Indeed B036's signed switch sum is $o(Z_c)$ by [C037](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/823256a06048651f236946670147eac88b61d1c0/research/factor-geometry/pass-037.md): the same integer triples use the allowed fixed $Y$ thresholds, $y=.697$, and bins at $.84$. The two choices $(D,\beta)=(.38,.84),(.36,.905)$ give $3D+\beta=1.98,1.985<2$ respectively. The grouped B004 square coefficients at squarefree $d$ are bounded by $12^{\omega(d)}\le\tau(d)^4$, and the main term in each bin is its own $T_i(1)g(d)$. Thus C037's absolute estimate with $C=4,A=4$ suffices since $Z_c\asymp Y^2/\log^2 Y$.
 
 B036 gives the lower $.1882Z_c$ for the credit on the ordinary inputs alone before subtracting the enlarged switched triples. Their half debit over **all** inputs is now $<.18192 Z_c$ eventually. Thus the ordinary $P_n$ sum exceeds $.00628 Z_c$. Each ordinary $P_n$ is at most $1.001 X'V(n^c)$ eventually, by the parent upper $1+U_{5252}=1.0008863271\ldots$ in the same recursion. Outside the indicated event the loss is at most $(.0002+o(1))Z_c$.
 

@@ -65,7 +65,7 @@ Put $L=\log Y$, $p=n+k$, $Q=n+k^2$. Use the rectangle
 $$
  x<n\le x+J,\qquad .70x<k\le .80x,\qquad \mathcal A=.10xJ,
 $$
-entirely in $n/2<k<n$. Impose $n\equiv a,k\equiv b\bmod W$, where $p_0=a+b,Q_0=a+b^2$ are units. We give a slightly more general lemma for later use. Take the common possible Page zero at $Y^{.09}$ as in [C040](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/6b9d6b8966fd47ac5a8309d544a39299400a8797/research/factor-geometry/pass-040.md) using [Drappeau–Fiorilli (1.4)](https://arxiv.org/pdf/2003.02201#page=2).
+entirely in $n/2<k<n$. Impose $n\equiv a,k\equiv b\bmod W$, where $p_0=a+b,Q_0=a+b^2$ are units. We give a slightly more general lemma for later use. Take the common possible Page zero at $Y^{.09}$ as in [C040](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7e25a8cf2e4848ca8707fdadce820e4b527c6c62/research/factor-geometry/pass-040.md) using [Drappeau–Fiorilli (1.4)](https://arxiv.org/pdf/2003.02201#page=2).
 
 * If its conductor $w\le\exp(L^{.40})$, take any multiple $W$ of $w$ up to $\exp(L^{.41})$. Use $\Delta_Q=1-\chi(Q_0)t^2$ and $\eta_j=1+(-1)^j\chi(p_0)t$.
 * If absent or larger, take any $W\le\exp(L^{.30})$ and erase the corrections, $\Delta_Q=\eta_j=1$.

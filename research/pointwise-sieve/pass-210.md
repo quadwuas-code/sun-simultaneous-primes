@@ -27,7 +27,7 @@ This reproduces the required second moment even with moving centers. Hence [B209
 
 ## B2. A large common residue with C, including all three splitting signs
 
-**Classical transfer, not a positivity theorem on each start.** Take any $X<n\le2X$, $M_0=\lceil X^{.52501}\rceil$ as in [C's signed handoff](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/784feb8ee5aed5e5bbf75589d0539583dbc1ec68/research/factor-geometry/handoff-205.md), and fix $0<\eta\le .01$. Keep [B209](pass-209.md)'s notation $N(I;d,k)$ for the number of genuine triple offsets $k'\in I$ with $k'\equiv k\bmod d$. Except for $O_\eta(M_0 X^{-\eta/2})$ integers $2M_0<k\le2.1M_0$, the following holds simultaneously for
+**Classical transfer, not a positivity theorem on each start.** Take any $X<n\le2X$, $M_0=\lceil X^{.52501}\rceil$ as in [C's signed handoff](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0ef2f86ae0e86821956fc3e6fba01493efe883fb/research/factor-geometry/handoff-205.md), and fix $0<\eta\le .01$. Keep [B209](pass-209.md)'s notation $N(I;d,k)$ for the number of genuine triple offsets $k'\in I$ with $k'\equiv k\bmod d$. Except for $O_\eta(M_0 X^{-\eta/2})$ integers $2M_0<k\le2.1M_0$, the following holds simultaneously for
 
 * $X^{1/3}\le H\le\sqrt X$, intervals $I\subseteq[H]$ and $d\le X^\eta$;
 * every subset $\mathcal P$ of primes in $[X^{.27},H X^{-4\eta}]$, even after inspecting the hits.
@@ -85,6 +85,6 @@ $$
 $$
 such $k'$ by (B). All three expression residues match modulo $d\ell$, in particular $n+(k')^2\equiv p_1p_2\bmod d\ell$. Classically [B200](pass-200.md) gives the same lower on its retained starts for fixed polylogarithmic moduli and $|I|\ge H/(\log X)^C$ with fixed $C$, choosing its error power sufficiently large and any fixed $\eta$ above.
 
-The discarded $k$ cost $o(S(n)M_0/(\log X)^2)$ even against C's count by [C170](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/784feb8ee5aed5e5bbf75589d0539583dbc1ec68/research/factor-geometry/pass-170.md). On common starts one may impose the additional adaptive path of [handoff 205](handoff-205.md) under #003, using the present $\xi$ or smaller and the same reciprocal budget to ensure legality. The large gap prime is obtained afterwards, not charged as an allowed C inspection. This matches arithmetic data, not offsets or factorizations. A start with no hits satisfies (B) trivially.
+The discarded $k$ cost $o(S(n)M_0/(\log X)^2)$ even against C's count by [C170](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0ef2f86ae0e86821956fc3e6fba01493efe883fb/research/factor-geometry/pass-170.md). On common starts one may impose the additional adaptive path of [handoff 205](handoff-205.md) under #003, using the present $\xi$ or smaller and the same reciprocal budget to ensure legality. The large gap prime is obtained afterwards, not charged as an allowed C inspection. This matches arithmetic data, not offsets or factorizations. A start with no hits satisfies (B) trivially.
 
 **Mutual checks.** B2 checked the modulus-dependent Poisson shift, collinearity, rectangle partition, height-one case and Fourier losses. B1 checked the exact denominator cancellation, simultaneous gap estimates, exceptional characters, sign cuts and positivity limits. Internal review only. Signed: sun_r40_b1 and sun_r40_b2.

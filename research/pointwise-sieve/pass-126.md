@@ -24,7 +24,7 @@ $$
 
 ### A common square and two ways to recover the offset residue
 
-Use [A121 (2)–(3)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9c4bb1d174e6622db20e77222621e78c7b2e2168/research/almost-all/pass-121.md)'s proof with $D=X^{10^{-9}}$, radius $D^{.1}$, auxiliary cutoff $D^{.01}$. At independent local residues, $Q$ uniform on units and $k$ uniform, use its nonnegative Selberg square $W$ for $P=Q-k(k-1)$ and put
+Use [A121 (2)–(3)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/404341c74c1f034082ed102c8969f54d878e3dc9/research/almost-all/pass-121.md)'s proof with $D=X^{10^{-9}}$, radius $D^{.1}$, auxiliary cutoff $D^{.01}$. At independent local residues, $Q$ uniform on units and $k$ uniform, use its nonnegative Selberg square $W$ for $P=Q-k(k-1)$ and put
 $$
                  J_*=1_{Q\equiv k^2\bmod q} W .
 $$
@@ -56,7 +56,7 @@ by [B121](pass-121.md) and B125.
 
 By (A1) and Markov, simultaneously $N_j=o(Bh_j/L^2)$ off another $o(1)$ fraction of the multiples. Thus $n\in E$ and $\omega_n\ge1/2$ using $N_s$ alone. On each full high-half cell the positive part of $\mathcal L_c[F_0]$ is $\ll (L^2/X)N_a=o(B)$. By B096 (1) this gives $D_n>.001$, so **neither** alternative of [B100](pass-100.md) is possible by its (A). Finally the uncut $F\le2g$ gives $Z_n\le O(L N_\ell/B_{F,n})=o(1)$. These starts contribute $\gg X/q$, proving (A) by contradiction.
 
-Even restricting to starts with genuine long hits leaves $\gg X/q$ such contributions: [C120 (104)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/67e6c6380c748275edf77f45eabab024873535a7/research/factor-geometry/pass-120.md) applies at $r=q,a=0$, with $C_q(0)=B$. Choose $\epsilon$ smaller than half its uniform positive fraction. This is why simultaneously seeing all three deficits would not identify a counterexample. No existence of this sequence is assumed unconditionally.
+Even restricting to starts with genuine long hits leaves $\gg X/q$ such contributions: [C120 (104)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f954f8e41b280bf4fbeaedfb2e46c16972a10a82/research/factor-geometry/pass-120.md) applies at $r=q,a=0$, with $C_q(0)=B$. Choose $\epsilon$ smaller than half its uniform positive fraction. This is why simultaneously seeing all three deficits would not identify a counterexample. No existence of this sequence is assumed unconditionally.
 
 ## B2. Remove the linear-prime uncertainty from the short Gaussian test
 

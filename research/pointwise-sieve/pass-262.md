@@ -26,7 +26,7 @@ Indeed within each full bin take its aligned binary subintervals $U$ down to sin
  \left(\sum_{q:\,r\mid q}\frac1{\varphi(q)}\right)
  \sum_{\chi\bmod r}^{*}\left|\sum_{P\in U}\Theta(P)\chi(P)\right|^2 ,
 \]
-where the conductor upper bound is $X^\theta$ times the fixed dyadic log allowance in (159). The parentheses are $\ll L^{O(1)}/r$. By the [C031](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4524ec239ff1c8d74f5083b4b7b3b2d07b4b62a0/research/factor-geometry/pass-031.md) primitive large sieve at $r\asymp R$, each block costs $\ll L^{O(1)}(H/R+R)\sum_{P\in U}|\Theta(P)|^2$. Each label is in one bin and $O(L)$ of its binary blocks, so the total input energy is $O(XL^3)$, **not** this amount per bin. Since $.90-.36=.54<\theta$, this proves (160) even for varying prefixes. The actual collision sum and original signed transfer must still be supplied.
+where the conductor upper bound is $X^\theta$ times the fixed dyadic log allowance in (159). The parentheses are $\ll L^{O(1)}/r$. By the [C031](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/87b4cab68984011194ebff623e01fa324cb9d055/research/factor-geometry/pass-031.md) primitive large sieve at $r\asymp R$, each block costs $\ll L^{O(1)}(H/R+R)\sum_{P\in U}|\Theta(P)|^2$. Each label is in one bin and $O(L)$ of its binary blocks, so the total input energy is $O(XL^3)$, **not** this amount per bin. Since $.90-.36=.54<\theta$, this proves (160) even for varying prefixes. The actual collision sum and original signed transfer must still be supplied.
 
 ## B2. Collapse all small-factor dropouts before estimating the exterior
 

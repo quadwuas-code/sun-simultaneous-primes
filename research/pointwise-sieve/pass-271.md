@@ -47,7 +47,7 @@ Here $u_2\ge .265>u_1$ so there is no factor two. Let $A_I^*$ be this **incidenc
  \ \ge\ \frac{.999(.034)}{.539}
        \log\frac{.24(.539-.05)}{.05(.539-.24)}>.1298.
 \]
-Take the finite-profile and tiny-block errors sufficiently small. The squareful cost is negligible by [XR022 §2](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-022.md), giving $A_I^*>.129 V_D$. Consequently $J_I\le.000709V_D$ would require $F_I/A_I^*<.00550$, and the stricter $.000669$ cap would require $F_I/A_I^*<.00519$. This does not turn a multiplicity into a site count: only the numerator is known to be unreplicated.
+Take the finite-profile and tiny-block errors sufficiently small. The squareful cost is negligible by [XR022 §2](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-022.md), giving $A_I^*>.129 V_D$. Consequently $J_I\le.000709V_D$ would require $F_I/A_I^*<.00550$, and the stricter $.000669$ cap would require $F_I/A_I^*<.00519$. This does not turn a multiplicity into a site count: only the numerator is known to be unreplicated.
 
 **Model diagnostic, not a prime estimate.** In the ordered independent rough-integer continuum the four-prime box would have survival-normalized density
 \[

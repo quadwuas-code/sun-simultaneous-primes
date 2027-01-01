@@ -4,7 +4,7 @@
 
 ## B1. An obstruction to structured common failures, with the actual projected price
 
-Return to [B101 (A)](pass-101.md)'s two-window test, in particular the **unchanged** $S_n$ of [C096 (56)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cc5dc087f965a509d3a07f79d4ec81f695b6135/research/factor-geometry/pass-096.md). Put $L=\log X$, $M=\lceil X^{.52501}\rceil$, $h=M/10$, $z=X^{1/2200000}$. For any nonnegative weights $b_n$ supported on $X<n\le2X$, define
+Return to [B101 (A)](pass-101.md)'s two-window test, in particular the **unchanged** $S_n$ of [C096 (56)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b067078542a4aea8d83817b2600780379a62ce83/research/factor-geometry/pass-096.md). Put $L=\log X$, $M=\lceil X^{.52501}\rceil$, $h=M/10$, $z=X^{1/2200000}$. For any nonnegative weights $b_n$ supported on $X<n\le2X$, define
 $$
  \mathcal W(b)=\int_0^1\left|\sum_n b_n e(n\alpha)\right|d\alpha .
 $$
@@ -39,7 +39,7 @@ $$
  \sum_{w\mid d} g_n(d)\le g_n(w)\prod_{\ell\le Z}(1+g_n(\ell))
        \ll w^{-1+o(1)}(\log Z)^2=o(G_Z(n)),
 $$
-when retained and squarefree with primes $\le Z$, with $g_n$ extended multiplicatively on squarefree integers. In all other cases the debit is zero. Indeed $1-\beta<L^{-.55}$ forces $w>L^{.9}$ eventually by the effective zero floor $1-\beta\gg w^{-1/2}/\log^2(2w)$ used in [C077](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cc5dc087f965a509d3a07f79d4ec81f695b6135/research/factor-geometry/pass-077.md). The principal mean is $G_Z(n)(1+o(1))$ by the factorial bound on the first omitted order. Thus the actual rough count through $Z$ is $(1+o(1))hG_Z(n)/L$. Use $f(m)>.8835$ from C094 to conclude.
+when retained and squarefree with primes $\le Z$, with $g_n$ extended multiplicatively on squarefree integers. In all other cases the debit is zero. Indeed $1-\beta<L^{-.55}$ forces $w>L^{.9}$ eventually by the effective zero floor $1-\beta\gg w^{-1/2}/\log^2(2w)$ used in [C077](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b067078542a4aea8d83817b2600780379a62ce83/research/factor-geometry/pass-077.md). The principal mean is $G_Z(n)(1+o(1))$ by the factorial bound on the first omitted order. Thus the actual rough count through $Z$ is $(1+o(1))hG_Z(n)/L$. Use $f(m)>.8835$ from C094 to conclude.
 
 For the second estimate in (1), outside primes dividing $2n(n+1)$ the local multiplier $(1-g_n(\ell))/(1-1/\ell)$ equals $1-(\frac{-n}{\ell})/\ell+O(\ell^{-2})$. The omitted prime divisors above $Z$ affect the logarithm by $O(L/Z)$. By CRT the mean square over all starts of $\sum_{Z<\ell\le z}(\frac{-n}{\ell})/\ell$ is $O(1/Z+z^2/X)$: distinct terms have zero complete mean and rounding costs at most the joint period before weighting. This gives (1).
 
@@ -118,7 +118,7 @@ Uniformly for fixed $p$,
 $$
  \sum_{0<|p'-p|\le H}(B_{pp'}-1)\ll_\eta H/(LU).
 $$
-Expand in squarefree $d>1$ with coefficient $10^{\omega(d)}/d$. For $d>H^{.1}$ the per-pair cost is $H^{-.1}11^{\omega(|\Delta|)}=H^{-.1}X^{o(1)}$ since $\Delta\ne0$. Smaller $d$ give at most $3^{\omega(d)}$ classes for $p'$ and only units matter. The one-shift upper sieve of [C059](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cc5dc087f965a509d3a07f79d4ec81f695b6135/research/factor-geometry/pass-059.md) gives $\ll_\eta H/(\varphi(d)L)$ per class: use radius $H^{.1}$ and denominator $\sum_{j\le H^{.1},(j,d)=1}\mu^2(j)/\varphi(j)\gg (\varphi(d)/d)\log H$ by extending the omitted-prime part. The error $H^{.2+o(1)}$ fits. The Euler product minus one with terms $30/(\ell(\ell-1))$ is $O(1/U)$. This proves the displayed bound.
+Expand in squarefree $d>1$ with coefficient $10^{\omega(d)}/d$. For $d>H^{.1}$ the per-pair cost is $H^{-.1}11^{\omega(|\Delta|)}=H^{-.1}X^{o(1)}$ since $\Delta\ne0$. Smaller $d$ give at most $3^{\omega(d)}$ classes for $p'$ and only units matter. The one-shift upper sieve of [C059](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b067078542a4aea8d83817b2600780379a62ce83/research/factor-geometry/pass-059.md) gives $\ll_\eta H/(\varphi(d)L)$ per class: use radius $H^{.1}$ and denominator $\sum_{j\le H^{.1},(j,d)=1}\mu^2(j)/\varphi(j)\gg (\varphi(d)/d)\log H$ by extending the omitted-prime part. The error $H^{.2+o(1)}$ fits. The Euler product minus one with terms $30/(\ell(\ell-1))$ is $O(1/U)$. This proves the displayed bound.
 
 Use $C_pC_{p'}\le(C_p^2+C_{p'}^2)/2$, symmetry, (1), and $A_U\ll\log U$ to get (2). Cauchy proves (B). This isolates the fixed-residue supply question without treating separate prime marginals as a joint count.
 

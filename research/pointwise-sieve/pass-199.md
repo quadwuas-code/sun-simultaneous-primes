@@ -12,7 +12,7 @@ $$
 $$
 This bypasses the four-factor exterior on the good starts. It proves neither the bound on that exterior nor a three-factor result on **every** start. The offset range is different from B2's.
 
-Comparison: [B033](pass-033.md) already obtained exponent $.415$ for its moving-root exclusions on ordinary inputs and fixed kernels, with a further least-pair constraint. Here #003 makes the exponent global, without that extra shape constraint. [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/5af8e51a3eebc267cde16639b64bca34460424c6/research/factor-geometry/pass-033.md)'s collision method can even handle absolute progression errors at the analogous exponent. B197's qualification concerns its own Fourier proof, not a barrier to that other method.
+Comparison: [B033](pass-033.md) already obtained exponent $.415$ for its moving-root exclusions on ordinary inputs and fixed kernels, with a further least-pair constraint. Here #003 makes the exponent global, without that extra shape constraint. [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8252c6816d744be14a0ab44fade63e0f1d82df22/research/factor-geometry/pass-033.md)'s collision method can even handle absolute progression errors at the analogous exponent. B197's qualification concerns its own Fourier proof, not a barrier to that other method.
 
 ### An admissible signed sieve at exponent $D=.707$
 

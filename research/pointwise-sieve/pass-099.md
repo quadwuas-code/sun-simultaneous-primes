@@ -18,7 +18,7 @@ In particular for the original raw test
 $$
                  \mathcal L_c[G_c]>-.059 Z_c+.10 L V_D.               \tag{1}
 $$
-The hypothesis is not known to occur arbitrarily far out. [C030](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-030.md) gave a whole-window conditional pair lower at $.00002$. Besides the localization, the improvement comes from completing the **whole graph** of a bad congruence instead of counting every point on it separately.
+The hypothesis is not known to occur arbitrarily far out. [C030](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-030.md) gave a whole-window conditional pair lower at $.00002$. Besides the localization, the improvement comes from completing the **whole graph** of a bad congruence instead of counting every point on it separately.
 
 ### The three debit ranges
 
@@ -35,7 +35,7 @@ $$
                   \qquad 0<x\le a.
 $$
 Here $j=1$; below $j=2$ for the determinant. Recall the square normalizer times $V(n^a)$ (also times $\prod_{\ell<n^a}(1-r_\ell/\ell)$ for $j=2$) divided by $\log n$ has liminf at least $F_j(x)$: reserve the harmonic linear factor, and each remaining log-product is stochastically bounded in the limit by two independent prime products selected with probabilities $1/\ell$ through $n^a$. Their limiting densities exceed $.56145/a$ on $[0,a]$, giving the simplex integral as in C030. The dyadic restriction fixes $p,m$ odd, so deleting prime 2 from the integer square loses at most a factor 2 in the inverse normalizer, absorbed by $1/D$ versus $1/\varphi(D)$. The grouped rounding exponent $.952+2(.02395)=.9999$ still saves a power in the shortened cell. Thus the debit is $\le K'/F_1(.02395)<.174$.
-* For the last $.048$ use [C029](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-029.md)'s exact determinant volume and local factors as justified below, with the **larger** radius $n^x$, $x=.03758$. As in C030 this gives
+* For the last $.048$ use [C029](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-029.md)'s exact determinant volume and local factors as justified below, with the **larger** radius $n^x$, $x=.03758$. As in C030 this gives
 $$
              \frac{.048 K\exp(.359)}{F_2(.03758)}<.347 .
 $$
@@ -58,7 +58,7 @@ Take $U\ge n^{.952}$, discard $A<n^{.4999}$ and $q_2=2^{v_2(q)}>n^{.0001}$ with 
 $$
        n^{o(1)}\sqrt M\,\sqrt{(b_g,A)}\,\sqrt{(h,j,M)}
 $$
-by the graph estimate and [C016](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-016.md)'s Kloosterman bound. Unit changes do not affect the joint gcd. The zero mode gives the same local densities as elementary residue counting. Nonzero centered interval coefficients cost $O(1/|h|)$ or $O(1/|j|)$, with zero indices costing $O(1+L_0/q)$ and $O(1+T)$ respectively since $q_2 M\ge q$. Thus, including zero-mode endpoint rounding, the error per rectangle and dyadic pair is at most
+by the graph estimate and [C016](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-016.md)'s Kloosterman bound. Unit changes do not affect the joint gcd. The zero mode gives the same local densities as elementary residue counting. Nonzero centered interval coefficients cost $O(1/|h|)$ or $O(1/|j|)$, with zero indices costing $O(1+L_0/q)$ and $O(1+T)$ respectively since $q_2 M\ge q$. Thus, including zero-mode endpoint rounding, the error per rectangle and dyadic pair is at most
 $$
               n^{o(1)} L_0 T\, q^{-1/2}\sqrt{b_g(b_g,A)} .            \tag{2}
 $$

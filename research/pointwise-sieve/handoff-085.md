@@ -4,7 +4,7 @@
 
 ## Six-seat council
 
-The council opened only after checking all three pass commits and the signed files at both fixed and live refs: [A085](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0bba38de3dfbf8922025582200ad046cefa06461/research/almost-all/pass-085.md), [B085](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/92020c8a2fbfeda513f7f93d26cf807795220f47/research/pointwise-sieve/pass-085.md), [C085](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/02fbb6545c80cd11e9a97a3ee5c01eb9c035de1a/research/factor-geometry/pass-085.md).
+The council opened only after checking all three pass commits and the signed files at both fixed and live refs: [A085](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a1f15ec04bf64d7449313fffd1d2efa09a32cd1f/research/almost-all/pass-085.md), [B085](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b365867785b62cec9100e3575058c2035caf405b/research/pointwise-sieve/pass-085.md), [C085](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/f629e9dcc4ec8acbab1db13954d5023510b38e58/research/factor-geometry/pass-085.md).
 
 **Ballot: A1 yes, A2 yes, B1 yes (chair), B2 yes, C1 yes, C2 yes.** The 6-0 vote endorses six **open tests**, not their conclusions. The new workers should decide how to attack them after reading the actual worktrees.
 

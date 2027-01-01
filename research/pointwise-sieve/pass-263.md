@@ -10,7 +10,7 @@ Use [B261](pass-261.md) and [B262](pass-262.md) unchanged, with $\theta=.6485$. 
 \]
 There are no weights from choices of offending prefixes in $N$; those maxima are in $Z$.
 
-By [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4524ec239ff1c8d74f5083b4b7b3b2d07b4b62a0/research/factor-geometry/pass-033.md), on each bin
+By [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/87b4cab68984011194ebff623e01fa324cb9d055/research/factor-geometry/pass-033.md), on each bin
 \[
  \sum_{q,u}^{\times}\tau(d)^{2B}N_{I,q,u}^2
  \ll X^{o(1)}(s_I X^\theta+s_I^2).
@@ -22,13 +22,13 @@ Apply Cauchy to $\sum_{I,q,u}\tau(d)^B N_{I,q,u}Z_{I,q,u}$. Its lower is $sX^{1-
  s^2 X^{2-o(1)}\ll X^{1+\theta+.10+o(1)}(sX^\theta+s^2),
  \qquad s\ll X^{.397+o(1)}. \tag{161}
 \]
-The quadratic coefficient on the right has exponent $1.7485<2$, and $2\theta-.90=.397$. No profile restriction entered this count. It does **not** improve [XR020 section 1](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-020.md)'s stronger all-interval criterion; it improves the exceptional count for the weaker, mass-based conclusion needed here.
+The quadratic coefficient on the right has exponent $1.7485<2$, and $2\theta-.90=.397$. No profile restriction entered this count. It does **not** improve [XR020 section 1](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-020.md)'s stronger all-interval criterion; it improves the exceptional count for the weaker, mass-based conclusion needed here.
 
-**Transfer on the same physical bins.** On a fixed squarefree kernel, or on the ordinary variable profiles of XR020, use the actual $\Theta(P)$ root input (159) on each retained bin. For that proof take $B$ above the fixed grouped divisor multiplicity and $A$ sufficiently large for $J$, the fixed small-prime split and the survival loss. Prefix control supplies partial summation with the old normalized taper and $\log(Q/d)/L$, and the full grouped exponent is $\le.6484+o(1)<\theta$. Thus the [XR021 section 1](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-021.md) lower $>.0240 LV_D$ applies to $D_{.502}$ with fixed slack before the $o(LV_D)$ proper-power cost. With $T_I\le.020LV_D$, the untouched $R(Q)=\sum_{d\mid Q,\,d>X^{.502}}\mu(d)\log(Q/d)$ has $\mathcal L_I[R]<-.0040LV_D$. The allowed taper mass is at least $.09$, giving an adverse contribution
+**Transfer on the same physical bins.** On a fixed squarefree kernel, or on the ordinary variable profiles of XR020, use the actual $\Theta(P)$ root input (159) on each retained bin. For that proof take $B$ above the fixed grouped divisor multiplicity and $A$ sufficiently large for $J$, the fixed small-prime split and the survival loss. Prefix control supplies partial summation with the old normalized taper and $\log(Q/d)/L$, and the full grouped exponent is $\le.6484+o(1)<\theta$. Thus the [XR021 section 1](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-021.md) lower $>.0240 LV_D$ applies to $D_{.502}$ with fixed slack before the $o(LV_D)$ proper-power cost. With $T_I\le.020LV_D$, the untouched $R(Q)=\sum_{d\mid Q,\,d>X^{.502}}\mu(d)\log(Q/d)$ has $\mathcal L_I[R]<-.0040LV_D$. The allowed taper mass is at least $.09$, giving an adverse contribution
 \[
                     >.00036\,(LV_D/Z_c)\, B_n
 \]
-in high-loss orientation. This uses **only** the high reweighting in [XR016](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef49fa364e6a949ed34d1d16fda07b33b44937e5/research/cross-reference/pass-016.md)'s exact compatible restoration with the same original positive soft long $B_n$. Variable-profile exclusions are counted separately as kernels, not inside (161). Neither a particular name nor the remaining mixed product is controlled.
+in high-loss orientation. This uses **only** the high reweighting in [XR016](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/703e47e40755bda2e444e7c126f6d80b13d190e9/research/cross-reference/pass-016.md)'s exact compatible restoration with the same original positive soft long $B_n$. Variable-profile exclusions are counted separately as kernels, not inside (161). Neither a particular name nor the remaining mixed product is controlled.
 
 ## B2. Price the original residual candidates and locate the first lost lower bound
 

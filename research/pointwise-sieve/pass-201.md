@@ -39,7 +39,7 @@ Choose the signs giving the absolute sums and expand the class indicators additi
 
 ### Sparse Parseval and the last dyads
 
-On any remaining dyad, Parseval over all $h$ and [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/5af8e51a3eebc267cde16639b64bca34460424c6/research/factor-geometry/pass-033.md)'s moving-root collision give
+On any remaining dyad, Parseval over all $h$ and [C033](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/8252c6816d744be14a0ab44fade63e0f1d82df22/research/factor-geometry/pass-033.md)'s moving-root collision give
 $$
  \sum_{t,h}|B_{t,h}|^2\le X^{o(1)}(s+s^2/T).
 $$

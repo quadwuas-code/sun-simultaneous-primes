@@ -16,7 +16,7 @@ Yet $h=2$ on $(0,c)$, $0$ on $(c,B)$ and $2$ on $(B,2c)$. Taking the first 390 c
 
 ## B2: A matched pooled switch with adaptive level
 
-Use [C035](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2972d491a002b20cb9f6d011dc2e7f59e6d06dc5/research/factor-geometry/pass-035.md)'s high-half notation, $Y<n\le2Y$, $n/2<k\le n$, $p=n+k$, $Q=k^2+n$. Put $c=.19,\ y=.697$. Let $P$ count pairs $(n,k)$ with $p$ prime, $Q$ squarefree, $P^-(Q)\ge n^c$ and $\Omega(Q)\le2$.
+Use [C035](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9ff067e6719b3810c979b6e9f00006429fc9e4d8/research/factor-geometry/pass-035.md)'s high-half notation, $Y<n\le2Y$, $n/2<k\le n$, $p=n+k$, $Q=k^2+n$. Put $c=.19,\ y=.697$. Let $P$ count pairs $(n,k)$ with $p$ prime, $Q$ squarefree, $P^-(Q)\ge n^c$ and $\Omega(Q)\le2$.
 
 For the switched sample take **all integer** $(n,k)$ in these ranges with $Q=q_1q_2q_3$, primes $Y^c\le q_1<q_2<q_3$, $q_2>Y^y$. Put them in bins $i=1,2$ according as $q_2\le Y^{.84}$ or not. Write $T_i(d)$ for the number in bin $i$ with $d\mid p$, $T_{i,p}$ for the number in that bin with $p$ prime. Fixed $Y$ cuts enlarge the triples selected by the $n$ cuts. Define
 $$

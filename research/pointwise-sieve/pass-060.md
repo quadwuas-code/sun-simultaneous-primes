@@ -14,7 +14,7 @@ $$
  \sum_{Y<n\le2Y}\left|\sum_k W(k/H)\Theta(n+k)\Theta(n+k^2)-W_0 C_R(n)\right|
  \ll_W YH L^{-10}.                                             \tag{1}
 $$
-Since [B001](pass-001.md) and Mertens give $C_R(n)\gg1/\log R$, all but $O(Y/L^9)$ inputs have $\gg H/(L^2\log L)$ **genuine pairs at that input**. This differs from [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0711b780bc336a5429640c0dade4f4ef55e5aed2/research/almost-all/pass-011.md)'s stronger exceptional count at short offsets. It does not guarantee any success within A011's exceptional set or at high-half offsets. The large exponents are for proof slack, not a practical crossover.
+Since [B001](pass-001.md) and Mertens give $C_R(n)\gg1/\log R$, all but $O(Y/L^9)$ inputs have $\gg H/(L^2\log L)$ **genuine pairs at that input**. This differs from [A011](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c4fdf316517a7ddce56a7e4ec83bf3d73e77a957/research/almost-all/pass-011.md)'s stronger exceptional count at short offsets. It does not guarantee any success within A011's exceptional set or at high-half offsets. The large exponents are for proof slack, not a practical crossover.
 
 ### Linear replacement with an arbitrary input sign
 
@@ -22,7 +22,7 @@ For any $|b_n|\le1$ supported on this shell and $f=\Theta-M_D$ we claim
 $$
  \left|\sum_{n,k} b_n W(k/H) f(n+k)\Theta(n+k^2)\right|\ll_W YH L^{-11}.     \tag{2}
 $$
-Split $f$ into $\Theta-\Psi$ and $\Psi-M_D$ at [A001](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/0711b780bc336a5429640c0dade4f4ef55e5aed2/research/almost-all/pass-001.md)'s Cramér product $\Psi(x)=\prod_{s<z}(1-c_s(x)/(s-1))$, $z=\exp((\log(4Y))^{.1})$. Here and below round $4Y$ to an integer if needed. Write $g$ for either difference.
+Split $f$ into $\Theta-\Psi$ and $\Psi-M_D$ at [A001](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c4fdf316517a7ddce56a7e4ec83bf3d73e77a957/research/almost-all/pass-001.md)'s Cramér product $\Psi(x)=\prod_{s<z}(1-c_s(x)/(s-1))$, $z=\exp((\log(4Y))^{.1})$. Here and below round $4Y$ to an integer if needed. Write $g$ for either difference.
 
 Cauchy in $m=n+k^2$ costs $O(H\sqrt L)$ times the square root of
 $$

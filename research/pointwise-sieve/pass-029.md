@@ -8,7 +8,7 @@ Use [B028](pass-028.md)'s high half $n/2<k\le n$, $p=n+k$ prime, $Q=k^2+n$, $X'=
 
 **Claim.** All sufficiently large $n$ with $m\le n^{.10}$ have $|\mathcal U_5|>.0036 W_D$. This enlarges the kernel range in B028 at the cost of a smaller constant. The full-kernel unconditional statement is still [B025](pass-025.md)'s six factors.
 
-Take [B023](pass-023.md)'s profile at $B=.025$ along a putative sequence of failures. As before [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a28012e68162ba5a2fdf4a56aee661165f331c7f/research/factor-geometry/pass-020.md) precludes $\lambda=0$. Put $a=1.3/28$, $H=\int_0^a h$, and take $H\in[L,U]$ with $L=j/2000$, $U=L+.0005$, $0\le j\le142$, covering $[0,a+B]$. Set
+Take [B023](pass-023.md)'s profile at $B=.025$ along a putative sequence of failures. As before [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9eb0c69ba54bc33fb711ddc5756a7d3b514db51a/research/factor-geometry/pass-020.md) precludes $\lambda=0$. Put $a=1.3/28$, $H=\int_0^a h$, and take $H\in[L,U]$ with $L=j/2000$, $U=L+.0005$, $0\le j\le142$, covering $[0,a+B]$. Set
 $$
  C=a+B-L,\quad u=a+C,\quad T=.185,\quad b=.61,\quad \beta_0=\max(B,C-.0005)/2.
 $$

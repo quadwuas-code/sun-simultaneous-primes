@@ -53,7 +53,7 @@ The main term uses $UT'V\ll (H/X)\sqrt X$. B137's form-count cancellation and dy
 
 This also bounds sites where instead $Q$ is merely free of primes through $z$ and has **some** divisor $a\in[X^{1-9\eta},\sqrt Q]$. Count with multiplicity for an upper. Indeed the same sieve majorizes these sites, and an imprimitive matrix cannot occur: a common prime of $a,b,k$ divides $n$ and thus $P$, while it is at most $k<P$.
 
-This last observation and the short-interval slicing have a precedent in [B097 (2)](pass-097.md) and [C017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/961a91d557d71a3892043f21d3dbc4db39a4f511/research/factor-geometry/pass-017.md). Their determinant approach already supplies the older dyadic-cell upper for the original roughness. The point here is a common discrepancy on the **entire matrix class**, covering arbitrary legal prime-power restrictions, the power interval range and the displayed local density together.
+This last observation and the short-interval slicing have a precedent in [B097 (2)](pass-097.md) and [C017](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/ef23de2b43d9a6eeea95b3f27d3120fb943465e4/research/factor-geometry/pass-017.md). Their determinant approach already supplies the older dyadic-cell upper for the original roughness. The point here is a common discrepancy on the **entire matrix class**, covering arbitrary legal prime-power restrictions, the power interval range and the displayed local density together.
 
 ## B2. A sparse exceptional set pays the full Gauss energy after one progression choice
 

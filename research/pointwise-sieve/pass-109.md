@@ -58,7 +58,7 @@ $$
    \xi=a'/q+\theta,\qquad q\le R_0=L^{B_A},\qquad
    |\theta|\le R_0^4/M^2 .
 $$
-Off these arcs use [C094 (52a)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cc5dc087f965a509d3a07f79d4ec81f695b6135/research/factor-geometry/pass-094.md)'s untwisted completion and large sieve with $H=X$ and $\|B\|_2\ll M$. The total relative error is $\ll L^3(R_0^{-1/2}+\sqrt{M/X})$. On the arcs use Siegel-Walfisz as in C094, **now only on $P$**, giving
+Off these arcs use [C094 (52a)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b067078542a4aea8d83817b2600780379a62ce83/research/factor-geometry/pass-094.md)'s untwisted completion and large sieve with $H=X$ and $\|B\|_2\ll M$. The total relative error is $\ll L^3(R_0^{-1/2}+\sqrt{M/X})$. On the arcs use Siegel-Walfisz as in C094, **now only on $P$**, giving
 $$
  P(a'/q+\theta)=\frac{\mu(q)}{\varphi(q)}
           \int_X^{2X}e(\theta u)\frac{du}{\log u}+O_C(XL^{-C})

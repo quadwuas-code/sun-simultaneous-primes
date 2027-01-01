@@ -32,7 +32,7 @@ $$
      \frac{\mathcal L_c[F_0]}{\mathcal L_c[R_0]}\le .0065\right\}
                  \ll_C X/L^C .                                        \tag{A1}
 $$
-The surviving rows have $D_n=0$ and $\gg X/L^3$ genuine high-half pairs in **each** full cell as in the handoff. Unlike an $o(H)$ exceptional set depending on an interval, this one shell deletion also costs negligibly inside any population of starts of size $\gg X/L^A$ for fixed $A$. In particular in a good [A135 column](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/258bb8eee88a095c842b14198b12600b54dbb820/research/almost-all/pass-135.md) on any of its logarithmic intervals lying over the shell, $k\mapsto P-k$ is injective. Deleting these bad starts therefore costs at most $O_C(X/L^C)$ sites, simultaneously on every such column, not just on average. This is **not** an estimate of the remaining [B125 (A3)](pass-125.md) charge or an all-input guarantee.
+The surviving rows have $D_n=0$ and $\gg X/L^3$ genuine high-half pairs in **each** full cell as in the handoff. Unlike an $o(H)$ exceptional set depending on an interval, this one shell deletion also costs negligibly inside any population of starts of size $\gg X/L^A$ for fixed $A$. In particular in a good [A135 column](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/63a62f69a3fad715c9924e5651256cc67cf98295/research/almost-all/pass-135.md) on any of its logarithmic intervals lying over the shell, $k\mapsto P-k$ is injective. Deleting these bad starts therefore costs at most $O_C(X/L^C)$ sites, simultaneously on every such column, not just on average. This is **not** an estimate of the remaining [B125 (A3)](pass-125.md) charge or an all-input guarantee.
 
 ## B2. Fill the box first and count only outside active primes
 

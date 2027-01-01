@@ -4,7 +4,7 @@
 
 ## B1. Put the actual negative comparison near **each** prescribed start
 
-Write $M=\lceil X^{.52501}\rceil$, $h=M/10$, $L=\log X$ and keep the exact $S_m$ of [C096](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cc5dc087f965a509d3a07f79d4ec81f695b6135/research/factor-geometry/pass-096.md). In **every** interval $I\subset(X,2X]$ of length $H$ take either
+Write $M=\lceil X^{.52501}\rceil$, $h=M/10$, $L=\log X$ and keep the exact $S_m$ of [C096](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b067078542a4aea8d83817b2600780379a62ce83/research/factor-geometry/pass-096.md). In **every** interval $I\subset(X,2X]$ of length $H$ take either
 
 * $H\ge M L^{2+\epsilon}$, $w_m=1$, $\Delta=1$; or
 * $H=X^\sigma$, $.52501<\sigma<1$, $0<\gamma<(\sigma-.52501)/2$, $\Delta=X^{-\gamma}$ and $w_m$ the [B109](pass-109.md) smooth slice at **any** phase for the given Diophantine $\alpha$.
@@ -14,7 +14,7 @@ $$
  \boxed{\displaystyle
       -\frac{\sum_{m\in I}w_m S_m}{M\sum_{m\in I}w_m}\asymp\frac1L.}       \tag{A}
 $$
-Moreover $\gg H\Delta$ distinct starts there with $w_m>0$ have both $S_m<0$ and $\gg M/L^2$ genuine pairs each. The first bound shortens [C094 (52)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cc5dc087f965a509d3a07f79d4ec81f695b6135/research/factor-geometry/pass-094.md)'s $M L^{100}$ intervals, retaining the real projected price here.
+Moreover $\gg H\Delta$ distinct starts there with $w_m>0$ have both $S_m<0$ and $\gg M/L^2$ genuine pairs each. The first bound shortens [C094 (52)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b067078542a4aea8d83817b2600780379a62ce83/research/factor-geometry/pass-094.md)'s $M L^{100}$ intervals, retaining the real projected price here.
 
 For instance choose $I=I_n$ of length $X^{.72502}$ containing $n$, clipping the location to stay within the shell, and $\alpha=\sqrt2,\ \gamma=.10,\ \beta=\alpha n$. One can replace the [105 handoff](handoff-105.md)'s all-shell slice by this **local** one: its mixed contrast is between fixed positive multiples of the original, even after arbitrary nonnegative outer reweighting. Indeed on $S_n>0$ each price is $S_n/M$ plus a term comparable to $1/L$ by (A) and [B106](pass-106.md). Keep the same selected $D_n$, starts and two windows. This preserves the cost of a singleton; it does **not** bound the resulting contrast.
 

@@ -8,7 +8,7 @@ Use [B027](pass-027.md)'s $n/2<k\le n$, $p=n+k$ prime, $Q=k^2+n$, $n=mr_0^2$ wit
 
 For every sufficiently large $n$ with $m\le n^{.08}$, $|\mathcal U_5|>.005 W_D$. This widens B027's five-factor kernel range but at the lower floor $D$, with no upper on the remaining composites.
 
-Use B023 with $B=.02$ on a putative sequence of failures; $\lambda=0$ again impossible by [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a28012e68162ba5a2fdf4a56aee661165f331c7f/research/factor-geometry/pass-020.md). Set $a=1.3/28$, $H=\int_0^a h$. B027's nonnegative $F_0$ gives $H\le a+B$, and therefore
+Use B023 with $B=.02$ on a putative sequence of failures; $\lambda=0$ again impossible by [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9eb0c69ba54bc33fb711ddc5756a7d3b514db51a/research/factor-geometry/pass-020.md). Set $a=1.3/28$, $H=\int_0^a h$. B027's nonnegative $F_0$ gives $H\le a+B$, and therefore
 $$
  \int_a^t h\le(t-a)+\min(t-a,a+B-H),\qquad t\ge a,
 $$
@@ -57,7 +57,7 @@ $$
  0=\int_{[0,B]}e^{xs}\,d\rho(s)+\int_B^1e^{xs}\,ds-e^x/x
    =\int_{[0,B]}e^{xs}\,d\rho(s)-e^{xB}/x.
 $$
-Here we divided by $\lambda$; the upper support of $\rho$ gives $\beta\ge1/x$. Pass to one alternative on a subsequence. A limiting scaled distance zero gives $\lambda=0$ by C020. When $\lambda=0$, [C019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a28012e68162ba5a2fdf4a56aee661165f331c7f/research/factor-geometry/pass-019.md) and C020 already give $P\sim X'V(z)\ge W_A$ and $o(X'V(z))$ composites above $D$, so the conclusions below also hold then.
+Here we divided by $\lambda$; the upper support of $\rho$ gives $\beta\ge1/x$. Pass to one alternative on a subsequence. A limiting scaled distance zero gives $\lambda=0$ by C020. When $\lambda=0$, [C019](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9eb0c69ba54bc33fb711ddc5756a7d3b514db51a/research/factor-geometry/pass-019.md) and C020 already give $P\sim X'V(z)\ge W_A$ and $o(X'V(z))$ composites above $D$, so the conclusions below also hold then.
 
 ### Application to the actual signed sample
 

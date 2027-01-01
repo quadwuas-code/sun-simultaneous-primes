@@ -40,7 +40,7 @@ The same $\delta_j$ bounds $\mathbb E e_{h_j+1,j}/b_j$. For fixed $j$, as $n\to\
 $$\limsup_n\sum_j\delta_j\le\sum_{j\ge0}\frac{4(\log4)^{h_j+1}}{(h_j+1)!}<.040.$$
 For a check, the first five terms sum to less than $.03905$; the next is less than $.000209$ and subsequent ratios are at most $(\log4)^2/110$. The upper main product is thus at most $Ve^{.04}$ eventually. Subtracting the correction products leaves at least $(1-\sum_j\delta_j)\prod_j b_j\ge .96V$. For the marked upper, CRT multiplies by $f_\ell$ and $\sum_{z\le\ell\le D} f_\ell\le2\log a+o(1)$. This proves the estimates.
 
-The squareful rows of $\mathcal R$ are $o(X'V)$ by [C006](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/780262eeb38e85c93c82a0408148f1f7023c64dd/research/factor-geometry/pass-006.md) at threshold $z$. Consequently
+The squareful rows of $\mathcal R$ are $o(X'V)$ by [C006](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7ce019407d71b4fcfcd55dee9390f237cfc6aa57/research/factor-geometry/pass-006.md) at threshold $z$. Consequently
 $$H_a(\mathcal S)\ge(.96-2e^{.04}\log a-o(1))X'V.$$
 In particular this exceeds $.41 X'V$ for $a=1.3$ and $.11 X'V$ for $a=1.5$ eventually. These are asymptotic constants, not an effective crossover.
 

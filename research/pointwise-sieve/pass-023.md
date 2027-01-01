@@ -9,7 +9,7 @@ Use [B022](pass-022.md)'s high half $n/2<k\le n$, $p=n+k$ prime, $Q=k^2+n$, $n=m
 
 ## Shared limit identity
 
-Use the primitive quadratic $\chi$ of conductor $q\le4m$, $a_\chi=1*\chi\ge0$, $L=L(1,\chi)$ and $M(x)=\sum_{d\le x}a_\chi(d)/d$ as in [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a28012e68162ba5a2fdf4a56aee661165f331c7f/research/factor-geometry/pass-020.md). On $[0,\infty)$ take the locally finite measures
+Use the primitive quadratic $\chi$ of conductor $q\le4m$, $a_\chi=1*\chi\ge0$, $L=L(1,\chi)$ and $M(x)=\sum_{d\le x}a_\chi(d)/d$ as in [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9eb0c69ba54bc33fb711ddc5756a7d3b514db51a/research/factor-geometry/pass-020.md). On $[0,\infty)$ take the locally finite measures
 $$
  \mu_n=\frac1{M(n)}\sum_d\frac{a_\chi(d)}d\,\delta_{\log_n d},
  \qquad \nu_n=\sum_d\frac{(1+\chi(d))\Lambda(d)}{d\log n}\,\delta_{\log_n d}.

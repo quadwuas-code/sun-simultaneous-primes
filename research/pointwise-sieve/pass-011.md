@@ -12,7 +12,7 @@ Then the sum of the absolute coefficients of flagged terms is at most
 $$O_\epsilon(TH n^\epsilon),\qquad
 O\big(TH\log^3(2n)\log(2T)(\log\log(10n))^2\big)
 \quad\text{if }H\ge T\sqrt n$$
-(the first bound needs no such restriction). This extends the prime-only local reconstruction in [C008](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/780262eeb38e85c93c82a0408148f1f7023c64dd/research/factor-geometry/pass-008.md) to arbitrary contributing divisors, including composite $d$, and to the raw signed incidence count.
+(the first bound needs no such restriction). This extends the prime-only local reconstruction in [C008](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7ce019407d71b4fcfcd55dee9390f237cfc6aa57/research/factor-geometry/pass-008.md) to arbitrary contributing divisors, including composite $d$, and to the raw signed incidence count.
 
 Indeed $(k,d)=1$: a common prime divides $n$ and $k$, impossible since $p$ is prime and exceeds $k$. Thus $w\ne0$ since $d>r$. Discard zero coefficients; $d$ is now squarefree. Put
 $$t=(w,r)=(d,r),\quad r=tv,\quad w=th,\quad d=td'.$$
@@ -20,7 +20,7 @@ We have $(d',v)=1$, $(d',t)=1$ and $ud'=vk+h$. As $d'\mid Q$, this implies $d'\m
 $$\ll \sum_{t\le T}t\sum_{v\le T/t}\sum_{1\le h\le H/t}\tau(h^2+nv^2),$$
 absorbing the two signs. The divisor bound on integers at most $2n^3$ yields the first estimate after the logarithms are absorbed.
 
-For the second, write $L=H/t$ and $N=nv^2$. Then $\sqrt{L^2+N}\le2L$. By divisor pairing and the prime-power root bound from [C003](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/780262eeb38e85c93c82a0408148f1f7023c64dd/research/factor-geometry/pass-003.md),
+For the second, write $L=H/t$ and $N=nv^2$. Then $\sqrt{L^2+N}\le2L$. By divisor pairing and the prime-power root bound from [C003](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7ce019407d71b4fcfcd55dee9390f237cfc6aa57/research/factor-geometry/pass-003.md),
 $$
 \sum_{h\le L}\tau(h^2+N)
 \ll L\sum_{j\le2L}\frac{2^{\omega(j)}}j

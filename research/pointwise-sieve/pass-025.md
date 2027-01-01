@@ -33,7 +33,7 @@ $$
 
 ## B1: A kernel adapted to the marker debit
 
-Along any putative sequence of failures, write $n=mr_0^2$ with $m$ squarefree and use [B023](pass-023.md)'s subsequential profile with $\kappa=1$, $B=1/4$. Its auxiliary parameter $\lambda$ cannot vanish by [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a28012e68162ba5a2fdf4a56aee661165f331c7f/research/factor-geometry/pass-020.md), which would already give $\sim X'V(z)$ actual prime pairs. Recall that $0\le h\le2$, the prime measures $\sum f_\ell\delta_{\log_n\ell}$ converge to $h(t)dt/t$ away from zero, and B023's transform bound gives
+Along any putative sequence of failures, write $n=mr_0^2$ with $m$ squarefree and use [B023](pass-023.md)'s subsequential profile with $\kappa=1$, $B=1/4$. Its auxiliary parameter $\lambda$ cannot vanish by [C020](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9eb0c69ba54bc33fb711ddc5756a7d3b514db51a/research/factor-geometry/pass-020.md), which would already give $\sim X'V(z)$ actual prime pairs. Recall that $0\le h\le2$, the prime measures $\sum f_\ell\delta_{\log_n\ell}$ converge to $h(t)dt/t$ away from zero, and B023's transform bound gives
 $$
  \int_0^\infty (h(t)-1)e^{-\epsilon t}\cos(yt)\,dt\le B/2
  \qquad (\epsilon>0,\ y\in\mathbb R).

@@ -20,7 +20,7 @@ The domains are:
 
 **Proof.** In B054 the small-conductor estimates were pointwise through $F_0=\sqrt Y/\log^B Y$. Take the entire modulus range only through $F_0$ to eliminate the remaining terms. The moving-interval and divisor truncations are pointwise too. Apply the estimates with an extra log power and remove higher powers of $Q$ as in B054. This proves 1.
 
-For 2 adapt [C033's collision argument](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/a0d19d6d515fe7a8572936903377314df5f74bdf/research/factor-geometry/pass-033.md) from prime $p$ to the whole B054 family. This is where handling shared factors of a composite $p$ **before** the large-conductor estimate matters. For one fixed grid interval and the surviving moduli let $X_d(t)$ be the sum of the primitive replacement terms for conductors $e>F_0$ at unit residue $t$, divided by $\varphi(d)$. By B053's large sieve calculation on $d\asymp D_1$, $e\asymp F$, the squared norm over $d,t$ is
+For 2 adapt [C033's collision argument](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/5edcf2a220c95d10fd710f2ed7c3fca3806077f8/research/factor-geometry/pass-033.md) from prime $p$ to the whole B054 family. This is where handling shared factors of a composite $p$ **before** the large-conductor estimate matters. For one fixed grid interval and the surviving moduli let $X_d(t)$ be the sum of the primitive replacement terms for conductors $e>F_0$ at unit residue $t$, divided by $\varphi(d)$. By B053's large sieve calculation on $d\asymp D_1$, $e\asymp F$, the squared norm over $d,t$ is
 $$
  \ll Y^{o(1)}(Y^2/F+YF)\le Y^{1+\beta+o(1)}.
 $$
@@ -68,7 +68,7 @@ Indeed $\sum P\sim n/(2\log Y)$ and $\sum U\sim(1+\log9)n/(2\log Y)$ uniformly, 
 
 ## Joint stress test: the possible real zero in C054
 
-The [C054 computation](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/6b9d6b8966fd47ac5a8309d544a39299400a8797/research/factor-geometry/pass-054.md) gives a specific conditional warning for these exact signed tails. Adopt its possible Page zero $\beta_0$ of conductor $w\le\exp(L^{.30})$, $t=Y^{\beta_0-1}$ and $\mathcal N=\{Y<n\le2Y:w\mid n\}$. **If** $1-t\le L^{-4}$, C054's high-half upper for all prime-$Q$ rows, even without requiring prime $p$, is $\ll|\mathcal N|Y/L^5$. Thus outside $O(|\mathcal N|/L)$ inputs of $\mathcal N$ the individual count is at most $Y/L^4$. Since $H_n\gg Y/L^2$, this implies $n\in E_B$ and $S_n/H_n,T_n/H_n=o(1)$. The exceptions to (1) and (2) together are $o(|\mathcal N|)$ for either cutoff. Consequently for all but $o(|\mathcal N|)$ inputs there,
+The [C054 computation](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7e25a8cf2e4848ca8707fdadce820e4b527c6c62/research/factor-geometry/pass-054.md) gives a specific conditional warning for these exact signed tails. Adopt its possible Page zero $\beta_0$ of conductor $w\le\exp(L^{.30})$, $t=Y^{\beta_0-1}$ and $\mathcal N=\{Y<n\le2Y:w\mid n\}$. **If** $1-t\le L^{-4}$, C054's high-half upper for all prime-$Q$ rows, even without requiring prime $p$, is $\ll|\mathcal N|Y/L^5$. Thus outside $O(|\mathcal N|/L)$ inputs of $\mathcal N$ the individual count is at most $Y/L^4$. Since $H_n\gg Y/L^2$, this implies $n\in E_B$ and $S_n/H_n,T_n/H_n=o(1)$. The exceptions to (1) and (2) together are $o(|\mathcal N|)$ for either cutoff. Consequently for all but $o(|\mathcal N|)$ inputs there,
 $$
  \frac{\mathcal R_U(D)}{H_n}=-.10e^\gamma(1+\log9)+o(1),\qquad
  \frac{\mathcal R_P(D)}{H_n}=-.10e^\gamma+o(1),\qquad

@@ -65,7 +65,7 @@ $|w(x)-C|\le .312/(k+1)!$ for $k\le x\le k+1$, $k\ge3$.
 \]
 The first two terms total less than $.40155$ and the successive ratio after the second is $<.00003$. In particular $.098<C-E(u)<.974$ uniformly.
 
-Put $G_g(u)=\sum_{d\mid g}\mu(d)(u-\log_z d)_+$. For $g=1$ this is $u$; for a single prime with log $y$ in base $z$ it is $\min(u,y)$; for two primes it is [C317](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9785b518ee6711249325677140bafbe773260def/research/factor-geometry/pass-317.md)'s raw nonnegative triangle, of integral $y_1y_2>0$ since $y_1+y_2<1$. No conditional C estimate is used. Substituting $v=\delta u$ in (263),
+Put $G_g(u)=\sum_{d\mid g}\mu(d)(u-\log_z d)_+$. For $g=1$ this is $u$; for a single prime with log $y$ in base $z$ it is $\min(u,y)$; for two primes it is [C317](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/48713bd81ec0688915d8095a67bc27400132bb9b/research/factor-geometry/pass-317.md)'s raw nonnegative triangle, of integral $y_1y_2>0$ since $y_1+y_2<1$. No conditional C estimate is used. Substituting $v=\delta u$ in (263),
 \[
  \frac{\Phi}{\delta\mu(h)}
  =I_g\log_zg-\int_0^1 G_g(u)(C-E(u))\,du .

@@ -54,7 +54,7 @@ For every legal $a\bmod d$, $d\le z$, on **every** start,
 $$
                     \sum_{d,a}^P |V_0(Q)|\ll \pi_d(n) A_n.            \tag{A2}
 $$
-Use the nonnegative polynomial majorant of $|V_0|$ from [C078](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/25c5ffabaf07e061b59988a89a967cc0a9e8a262/research/factor-geometry/pass-078.md) at B121's degrees; its conditional mean given linear survival through $z$ is $\le2 S_z(n)$. Make the same event substitution and even linear upper as B121. In the complete average with the class imposed, primes dividing $d$ have both forms units, so their linear-event probabilities are zero and the conditional upper remains valid. For the other primes nothing changes. Conditional on the linear units, specifying the remaining quadratic survivals at $p\mid d$ increases the upper for the nonnegative mean by at most the reciprocal of their probability. This is valid because the majorant there depends only on the local divisibility flags, not on which legal lift was specified. Together with the linear survival change this costs exactly the upper factor $\prod_{p\mid d}(1-\nu_p/p)^{-1}$. Parameterizing $k=a+dt$ gives at most the original indicator periods, so the upper is
+Use the nonnegative polynomial majorant of $|V_0|$ from [C078](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/37336a0317ab97190f6002b07d9732e939966093/research/factor-geometry/pass-078.md) at B121's degrees; its conditional mean given linear survival through $z$ is $\le2 S_z(n)$. Make the same event substitution and even linear upper as B121. In the complete average with the class imposed, primes dividing $d$ have both forms units, so their linear-event probabilities are zero and the conditional upper remains valid. For the other primes nothing changes. Conditional on the linear units, specifying the remaining quadratic survivals at $p\mid d$ increases the upper for the nonnegative mean by at most the reciprocal of their probability. This is valid because the majorant there depends only on the local divisibility flags, not on which legal lift was specified. Together with the linear survival change this costs exactly the upper factor $\prod_{p\mid d}(1-\nu_p/p)^{-1}$. Parameterizing $k=a+dt$ gives at most the original indicator periods, so the upper is
 $$
        \ll h_0 v_z S_z(n)\pi_d(n)+O(z^{1318+o(1)}).
 $$
@@ -70,7 +70,7 @@ $$
 $$
 would suffice with the same primed mask as [B120](pass-120.md). This is a new sufficient test, **not** a bound on B120 (A5). Even with simultaneous columns we have not paid for one exceptional row.
 
-In [A125 (4)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c178d6a4e10a27ce5484998336b2ec3f41d87a09/research/almost-all/pass-125.md) every fixed product of reflected columns collapses to $a\equiv n\bmod d$, $d\le\exp(jL/(\log L)^{1/4})=X^{o(1)}$. These are legal when $(d,2n(n+1))=1$, so (A) covers all of them simultaneously. A fixed tolerance is not A125's high-accuracy **centered** moment bound and does not reprove its Gaussian law.
+In [A125 (4)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/24e581dcba664ae8904fdb7a62fc51b188afac23/research/almost-all/pass-125.md) every fixed product of reflected columns collapses to $a\equiv n\bmod d$, $d\le\exp(jL/(\log L)^{1/4})=X^{o(1)}$. These are legal when $(d,2n(n+1))=1$, so (A) covers all of them simultaneously. A fixed tolerance is not A125's high-accuracy **centered** moment bound and does not reprove its Gaussian law.
 
 ## B2. A two-sided short-prefix law for reflected prime columns
 
@@ -91,7 +91,7 @@ $$
    \frac{\#\{k\text{ counted in }N_{I,r,j}: Z_k\in J\}}{U_*}\
                   \le (6.6+o(1))\Gamma(J).}                             \tag{B1}
 $$
-This is not a Gaussian limit. In contrast with the longer-window [A125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/c178d6a4e10a27ce5484998336b2ec3f41d87a09/research/almost-all/pass-125.md), only a truncated set of free reflected primes is measured, and the normalization is $U_*$, not the actual number of hits. Both conclusions retain the joint real factor even on suppressed classes.
+This is not a Gaussian limit. In contrast with the longer-window [A125](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/24e581dcba664ae8904fdb7a62fc51b188afac23/research/almost-all/pass-125.md), only a truncated set of free reflected primes is measured, and the normalization is $U_*$, not the actual number of hits. Both conclusions retain the joint real factor even on suppressed classes.
 
 ### Positive upper weights on both outputs
 

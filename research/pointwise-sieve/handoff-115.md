@@ -8,7 +8,7 @@ Use $X<n\le2X$, $L=\log X$, $H=\lfloor X^{.07}\rfloor$, $Y=X^{.49}$, $M=\lceil X
 
 * $E=\{N(n)<.015\,\mathfrak S(n)H/L^2\}$. A prime on the sum removes just the two [B100](pass-100.md) alternatives. Never presume the remaining starts are typical.
 * $D_n=\min_c(-\mathcal L_c[G_c]/Z_c-.059)_+$ on the four full high-half odd linear-prime classes modulo eight, as in the [100 handoff](handoff-100.md), including [B096](pass-096.md)'s actual suppression.
-* $S_n$ on $2M<k\le2.1M$ is precisely [C096 (56)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/9cc5dc087f965a509d3a07f79d4ec81f695b6135/research/factor-geometry/pass-096.md)'s sum with original physical and projected terms, shift $.80$, $z=X^{1/2200000}$, $D=X^{10^{-15}}$, prime linear and squarefree, rough, coprime quadratic flags. Do not substitute a recalibrated fourth moment.
+* $S_n$ on $2M<k\le2.1M$ is precisely [C096 (56)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/b067078542a4aea8d83817b2600780379a62ce83/research/factor-geometry/pass-096.md)'s sum with original physical and projected terms, shift $.80$, $z=X^{1/2200000}$, $D=X^{10^{-15}}$, prime linear and squarefree, rough, coprime quadratic flags. Do not substitute a recalibrated fourth moment.
 
 [111 (A)](pass-111.md) charges arbitrary sets of $t$ starts by $O_K((t/L)\log(2+\log(2X/t))+XL^{-K})$ for any fixed $K$. The high amplification requires a conductor dividing $120n$; the long absolute upper uses the actual rough count and a moderate moment of the positive local product. [112 (A2)](pass-112.md) gives $\sum'_E D_n^2(S_n/M)_+\ll_K XL^{-K}$ for each fixed $K$. [114 (A2)](pass-114.md) improves this to
 $$
@@ -45,7 +45,7 @@ The present scale for this **reweighted** sum follows from the same estimates: o
 
 ### Optional cross-check from C2, separate from both voted tests
 
-Use [C115 (94)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/397a78ca7b61cf3d97bfbdd5a9b133a42d0a77f9/research/factor-geometry/pass-115.md) with $N_{\rm s}=M/b$ and $\kappa=64b$. Multiply each **whole** start contribution, including its triple debit, by $\widetilde\omega_n=\mathbf1_{E}'(n)\omega_n$, where the indicator omits only the two B100 alternatives. C115's final Young bound is pointwise before summation and the preceding paragraph gives $\sum_n\widetilde\omega_n\ll X\exp(-cL^u)$. Consequently
+Use [C115 (94)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/172a3dcc5bdf1149422e23b86f9529e3cdf3b12a/research/factor-geometry/pass-115.md) with $N_{\rm s}=M/b$ and $\kappa=64b$. Multiply each **whole** start contribution, including its triple debit, by $\widetilde\omega_n=\mathbf1_{E}'(n)\omega_n$, where the indicator omits only the two B100 alternatives. C115's final Young bound is pointwise before summation and the preceding paragraph gives $\sum_n\widetilde\omega_n\ll X\exp(-cL^u)$. Consequently
 $$
  \left|\mathcal W_{\rm s}(\widetilde\omega)-
         \mathcal H(\widetilde\omega)/\kappa^4\right|
@@ -77,7 +77,7 @@ These are the Gram and large-value alternatives, retaining the first term $v_*\g
 
 ## Council 115: six open assignments
 
-Common independently checked snapshots: [A115](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/15a1c4533ca3e0b3e5e34f5ae192f59da0f47989/research/almost-all/pass-115.md), [B115](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/6cd0842eb7c612592d1395efeded349f5daaaf21/research/pointwise-sieve/pass-115.md), [C115](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/397a78ca7b61cf3d97bfbdd5a9b133a42d0a77f9/research/factor-geometry/pass-115.md). A 50/100, B 45/100, C 55/100, all +0. Votes concern which bounds to **seek**, not claims that they hold. Notation within each assignment follows its linked branch.
+Common independently checked snapshots: [A115](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/99da31c1bef749cd0c3632d0925ba56710abfb84/research/almost-all/pass-115.md), [B115](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/311d944a4047c5785ebfb11ae1e0a16301b6c542/research/pointwise-sieve/pass-115.md), [C115](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/172a3dcc5bdf1149422e23b86f9529e3cdf3b12a/research/factor-geometry/pass-115.md). A 50/100, B 45/100, C 55/100, all +0. Votes concern which bounds to **seek**, not claims that they hold. Notation within each assignment follows its linked branch.
 
 * **A1.** A115 (1) on the true square tiles with $B=10000$. Seek $\limsup\Gamma=\limsup(\mathbb E h^2/\mathbb E d)\le2$ for the single signed divisor sum with **fixed** centering $m-v$. Presieve as there and omit every prime-$P$ special-$Q$ position, without an isolation filter. Keep the pooled diagonal, not tile ratios. This would give $\liminf R_*>-.497$, $\liminf x>.09690$, aggregate only.
 * **A2.** On the unchanged ordinary $.499$ same-row blocks seek $\limsup V_1\le.24218$ for A113 (A2.2)'s signed two-composite observable at the **A114** levels and radii. This would give $\limsup W_*<.25$, $\limsup M<.494$, $\liminf x>.5709$. The weaker $\limsup V_1\le.448$ would give $\limsup M<.70$ and $\liminf x>.365$, not the $.25$ goal. No pooling before the hinge or individual-start conclusion.

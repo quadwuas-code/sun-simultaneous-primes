@@ -69,7 +69,7 @@ in place of $3Y^2/4$, with error $\ll_{A,C}YN/\log^A Y$ uniformly in $N$. This i
 
 ### The shifted geometry and means
 
-Use the shifted phase of [C038](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/164fccdb648ca44c5ed999afefe48a2c3bad34ad/research/factor-geometry/pass-038.md) with the **genuine** $Q=n+k^2$ prime. The root equation $a(a-1)\equiv Q\bmod d$ does not shift. Write
+Use the shifted phase of [C038](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/7cd9d796500569bd5970f34279001371a7c0dafb/research/factor-geometry/pass-038.md) with the **genuine** $Q=n+k^2$ prime. The root equation $a(a-1)\equiv Q\bmod d$ does not shift. Write
 $$
  v=\sqrt{Q-Y}/Y,\qquad u=\{\sqrt{Q-Y}\}/\Delta .
 $$

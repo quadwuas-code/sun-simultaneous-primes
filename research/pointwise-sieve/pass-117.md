@@ -49,7 +49,7 @@ $$
            K(\xi)=\sum_{k\text{ in interval}} e(\xi k^2+\alpha' k),
                       \qquad \alpha'=\alpha+j/d,
 $$
-integrated against the Fourier transforms of the new $f$ and $b$ with opposite signs. In the second range restrict $b$ to the possible outputs for this interval, an interval of length $O(X+MV)=X^{1+o(1)}$. Parseval and Cauchy imply $|K(\xi)|\ge V X^{-o(1)}$ somewhere. Dirichlet approximation to $\xi$ with limit $V^2 X^{-o(1)}$ and the differencing estimate in [C074 after (29)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/20a098a29257cafc4477caec31572ee1f7c68292/research/factor-geometry/pass-074.md) force
+integrated against the Fourier transforms of the new $f$ and $b$ with opposite signs. In the second range restrict $b$ to the possible outputs for this interval, an interval of length $O(X+MV)=X^{1+o(1)}$. Parseval and Cauchy imply $|K(\xi)|\ge V X^{-o(1)}$ somewhere. Dirichlet approximation to $\xi$ with limit $V^2 X^{-o(1)}$ and the differencing estimate in [C074 after (29)](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/4be08bc3c5355c9b3d29686e3eac70bf97fecb30/research/factor-geometry/pass-074.md) force
 $$
          \xi=a/q+\beta,\qquad q=X^{o(1)},\qquad |\beta|\le X^{o(1)}/V^2 .
 $$

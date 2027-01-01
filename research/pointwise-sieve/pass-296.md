@@ -46,7 +46,7 @@ The star means primitive. All primes on this support exceed $e$, so the equality
 \[
  J=H/E,\qquad N=X^2/E,\qquad Y=XH/E.
 \]
-Then $q\asymp N$, $Y_e\asymp Y$. Split each $\mathcal V_e$ into disjoint binary blocks $B$ as in [C031](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/2dc3ab76c893625f4392707968ce1b28faeec3e8/research/factor-geometry/pass-031.md), $O(1)$ at each scale. For a fixed scale put $T_B(\chi)=\sum_{m\in B}\Theta(m)\chi(m)$. Then
+Then $q\asymp N$, $Y_e\asymp Y$. Split each $\mathcal V_e$ into disjoint binary blocks $B$ as in [C031](https://github.com/quadwuas-code/sun-simultaneous-primes/blob/1983e852ba51e9c0313d06588313878a03aafd19/research/factor-geometry/pass-031.md), $O(1)$ at each scale. For a fixed scale put $T_B(\chi)=\sum_{m\in B}\Theta(m)\chi(m)$. Then
 \[
  \sum_{B,d\asymp R,\chi\bmod d}^{*}|T_B(\chi)|^2
        \ll X^{o(1)}(Y+R^2)N .
