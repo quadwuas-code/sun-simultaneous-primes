@@ -1,0 +1,54 @@
+higher_checks.py
+check_ap passed 153 cases
+check_local passed 417 cases
+check_differences passed 9 cases
+check_fourier passed 3 cases
+
+linked_checks.py
+scale, input prime, Sun offset, starting n, output prime
+64 67 18 49 373
+256 373 75 298 5923
+4096 5923 1078 4845 1166929
+1048576 1166929 275281 891648 75780520609
+Checked 8450 ordinary and exceptional Gauss averages
+Six-prime example at 2 local factor 4
+Six-prime example at 3 local factor 9/16
+Six-prime example at 5 local factor 2185/2048
+Six-prime example at 7 local factor 2023/1944
+Six-prime example at 11 local factor 24827/25000
+Six-prime example at 13 local factor 740129/746496
+Six-prime example at 17 local factor 65807/65536
+Six-prime example at 19 local factor 105355/104976
+48 product-family normalizations and 8 local admissibility tests passed
+Six-prime example at T=10 (11, 13, 17, 41, 1022531, 10391)
+
+quadratic_check.py
+check_local  7840 cases passed
+check_model  7920 cases passed
+check_reciprocity  3000 cases passed
+check_transforms  5000 cases passed
+check_weights  3000 cases passed
+check_joint  11 cases passed
+
+scales_certificate.py
+v=1151/10000   2503895586701592847696919639/80000000000000000000000000000 <= mass <= 3216065240006348033227724412/80000000000000000000000000000
+   31298/10^6 <= mass <= 40201/10^6
+v=1131/10000   7140347474784283736360096474/80000000000000000000000000000 <= mass <= 7753293514450712579976507202/80000000000000000000000000000
+   89254/10^6 <= mass <= 96917/10^6
+v=1101/10000   12865765132549761984120090089/80000000000000000000000000000 <= mass <= 13351677272664256410721960892/80000000000000000000000000000
+   160822/10^6 <= mass <= 166896/10^6
+v=1001/10000   26056591856622508474170101114/80000000000000000000000000000 <= mass <= 26258289402437292212477997773/80000000000000000000000000000
+   325707/10^6 <= mass <= 328229/10^6
+
+scales_sanity.py
+v=4604/40000    1997 labelled simplex cases passed
+v=4524/40000    1471 labelled simplex cases passed
+v=4404/40000    1474 labelled simplex cases passed
+v=4004/40000    783 labelled simplex cases passed
+Labelled prefix checks passed {'short': 56, 'second split': 138, 'first split': 292}
+
+weights_check.py
+Divisor identity checks 143208
+Local factors and overlap checks 69244
+b=0, X=2048, prime shifts=255, successful (p,k)=32584, same p with input distance 1..40=109303, prime pairs within 128=3828, shared-input count sum=69188, second raw moment sum=2159880
+b=1, X=2048, prime shifts=255, successful (p,k)=92770, same p with input distance 1..40=730509, prime pairs within 128=3828, shared-input count sum=269139, second raw moment sum=23606357

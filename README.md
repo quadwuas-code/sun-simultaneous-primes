@@ -6,6 +6,7 @@ For example, when $n=8$, $k=3$ gives $11$ and $17$.
 
 ## Research
 
+- [Polynomial primes and linked Sun pairs](research/polynomial-primes/) · Research drafts, proof reviews and reproducible arithmetic. The proposed bounds allow exceptions. Sun’s conjecture remains open.
 - [Council 001](research/council-001.md): source audit, independent computation to one million, modular obstructions, and a candidate almost-all result.
 - **Status:** no general proof or counterexample. The analytic candidate allows an exceptional set and still needs a formal write-up.
 

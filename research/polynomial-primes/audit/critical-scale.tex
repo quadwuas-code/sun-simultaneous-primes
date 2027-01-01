@@ -1,0 +1,674 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,top=1.08in,bottom=1.02in,left=1.05in,right=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{2.4pt}
+\setlength{\emergencystretch}{1em}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\Sg}{\mathfrak S}
+\newcommand{\Hh}{\mathcal H}
+\newcommand{\E}{\mathbb E}
+\newcommand{\e}{\mathrm e}
+\newcommand{\sumstar}{\sideset{}{^*}\sum}
+\newcommand{\eps}{\varepsilon}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}{Lemma}
+\newtheorem{cor}{Corollary}
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\small\scshape Research note for review \quad $\cdot$ \quad 1 January 2027}\\[12pt]
+{\LARGE\bfseries Prime pairs at the critical quadratic scale}\\[6pt]
+{\large A proposed application of the estimates of Grimmelt,\\ Merikoski, Pandey and Pascadi}
+\end{center}
+\noindent
+We study $p=n+k$ and $q=n+k^2$ when $n$ and $k$ both have scale $X$.
+The argument takes Propositions 2.2 and 2.4 of \cite{G} as inputs.
+The conclusion is an average and does not settle Sun's pointwise conjecture \cite{Sun}.
+The auxiliary absolute-value statement below is in the $p$ variable.
+It is a strengthening proposed during the audit, separate from the original claim.
+
+\section{Statement and scope}
+Write $L=\log X$ and $C=\prod_\ell(1+(\ell-1)^{-2})$, with products over primes.
+For integers $X\le n<2X$ and $1\le k<n$, write $p=n+k$ and
+$q=p+k(k-1)$. Set $z_n=n^{1/8}$. For a squarefree $q$ with $j$ prime
+factors $\ell_i$ all at least $z_n$, give it weight
+$\Phi_j(s_1,\ldots,s_j)$, where $s_i=\log\ell_i/\log q$. Otherwise give it
+weight zero. Denote this function by $W_{\Phi,n}(q)$. The $\Phi_j$ are fixed
+bounded continuous symmetric functions on the closed simplices $\sum s_i=1$,
+$s_i\ge0$. Define
+\[
+ \Hh(\Phi)=\sum_{j=1}^{16}\frac1{j!}
+  \int_{\substack{s_i\ge1/16\\ \sum s_i=1}}
+       \Phi_j(s)\frac{\dd s_1\cdots\dd s_{j-1}}{s_1\cdots s_j}.
+\]
+The first term is $\Phi_1(1)$ and the last is zero. Use the convention
+that $s_j$ is determined by the other coordinates.
+\begin{thm}\label{main}
+Given the two inputs of \cite{G}, for fixed $B\ge0$ and continuous $w$ on $[1,2]$,
+uniformly on intervals $J\subset[X,2X)$ with $|J|\ge X/L^B$,
+\[
+ \sum_{n\in J}w(n/X)\sum_{\substack{1\le k<n\\n+k\in\Pp}}
+ W_{\Phi,n}(n+k^2)
+ =\frac{C\Hh(\Phi)}{2L^2}\sum_{n\in J}n w(n/X)
+   +o(X|J|/L^2).
+\]
+\end{thm}
+Choosing $\Phi_1=1$ and the rest zero gives the prime-pair count. For the
+whole interval with $w=1$ its main term is $3CX^2/(4L^2)$.
+
+\paragraph{Related scales.}
+Lyall and Rice \cite{LR} count differences in a polynomial image for
+two primes up to a common bound. At bound $X^2$ their leading scale for
+a quadratic is $X^3/L^2$ and their stated error does not isolate our
+$X^2/L^2$ region. Theorem 1.1 of \cite{MTW} averages the base over length
+$N^2$ and the offset over length $N$ for this pattern. Here both lengths
+are $X$. The identity $4q=(2k-1)^2+4p-1$ puts us in the range of the
+\emph{sieve inputs} of \cite{G}. Its prime-value theorem does not directly
+count $4q$, which is composite.
+
+\paragraph{A second direction of averaging.}
+Set $w_0=\log\log X$ and
+\[
+ \Sg_X(p)=2\prod_{3\le\ell\le w_0}
+ \left(1-\frac{(\frac{1-4p}{\ell})}{\ell-1}\right),
+ \qquad K_p=\{k\in\mathbb N:1\le k<p-k,\ X\le p-k<2X\}.
+\]
+Here $(\frac{\cdot}{\ell})$ is the Legendre symbol. We use this short product
+to avoid any assumption about zero-free regions with varying large conductors.
+\begin{thm}\label{diagonal}
+With the same inputs and fixed tests,
+\[
+ \sum_{\substack{X<p<4X\\p\in\Pp}}
+ \left|\sum_{k\in K_p}W_{\Phi,p-k}(p+k(k-1))
+       -\frac{|K_p|}{2L}\Sg_X(p)\Hh(\Phi)\right|=o(X^2/L^2).
+\]
+\end{thm}
+A prime column collects offsets with the same $p$. An arbitrary sign on
+columns is a permissible shift weight. A sign depending on $n=p-k$ is
+not. This is why the second theorem does not turn the first into an
+absolute error estimate on rows.
+
+\section{An averaged bound at the two sieve boundaries}
+
+We give a direct estimate to control the losses near the critical
+factor sizes. We use the following elementary form of Selberg's upper
+sieve \cite{HB}. If failure at each prime $\ell<y$ has multiplicative
+intersection counts $Tg(d)+R_d$ for squarefree $d$, with
+$0\le g(\ell)<1$ and $g(\ell)\le 2/\ell$, then for $y=X^{1/1000}$
+the sifted count is at most
+\begin{equation}\label{sel}
+ 2T\prod_{\ell<y}(1-g(\ell))
+ +\sum_{\substack{d<X^{1/40}\\d\mid\prod_{\ell<y}\ell}}3^{\omega(d)}|R_d|.
+\end{equation}
+Indeed take divisor cutoff $X^{1/80}$. The denominator times the
+product is the probability that the product of primes independently
+included with probabilities $g(\ell)$ is below this cutoff. Its expected
+logarithm is at most $2\log y+O(1)$, so Markov's inequality suffices.
+Encode abstract failures by the product of their primes if necessary.
+Here $\omega(d)$ counts distinct prime factors.
+
+\begin{lem}\label{edge}
+Let $|J|\ge X/L^B$. The number of pairs in our range with $n\in J$,
+$p$ prime, $q$ free of primes below $X^{1/9}$ and a prime divisor $a$
+in $[X^\alpha,X^\beta]$, with $0.45\le\alpha\le\beta\le1.05$, is
+\[
+ \ll_B (\beta-\alpha+1/L)X|J|/L^2 .
+\]
+\end{lem}
+\begin{proof}
+Cover $1\le k\le 2X$ by $O(X/|J|)$ intervals $K$ of length at most
+$|J|$. Each requires a $p$-interval $I$ of length at most $2|J|$.
+Fix $a$ and write $p+k(k-1)=ab$. We sieve $p$ and $b$.
+
+For $d<X^{1/40}$ and prescribed $k,p$ modulo $d$, the number of
+points in the box satisfying $p+k(k-1)\equiv0\bmod a$ is
+\[
+ \frac{|I||K|}{ad^2}+
+ O\left(\left(\frac{X}{d\sqrt a}+\sqrt a\right)L^2\right).
+\]
+To see this, insert additive orthogonality modulo $a$. The zero
+frequency gives the displayed term up to rounding. Each other
+frequency gives a quadratic sum on the $k$ progression with leading
+coefficient a unit modulo $a$. Complete periods cost $\sqrt a$ each
+by squaring and summing over the difference. The last incomplete
+period costs $O(\sqrt a\log a)$ by Fourier completion of its interval
+indicator. The sum of absolute values of the nonzero linear progression
+sums in $p$ is $O(a\log a)$ by the geometric series, since $d$ is a
+unit modulo $a$. This proves the assertion uniformly in the endpoints.
+
+For $\ell<y$, the bad pairs mod $\ell$ have $p=0$ or $p=-k(k-1)$.
+The overlap consists of two points, so $g(\ell)=(2\ell-2)/\ell^2$.
+For $d$ there are at most $2^{\omega(d)}d$ bad pairs of classes.
+The errors in \eqref{sel}, summed over $a$ and boxes, are
+$O_B(X^{1.05+0.775+2/40+o(1)})$, negligible.
+The product is $\ll L^{-2}$ by Mertens, and
+$\sum_{X^\alpha\le a\le X^\beta,\ a\in\Pp}1/a
+\ll\beta-\alpha+1/L$ by the prime upper bound in dyadic intervals.
+Summing the main terms gives the lemma.
+\end{proof}
+
+We also record the cost of the edges of the $(n,k)$ region. For $k>1$
+fixed, apply \eqref{sel} in the variable $n$ on any interval $I_k\subset J$.
+The two linear tests have distinct roots except at primes dividing $k(k-1)$.
+The bound for both values free of primes below $y$ is
+\[
+ \ll \frac{|I_k|}{L^2}G(k)+X^{1/40+o(1)},\qquad
+ G(k)=\prod_{\substack{\ell\mid k(k-1)\\\ell>2}}(1+3/\ell).
+\]
+This uses the product ratio $(\ell-1)/(\ell-2)\le1+3/\ell$ and CRT
+rounding at most $2^{\omega(d)}$ per modulus. On any interval of length
+$V$ in $2\le k\le 2X$ the sum of $G$ is $O(V+L^6)$, by expansion into
+squarefree $d\le4X^2$ and the bound $2^{\omega(d)}(V/d+1)$ on hits.
+Consequently the regions $k\le\epsilon X$ and $n-k\le\epsilon X$
+cost $O(\epsilon X|J|/L^2)+o(X|J|/L^2)$. For the latter use
+$|I_k|\le\min(|J|,\epsilon X)$ and a $k$-interval of length $\le |J|+\epsilon X$.
+The case $k=1$ is negligible. The same estimate with a shrinking edge
+width works provided the lengths dominating the logarithmic terms
+remain large. A row strip of length $V$ costs $O(VX/L^2+X^{1+1/40+o(1)})$
+by taking $|I_k|\le V$.
+
+\section{The comparison and the factor of four}
+
+Localize to a $p$-interval $I\subset[X,4X]$ and a nonnegative smooth
+weight $f((2k-1)^2/Y)$, $Y=cX^2$ for fixed $c>0$, with $f$ supported in
+$(1/2,1)$. We allow bounded $f$ with derivatives of order $j$ bounded
+by $O_j(L^{C_1j})$ for a fixed $C_1$. Put $I_f=\int_0^\infty f(t^2)\dd t$.
+
+Set $H=\lceil17X\rceil$. Let $\gamma_{4p-1}=\lambda_p$ for primes
+$p\in I$, $|\lambda_p|\le1$, with all other shifts weighted zero.
+In the proof take $0<\delta<1/500$, $\eta=\delta/10$ and
+$R=Y^{\eta/100}$. This $\delta$ is independent of the smoothness
+parameter of \cite{G}, \S2.1, which can be a negative power of $L$.
+Write $e_r(t)=\exp(2\pi it/r)$ and
+\[
+ K_r(t)=\frac1r\sumstar_{u\bmod r} \sum_{v\bmod r} e_r(u(v^2-t)).
+\]
+Stars denote units. Summing over $r\mid d$ counts square roots of $t$
+modulo $d$. Hence $K_r$ is multiplicative in $r$, and for odd squarefree
+$r$ it is the Jacobi symbol $(\frac tr)$. At $t\equiv1\bmod8$,
+$K_{2^i}(t)$ has values $c_i=1,0,1,2$ for $i=0,1,2,3$ respectively,
+then vanishes. Indeed there are four roots at every power from 8 onwards,
+by pairing roots before lifting.
+
+Use the sequences of \cite{G}, Definition 1,
+\begin{align*}
+ a_m&=\sum_h\gamma_h f((m-h)/Y)\ind_{m-h=\square},\\
+ b_m&=\sum_h\gamma_h \frac{f((m-h)/Y)}{2\sqrt{m-h}}
+                                  \sum_{r\le R}K_r(m-h),
+\end{align*}
+where terms outside the positive support vanish. Put $w_m=a_m-b_m$,
+$A_q=\ind_{2\nmid q}a_{4q}$, $B_q=\ind_{2\nmid q}b_{4q}$ and
+$E_q=A_q-B_q$. Their $q$ support lies in $[Y/8,(Y+H)/4]$.
+
+The only two deep estimates we take from \cite{G} are the following,
+with $H=Y^{1/2-\nu}$, $\nu=O_c(1/\log Y)$. Their statements allow
+$H\le Y^{1/2+o(1)}$. The estimates hold with coefficients of fixed
+divisor bound. All powers saved below may depend on the fixed $\delta$.
+\begin{itemize}
+\item Proposition 2.2 gives the estimate
+\[
+\sum_{\substack{d_1\sim D_1,\,d_2\sim D_2\\ (d_1,d_2)=1}}
+ \alpha_{d_1}\beta_{d_2}\sum_l w_{d_1d_2l}
+ \ll Y^{1+o(1)}R^{-1/2}
+\]
+for coefficients supported on squarefree integers if
+\[
+ D_1\le Y^{1/2-\nu-\eta},\qquad
+ D_2\le Y^{3/8-3\nu/4-\eta},\qquad
+ D_1^{5/2}D_2^3\le Y^{2-\eta}.
+\]
+\item Proposition 2.4 controls
+$\sum_{m\sim M}\sum_u\alpha_m\beta_u w_{mu}$
+by $Y^{1+o(1)}R^{-1/4}$ when $\beta$ has squarefree support,
+$MN=Y$, $Y^{\nu+\eta}<N<Y^{1/4-\nu/2-\eta}$ and
+$\nu\le1/6-2\eta$. There is no squarefree condition on $m$.
+\end{itemize}
+Write $V=Y^{\delta/4}$, $Z=Y^{1/4-\delta}$, $U=Y^{1/2-\delta}$.
+We call $O(Y^{1-\kappa})$ for some fixed $\kappa>0$ negligible.
+The following comparisons are all at this accuracy.
+
+\paragraph{Small divisors.}
+For odd squarefree $d\le Y^{1/2-\delta/2}$, the sum over $d$
+of $\left|\sum_{d\mid q}E_q\right|$ is negligible. In this notation
+the inner sum varies $q$. For each $h$ in the support of $\gamma$ the
+actual contribution before multiplication by $\gamma_h$ is
+$\sqrt Y I_f(2d)^{-1}\sum_{s\mid d}K_s(-h)+O(L^{O(1)}2^{\omega(d)})$,
+by counting odd roots in classes modulo $2d$.
+For the model, $4q-h$ occupies one class modulo $8d$, equal to 1
+modulo 8 and $-h$ modulo $d$. Its contribution is
+\begin{equation}\label{model}
+ \frac{\sqrt Y I_f}{8d}\sum_{i=0}^3 c_i
+    \sum_{\substack{s\mid d\\2^i s\le R}}K_s(-h)+O(Y^{-100}).
+\end{equation}
+Indeed in smooth progression summation only $r\mid 8d$ survives at
+zero frequency, and the integral of $f(t/Y)/(2\sqrt t)$ is $\sqrt Y I_f$.
+Poisson summation in classes modulo $[8d,r]\le8dR<Y^{0.8}$ absorbs all
+other terms by repeated integration by parts, even for $d\ll Y^{0.73}$.
+
+The two expressions agree for $s\le R/8$. At odd squarefree $s$ the
+squared norm of the reduced Fourier coefficients of $K_s$ is at most 1
+by the Gauss sum bound. Thus by Cauchy--Schwarz and the additive large
+sieve \cite{LS},
+\[
+ \sum_{s\sim T}^{\rm odd,sf}
+   \left|\sum_h\gamma_h K_s(-h)\right|^2\ll(H+T^2)H .
+\]
+
+After summing over multiples $d$ of $s$, the cost of the $s\sim T$ block is
+$\ll Y^{o(1)}\sqrt Y (H/\sqrt T+\sqrt{HT})$.
+This saves a power for $R/16\le T\le Y^{1/2-\delta/2}$. The root-count
+rounding errors also save a power.
+
+\paragraph{Factorable divisors.}
+For coprime odd squarefree $d_i$ at dyadic scales $D_1\le Y^{0.39}$,
+$D_2\le Y^{0.34}$, and separate divisor-bounded coefficients, the sum
+$\sum\alpha_{d_1}\beta_{d_2}\sum_{d_1d_2\mid q}E_q$ is negligible.
+Write $d=d_1d_2$. Because $h\equiv3\bmod8$, an even $m=r^2+h$
+is necessarily $4\bmod8$. Hence
+\[
+ \sum_{d\mid q} A_q=\sum_{2d\mid m}a_m .
+\]
+Apply Proposition 2.2 to $2d_1,d_2$. Both are squarefree and
+$2.5(0.39)+3(0.34)=1.995<2-\eta$, with power slack for fixed factors.
+The resulting sum for $b_m$ is not identically the required model.
+Its zero frequency for each $h$ is
+$\sqrt Y I_f(2d)^{-1}\sum_{s\mid d,\ s\le R}K_s(-h)$ since $K_2=0$.
+The difference from \eqref{model} is supported in $R/8<s\le R$
+up to negligible error. The preceding large-sieve estimate applies
+there since the multiplicity of $d$ is $Y^{o(1)}$.
+
+\paragraph{Bilinear sums.}
+We have a negligible bound for $\sum_{u,v}\beta_u\alpha_v E_{uv}$
+when $u$ is squarefree, $V\le u\le VZ$, and the two coefficients are
+separate and divisor bounded. Restrict $u,v$ to odd integers and put
+$m=4v$, imposing $4\mid m$ in the large coefficient. On $m\sim M$,
+$N=Y/M\asymp u$. The exponents $\delta/4$ and $1/4-3\delta/4$
+have fixed slack inside the range of Proposition 2.4. Sum its bounds
+over $O(\log Y)$ dyadic blocks.
+
+\section{Evaluating the signed model}
+
+Let $b(q)$ count ordered factorizations into a fixed number $j$ of
+primes, with each $\log\ell_i/\log Y$ in a fixed interval inside
+$[1/20,1]$. For $j=1$ always use the full prime count and $\mathcal J=1$, so that
+no interval boundary can split the atom at 1.
+Let $\mathcal J$ be the integral over that box on $\sum s_i=1$ with
+density $1/(s_1\cdots s_j)$, without the factorial.
+We claim
+\begin{equation}\label{modelmean}
+ \sum_q b(q)B_q=
+ \frac{\sqrt Y I_f}{2\log Y}\mathcal J
+ \sum_{\substack{p\in I\\p\in\Pp}}\lambda_p \Sg_X(p)
+ +o(Y/L^2).
+\end{equation}
+The proof records the uniformity in the signs of the shifts, needed
+for Theorem~\ref{diagonal}.
+
+We freeze the smooth weight at $h=0$, writing $F(q)=f(4q/Y)/(4\sqrt q)$.
+The total error is $O(L^{O(1)}XH R^{3/2}/\sqrt Y)$ by differentiation and
+$|K_r(t)|\le\sqrt{2r}$, the latter by squaring the quadratic Gauss
+sum. This saves a power. All products have $q\asymp Y$, so $b(q)=O(1)$.
+
+For $T<r\le2T$ above $D=L^K$, with $K$ fixed sufficiently large, the
+Gauss bound and the additive large sieve in both variables give
+\[
+ \ll T^{-1/2}\big((H+T^2)H\big)^{1/2}
+ \left((Y+T^2)\sum_q |b(q)F(q)|^2\right)^{1/2}
+ \ll T^{-1/2}X\sqrt Y .
+\]
+Indeed $\sum_q|b(q)F(q)|^2\ll1$, $R^2=o(H)$, and multiplication
+of reduced frequencies by 4 causes at most fourfold multiplicity.
+Thus this part costs $O_A(Y/L^A)$ on choosing $K$ in terms of $A$.
+
+At $r\le D$ apply Siegel--Walfisz to the last prime of $q$, keeping
+$p$ fixed. The other factors have product $t$ and the last prime has
+size $\asymp Y/t\ge c'Y^{1/20}$ whenever its interval contributes.
+Partial summation costs $O_A(\sqrt Y/(tL^A))$ in error per residue
+for arbitrary $A$, increasing the input saving for the smoothness
+loss. Mertens bounds the sum of $1/t$ on these fixed exponent
+ranges, and the number of residue and frequency choices is only
+polylogarithmic. This leaves the mean of $K_r(1+4(q-p))$ over units $q$
+times a common, residue-independent integral and sum. The latter is
+\[
+ \frac{\sqrt Y I_f}{4\log Y}(\mathcal J+o(1)).
+\]
+In fact $\int F(v)\dd v=\sqrt Y I_f/4$. In the last-prime integral use
+$\log(v/t)/\log Y=1-\log t/\log Y+O(1/L)$ and apply Mertens'
+theorem to the other reciprocal-prime measures. The ordering and box
+boundaries have measure zero for $j\ge2$. For $j=1$ retain the whole
+prime interval containing the support. One may keep the common factor
+unexpanded until after summing the local means.
+
+At an odd prime $\ell$ the local mean for fixed $p$ is
+$-(\frac{1-4p}{\ell})/(\ell-1)$, by removing $q=0$ from the full
+character sum. At all higher powers it vanishes, since lifting the
+root and $q$ together preserves the mean root count. At 2 use
+$c_0,c_1,c_2,c_3$ above. For odd squarefree $d$ put
+$g_d(p)=\mu(d)(\frac{1-4p}{d})/\varphi(d)$. The combined multiplier
+after extracting the factor 2 in \eqref{modelmean} is
+\[
+ S_D(p)=\frac12\sum_{i=0}^3 c_i\sum_{\substack{d\le D/2^i\\d\ {\rm odd,sf}}}
+              g_d(p).
+\]
+
+For a fixed macroscopic $p$-interval,
+$\sum_{p\in I\cap\Pp}|S_D(p)-\Sg_X(p)|^2=o(X/L)$.
+Indeed the product of primes $\ell\le w_0$ is at most $L^2$ for large
+$X$. Taking $K>4$, all terms of $\Sg_X(p)$ occur in $S_D(p)$ exactly.
+The remaining terms have an odd prime above $w_0$. Average the square
+over $p$ by Siegel--Walfisz modulo $[d,e]\le D^2$. Its errors sum to
+$O_A(X/L^A)$ on increasing the input log saving. The local means of
+$g_\ell$ and $g_\ell^2$ over the units are respectively
+\[
+ (\ell-1)^{-2},\qquad(\ell-2)(\ell-1)^{-3}.
+\]
+Thus the absolute sum of the main terms in the averaged square is bounded by
+a constant times
+$\prod_{\ell>2}(1+2/(\ell-1)^2+(\ell-2)/(\ell-1)^3)$.
+The portion involving a prime above $w_0$ tends to zero. This proves
+the assertion and \eqref{modelmean} by Cauchy--Schwarz, since the
+second moment of $\Sg_X$ is bounded on average over primes.
+
+When $\lambda_p=1$ and $|I|\gg X/L^{C_2}$, the same argument uses
+$|I|/L$ in place of $X/L$ for the second moment, with arbitrary
+logarithmic savings on the additive errors. Siegel--Walfisz gives
+$\sum_{p\in I\cap\Pp}\Sg_X(p)=(C+o(1))|I|/L$ directly.
+For short boxes the error in \eqref{modelmean} may therefore be
+written $o(|I|\sqrt Y I_f/L^2)+O_A(Y/L^A)$ for any fixed $A$, choosing
+$K$ and then the Siegel--Walfisz exponents in terms of $A,C_1,C_2$.
+The relative $o(1)$ in the factor integral is uniform in the box
+for a fixed list of factor cutoffs. Near a last-prime boundary,
+majorize the integral by $O(\int F/\log Y)$ times the reciprocal
+mass of the other factors in a small fixed boundary strip, then
+shrink that strip. This uses $F\ge0$ and no sign assumption on $B_q$.
+
+\section{Recovery of the prime and factor counts}
+
+Let $\rho_Z(v)$ indicate that every prime divisor is at least $Z$.
+We first transfer three sums from $A$ to $B$ with negligible errors:
+\begin{align}
+ &\sum_v E_v\rho_Z(v),\qquad
+ \sum_{Z\le l\le U}\alpha_l\sum_v E_{lv}\rho_Z(v), \label{m1}\\
+ &\sum_{\substack{Z\le l_1\le Y^{0.38},\ Z\le l_2\le Y^{0.34}\\l_1\ne l_2}}
+   \alpha_{l_1}\beta_{l_2}\sum_v E_{l_1l_2v}\rho_Z(v). \label{m2}
+\end{align}
+
+Here $l,l_1,l_2$ denote primes with bounded, separate weights. Expand
+$\rho_Z$ by inclusion-exclusion over squarefree $d\mid v$ supported
+on primes below $Z$ (omit 2). For $d\le V$ the modulus in
+\eqref{m1} is at most $UV=Y^{1/2-3\delta/4}$. In \eqref{m2} use
+$d_1=l_1d$, $d_2=l_2$ in the factorable estimate. The small part of
+$d_1$ identifies $d$ uniquely. In both cases the bounds in Section 3 hold.
+For $d>V$ take the shortest increasing prefix of its prime factors with
+product $u>V$. Then $u\le VZ$, $u/P^+(u)\le V$, and the remaining
+product $d'$ has $P^-(d')>P^+(u)$, where $P^-,P^+$ denote the least
+and greatest prime divisors. These inequalities characterize the split.
+Separate the last comparison by finite Fourier inversion of the indicator
+of a positive difference on a cyclic group of size $\lceil 5Y\rceil$,
+using $\lfloor Y\rfloor+1$ for $P^-(1)$. The normalized coefficients
+have absolute sum $O(\log Y)$ by the geometric series. All other
+variables go into the large coefficient of the bilinear estimate, with
+at most a fixed divisor power in multiplicity. This proves the transfer.
+
+We explain why these comparisons suffice. We may ignore repeated
+prime factors above $Y^{1/20}$ throughout. In fact $|A_q|\ll_c1$ by
+the spacing of consecutive odd squares and $|B_q|\ll_c R^{3/2}$ by
+the Gauss bound. Multiplying these bounds by
+$O(Y\sum_{l\ge Y^{1/20}}l^{-2})$ still saves a power.
+In the next steps measure sizes by $\log l/\log Y$.
+
+\paragraph{Cases with a small factor.}
+For any ordered box of factors of sizes at least $1/20$ with one
+prime below $Z$, take the first such label as the small variable of the
+bilinear estimate. Partition each coordinate at $Z$ beforehand. The
+remaining ordered product goes into the other coefficient. This transfers
+each labelled box to \eqref{modelmean} with no inclusion-exclusion loss.
+
+\paragraph{Two thin bands.}
+When all factors are at least $Z$, the bands
+$[1/4-\delta,1/4+3\delta]$ and $[1/2-\delta,1/2]$ together cost
+$O((\delta+1/L)X|J|/L^2)$ on the actual sequence by Lemma~\ref{edge}.
+Use the second band for a smaller semiprime factor. In applying the lemma
+the change from base $Y$ to base $X$ doubles exponents up to $O_c(1/L)$.
+For a finite collection of scales and bounded overlaps, charge
+these bands once on the union, using absolute values of the original
+weights. On the model side, use the ordinary limiting integrals of
+\eqref{modelmean} for specified labelled boxes. Their mass in either
+band is $O(\delta)$ by bounded density away from the prime atom at 1.
+A product of four such primes has all four in the first band since
+$q<Y$, and a fifth is impossible.
+
+\paragraph{Three large factors.}
+For sorted sizes $s\le t\le 1-s-t+O_c(1/L)$ the relevant triangle is
+$s\ge1/4-\delta$, $s\le t$, $s+2t\le1$. Thus $s\le1/3$ and
+$t\le3/8+\delta/2$. Mark the smallest as $l_2$ and the next as $l_1$
+in \eqref{m2} on a fine rectangular grid. These bounds fit the stated
+ranges with fixed slack. The remaining factor is larger than 1.
+
+A composite remainder forces four factors and costs the first band.
+On cells strictly inside the triangle a prime remainder is the largest
+prime for large $X$, so each triple is counted once. Bound cells touching
+the boundary by their full counts with $\lambda_p=1$, then transfer
+these positive actual counts by \eqref{m2} and evaluate the model
+by \eqref{modelmean}. Their triple mass tends to zero with the mesh.
+Each quadruple has at most twelve ordered choices of marks over the
+whole grid. Thus the net cost of the fourth factors stays $O(\delta)$
+in normalized units. This step recovers the triple law, including marked
+intervals and bounded continuous symmetric tests by grid approximation.
+
+\paragraph{Two large factors and primes.}
+For $Z\le l\le U$ subtract the just computed triple terms from the
+marked sum in \eqref{m1}, with the multiplicity of marks included.
+Four factors again cost the first band. A semiprime has at most one
+mark in this range, since $U^2<Y/8$. A missing smaller prime
+belongs to the second band, since the product is below $Y$. Hence
+the semiprime law follows, also with a bounded continuous test of
+the smaller size and its complement. Finally subtract from the
+unmarked sum in \eqref{m1} all the two- and three-factor terms and
+discard the four-factor band. This isolates the prime term with mass 1.
+For each transfer involving an unmarked rough part, its model is evaluated
+by expanding that part into a bounded number of ordered primes and
+dividing by the factorial of their number. For a marked pair the remaining
+part is at least $Y^{1-0.38-0.34}/8$ and cannot be 1. The one-mark case
+is similar. At no point is $B_q$ required to be nonnegative.
+
+These steps recover the measure $\Hh$ for the cutoff $1/16$
+with the desired sign weights. Indeed, in an interior box,
+$\log q/\log Y=1+O_c(1/L)$ and $\log n/\log Y=1/2+O_c(1/L)$.
+Moving the lower threshold from a fixed exponent to $n^{1/8}$
+therefore costs a vanishing band around $1/16$.
+
+Bound this change by positive actual boxes on the two sides of the
+threshold. The extra narrow band can include more than 16 factors,
+but still at most 20, and the boundary of the limiting simplex has
+zero measure except for the single prime atom. Divide ordered tuple
+counts by $j!$. For fixed $\delta$ take the limit in $X$ first, then
+refine the exponent grid, and only then let $\delta\downarrow0$.
+
+\section{Returning to the two averages}
+
+The archimedean mass per prime $p$ in \eqref{modelmean} is the
+weighted length $\sqrt Y I_f/2$ of the positive $k$ interval, divided
+by $\log Y=2L+O_c(1)$. This follows by substituting $2k-1$ in the
+integral. For Theorem~\ref{main} take $\lambda_p=1$. The mean
+of $\Sg_X$ on prime inputs supplies $C$ and the prime number theorem
+gives the other $1/L$. The map $(n,k)\mapsto(p,k)$ has determinant one.
+
+Here are details for uniformity. Discard the two offset edges of width
+$\epsilon X$ at the cost given after Lemma~\ref{edge}. Cover the interior
+in $(p,k)$ by grid squares of side $h=X/L^{B+2}$ contained in the region
+and with a margin $2h$ at its boundaries. The omitted strips have widths
+$O(h)$ and are negligible by the same edge bounds. Use a finite collection
+of fixed $c$ depending on $\epsilon$ to position each enlarged $k$ block
+strictly inside $1/2<(2k-1)^2/Y<1$. Smoothly majorize and minorize its
+indicator with transitions of width $h/L$. These require derivative bounds
+$O_{\epsilon,j}(L^{(B+3)j})$ in the scaled square variable, as allowed
+in \cite{G}. Take absolute errors against the corresponding positive
+counts. The enlarged boxes have bounded overlap and the total smoothing
+area is $O(X|J|/L)$.
+
+The $O(L^{2B+4})$ additive errors are negligible on taking $A>3B+8$
+in the model calculation. The relative errors multiply the box areas.
+For the two thin bands, first sum over all boxes and use
+Lemma~\ref{edge} on $J$ enlarged by $O(h)$. This avoids a factor
+$L^{2B+4}$ on the $O(\delta)$ error. Freeze $w$ on each square
+by uniform continuity, using the positive count for the constant test
+as a majorant. First take $X\to\infty$, then refine the factor grid,
+then send $\delta$ and finally $\epsilon$ to zero.
+This proves Theorem~\ref{main}, including the Riemann sum replacement
+since $|J|\to\infty$.
+
+For Theorem~\ref{diagonal} take arbitrary $|\lambda_p|\le1$ on the
+whole range. One may now use a fixed finite grid in $(p/X,k/X)$,
+shrinking its mesh after taking the limit. The actual boundary errors
+are dominated by the counts with $\lambda_p=1$. For the prediction,
+each boundary strip of width $\epsilon X$ removes $O(\epsilon X+1)$
+offsets per prime since the edges are not vertical in $(p,k)$
+coordinates (the two endpoints in $p$ are harmless). Use the mean bound
+for $\Sg_X$ to sum these errors. Thus the difference in the theorem,
+tested against $\lambda_p$ and summed over $p$, is $o(X^2/L^2)$
+uniformly in those coefficients. Choose the sign or conjugate phase
+of each difference. This proves Theorem~\ref{diagonal}.
+
+\section{The signed comparison}
+Put $z=z_n$ and $W(z)=\prod_{\ell<z}(1-1/\ell)$. For $1\le U\le8$
+define, on $z$-rough integers $n^2/(\log n)^{10}\le m\le n^2$,
+\[
+ T_{U,n}(m)=-\frac1{2\log n}
+ \sum_{\substack{ab=m\\z\le a\le z^U}}
+        \big(\mu(a)\log b+\mu(b)\log a\big)
+\]
+and use zero elsewhere.
+
+Let $B_n(U)=(n^2W(z))^{-1}\sum_{m\le n^2} T_{U,n}(m)$.
+Set $\nu_n(\ell)=\#\{k\bmod\ell:(n+k)(n+k^2)=0\bmod\ell\}$,
+and
+\[
+ C_n=\prod_{\ell<z}\frac{1-\nu_n(\ell)/\ell}{(1-1/\ell)^2},
+ \qquad M_n=\frac{n W(z) C_n}{\log n}.
+\]
+This is the local normalization obtained by first requiring $n+k$
+to be a unit and then testing the quadratic value in the remaining
+classes.
+
+\begin{cor}
+With the hypotheses of Theorem~\ref{main},
+\[
+ \sup_{1\le U\le8}\left|
+ \sum_{n\in J}w(n/X)\left(
+ \sum_{\substack{1\le k<n\\n+k\in\Pp}} T_{U,n}(n+k^2)-M_n B_n(U)
+ \right)\right|=o(X|J|/L^2).
+\]
+\end{cor}
+\begin{proof}
+At a squarefree output with normalized factor sizes $s_i$, a proper
+nonempty subset $D$ of the labels contributes, writing $s_D=\sum_{i\in D}s_i$,
+\[
+ -\ind_{s_D\le U/16}\big((-1)^{|D|}(1-s_D)+(-1)^{j-|D|}s_D\big)
+\]
+in the limit. Call the sum of these terms $\Phi_U$ and put it equal
+to zero at primes. On the size support the multiplicative adjustment
+$\log q/(2\log n)$ is $1+O(\log L/L)$, and the true cutoff in $s_D$
+differs by $O(\log L/L)$. The mass of any fixed level set of a proper
+subset sum is zero. Use a fixed fine grid in subset-sum coordinates,
+extending past both $1/16$ and $1/2$. This covers the threshold just
+above $1/2$ possible at $U=8$. Sandwich the moving cutoffs with
+counts of subsets in adjacent grid bands, and
+apply Theorem~\ref{main} to continuous upper and lower approximants.
+The number of subsets is bounded and the largest limiting band mass
+tends to zero. This proves uniformity in $U$.
+
+Repeated factors contribute negligibly by the earlier bound (and by
+the edge estimate outside the interior boxes). The small-$q$ cutoff
+removes only $k\ll X/L^5$. For ordinary integers the last-prime
+integration of Section 4 without the Fourier model gives the same
+measure with prefactor $n^2/(2\log n)$. Work first on
+$[\epsilon n^2,n^2]$ and use \eqref{sel} for the $O(\epsilon n^2/L)$
+remaining rough integers at fixed $\epsilon$. Thus uniformly in $U$,
+\[
+ B_n(U)=\frac{\e^\gamma}{16}\Hh(\Phi_U)+o(1)
+\]
+by Mertens' theorem, where $\gamma$ is Euler's constant.
+
+It remains to average $C_n$. Its single-prime factor has mean
+$1+1/(\ell-1)^2$, since for fixed $k\bmod\ell$ the two forbidden
+$n$ coincide just when $k=0,1$. First keep primes up to $L^{20}$.
+Expand each factor as $1+O(1/\ell)$ and truncate at degree
+$\lfloor(\log L)^2\rfloor$. The absolute tail is $o(1)$ by the
+exponential series with argument $O(\log\log L)$. Terms kept have
+period $X^{o(1)}$ and sum of sup norms $L^{O(1)}$, so incomplete periods
+cost $o(1)$ in the mean on $J$. The Chinese remainder theorem
+evaluates the complete periods.
+
+For the tail up to $X^{1/8}$ take logarithms. Their means are
+$O(\ell^{-2})$ and their centered terms are $O(1/\ell)$.
+Pairwise averaging over complete periods bounds the mean square of the
+centered sum by $O(L^{-20}+X^{1/4}/|J|)$, since an incomplete period
+of length $\ell r$ costs $O(1/|J|)$ after weights.
+
+Except on a fraction $O(L^{-16})$, the log tail is $O(L^{-2})$.
+All products are $O(L)$ by Mertens since $\nu_n(\ell)\ge1$.
+Moving the cutoff to $z_n$ changes them by a uniform relative $o(1)$.
+We get mean $C+o(1)$ and the weighted version by step approximation
+on subintervals. Hence
+\[
+ \sum_{n\in J}w(n/X)M_n=
+ \frac{8\e^{-\gamma}C}{L^2}\sum_{n\in J}n w(n/X)+o(X|J|/L^2).
+\]
+The two constants multiply to $C/2$, proving the corollary.
+\end{proof}
+
+\paragraph{Source check and limitations.}
+Theorem~1.4 of Blanco-Chac\'on, McGuire and Robinson \cite{B}
+studies the identical polynomial after $m=k-1$, including the
+discriminant parameter $4p-1$. Their averaging range for that parameter
+starts at $x^2/\log^A x$ for $m\le x$, with a squarefree condition.
+The question here concerns $p\asymp x$. We make no priority claim.
+We have not independently proved the two analytic estimates in \cite{G}.
+In checking the derivation of (5.17) there, the support of
+$\psi_f(n d_1gb/(\sqrt Y\ell))$ appears to require a wider interval
+than the one displayed. In the notation of \cite{G}, put
+$T=\sqrt Y|\ell|/(D_1D_2)$. The displayed lower bound $T/4$
+can miss terms since $d_1\le 5D_1/2$ and $gb\le2D_2$ allow a lower
+endpoint $T/(5\sqrt2)$. A sufficient support interval is
+$T/8\le |n|\le4T$, and likewise for $n'$.
+
+For this application one can instead partition the $d_2$ coefficient
+into at most eight intervals $[D'_2,1.1D'_2]$ with disjoint endpoint
+conventions. Rerun the same estimate at each scale $D'_2$. The factors
+$\beta_{gb}$ and $\overline{\beta}_{gb'}$ remain present in the Poisson
+step on p.~20 of \cite{G}. Then $d_1gb\le2.75 D_1D'_2<2\sqrt2 D_1D'_2$,
+so with $T$ recomputed using $D'_2$ the lower bound $T/4$ holds, as
+does the upper bound $2T$. The same applies to $b'$. The fixed
+change of scale fits our exponent slack. This addresses that particular
+support issue and should be checked against any subsequent version.
+No Riemann hypothesis or Langlands correspondence is used in the
+deduction here.
+
+\begin{thebibliography}{9}\small
+\bibitem{B} I. Blanco-Chac\'on, G. McGuire and O. Robinson,
+\emph{Primes of the form $n^2+n+p$ have density 1},
+\href{https://arxiv.org/abs/1707.06014}{arXiv:1707.06014}, Theorem 1.4.
+\bibitem{G} L. Grimmelt, J. Merikoski, M. Pandey and A. Pascadi,
+\emph{Primes and the M\"obius function over quadratic polynomials},
+\href{https://arxiv.org/abs/2610.41356v1}{arXiv:2610.41356v1},
+Definition 1, Propositions 2.2 and 2.4, and Sections 5, 8--10.
+\bibitem{LS} G. Harcos, \href{https://www.renyi.hu/~gharcos/large_sieve.pdf}
+{\emph{The additive and multiplicative large sieve inequality}}, Theorem 1.
+\bibitem{HB} D. R. Heath-Brown, \emph{Lectures on sieves},
+\href{https://arxiv.org/abs/math/0209360}{arXiv:math/0209360}, Section 2.
+\bibitem{LR} N. Lyall and A. Rice, \emph{Polynomial differences in the primes},
+\href{https://arxiv.org/abs/1103.5030}{arXiv:1103.5030}, Theorem 1.
+\bibitem{MTW} L. Matthiesen, J. Ter\"av\"ainen and M. Wang,
+\emph{Quantitative asymptotics for polynomial patterns in the primes},
+\href{https://arxiv.org/abs/2405.12190v3}{arXiv:2405.12190v3}, Theorem 1.1.
+\bibitem{Sun} Z.-W. Sun, \emph{Conjectures on representations involving primes},
+\href{https://arxiv.org/abs/1211.1588v29}{arXiv:1211.1588v29}, Conjecture 2.18.
+\end{thebibliography}
+\end{document}
